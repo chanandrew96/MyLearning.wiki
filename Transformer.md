@@ -27,6 +27,7 @@
 - Encoder會將輸入Encode成固定長度的向量，這個壓縮動作會造成信息損失
 
 ## Seq2Seq Model
+- 
 
 
 ## Attention
