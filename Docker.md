@@ -37,13 +37,22 @@ Options:
 - `-p`: Specify the port to be exposed
 
 ## Docker Command
+`docker login -u "[USER_NAME]" -p "[PASSWORD]" docker.io  
+Login to docker  
+`docker images`  
+Show all docker images  
 `docker ps`  
 Shows all running containers  
 `docker stop [CONTAINER_NAME]`  
 Stop the specific container  
 `docker container prune`  
 Remove unused resources to free up space  
+`docker tag [SOURCE_IMAGE_NAME]:[TAG_NAME] [USER_NAME]/[DEST_IMAGE_NAME]:[TAG_NAME]`  
+Create tag for the image (Remember to include your username for you to push the image)  
+`docker push [USER_NAME]/[IMAGE_NAME]:[TAG_NAME]`
+Push your docker image to hub (You need to tag the image before push)  
 
 ## References  
 [How to Dockerize a Flask Application
 ](https://www.freecodecamp.org/news/how-to-dockerize-a-flask-app/)  
+[Push error - requested access to the resource is denied](https://forums.docker.com/t/docker-push-error-requested-access-to-the-resource-is-denied/64468/10)  
