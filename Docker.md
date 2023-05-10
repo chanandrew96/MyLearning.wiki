@@ -37,7 +37,7 @@ Options:
 - `-p`: Specify the port to be exposed
 
 ## Docker Command
-`docker login -u "[USER_NAME]" -p "[PASSWORD]" docker.io  
+`docker login -u "[USER_NAME]" -p "[PASSWORD]" docker.io`  
 Login to docker  
 `docker images`  
 Show all docker images  
@@ -49,10 +49,32 @@ Stop the specific container
 Remove unused resources to free up space  
 `docker tag [SOURCE_IMAGE_NAME]:[TAG_NAME] [USER_NAME]/[DEST_IMAGE_NAME]:[TAG_NAME]`  
 Create tag for the image (Remember to include your username for you to push the image)  
-`docker push [USER_NAME]/[IMAGE_NAME]:[TAG_NAME]`
+`docker push [USER_NAME]/[IMAGE_NAME]:[TAG_NAME]`  
 Push your docker image to hub (You need to tag the image before push)  
+
+## Change docker build location on Windows
+Go to folder `%USERPROFILE%\.docker` and create/open `daemon.json` file  
+Add below json content into the file  
+```
+{
+  # Version before v17.05.0
+  "graph": "/path/to/your/new/docker/root",
+  # Version v17.05.0 or newer
+  "data-root": "/path/to/your/new/docker/root",
+  "experimental": false,
+}
+```  
+Then, restart the Docker service  
+You could execute PowerShell command for the restart 
+```PowerShell
+Restart-Service Docker
+```
+
 
 ## References  
 [How to Dockerize a Flask Application
 ](https://www.freecodecamp.org/news/how-to-dockerize-a-flask-app/)  
 [Push error - requested access to the resource is denied](https://forums.docker.com/t/docker-push-error-requested-access-to-the-resource-is-denied/64468/10)  
+[Install Docker on Windows Server 2019](https://4sysops.com/archives/install-docker-on-windows-server-2019/)  
+[How to change docker root data directory](https://tienbm90.medium.com/how-to-change-docker-root-data-directory-89a39be1a70b)  
+[How to Change Docker Data Root Path on Windows 10](https://kontext.tech/article/1216/how-to-change-docker-data-root-path-on-windows-10)  
