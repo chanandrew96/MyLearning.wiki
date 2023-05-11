@@ -70,6 +70,24 @@ You could execute PowerShell command for the restart
 Restart-Service Docker
 ```
 
+## Change Docker Data Root on command line  
+Locate and add dockerd folder to your PATH parameter  
+The dockerd should locate at `C:\Program Files\Docker\Docker\resources` by default  
+```Command
+# Stop your service:
+sc stop docker
+
+# Unregister your dockerd service:
+dockerd --unregister-service
+
+# Then re-register your service with the new data-file path:
+# Remember don't access to dockerd folder in your command line, or it will failed to execute the command
+dockerd --register-service --data-root e:\ProgramData\docker
+
+# Then start your service
+sc start docker
+```
+
 
 ## References  
 [How to Dockerize a Flask Application
@@ -78,3 +96,5 @@ Restart-Service Docker
 [Install Docker on Windows Server 2019](https://4sysops.com/archives/install-docker-on-windows-server-2019/)  
 [How to change docker root data directory](https://tienbm90.medium.com/how-to-change-docker-root-data-directory-89a39be1a70b)  
 [How to Change Docker Data Root Path on Windows 10](https://kontext.tech/article/1216/how-to-change-docker-data-root-path-on-windows-10)  
+[Change Docker Data Root on command line](https://forums.docker.com/t/how-could-i-install-docker-for-windows-on-drive-e-my-ssd-c-is-full/52347/3)  
+[Re-register the docker service](https://github.com/moby/moby/issues/27696#issue-184965250)  
