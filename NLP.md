@@ -17,7 +17,7 @@ nlp_model = spacy.load("en_core_web_sm")
 
 ## Troubleshoot
 ### ModuleNotFoundError: No module named 'pip'
-``` 
+```console
 python -m ensurepip
 python -m pip install --upgrade pip
 ```
