@@ -35,6 +35,16 @@ Then execute command `docker run` or `docker run [IMAGE_NAME]` to run the image
 Options:  
 - `-d`: Run in detached mode
 - `-p`: Specify the port to be exposed
+### Allow container to access NVIDIA GPU
+To allow docker container to use NVIDIA GPU, you can add `--gpus [GPU SELECTION]` in the `run` command  
+``` console
+# Allow access to all GPUs
+docker run -it --rm --gpus all [IMAGE_NAME]
+# Specific GPU by ID
+docker run -it --rm --gpus device=GPU-3a23c669-1f69-c64e-cf85-44e9b07e7a2a [IMAGE_NAME]
+# Specific GPU by GPU order (Below selected first and third GPUs)
+docker run -it --rm --gpus '"device=0,2"' [IMAGE_NAME]
+```
 
 ## Docker Command
 `docker login -u "[USER_NAME]" -p "[PASSWORD]" docker.io`  
@@ -55,7 +65,7 @@ Push your docker image to hub (You need to tag the image before push)
 ## Change docker build location on Windows
 Go to folder `%USERPROFILE%\.docker` and create/open `daemon.json` file  
 Add below json content into the file  
-```
+``` Json
 {
   # Version before v17.05.0
   "graph": "/path/to/your/new/docker/root",
@@ -73,7 +83,7 @@ Restart-Service Docker
 ## Change Docker Data Root on command line  
 Locate and add dockerd folder to your PATH parameter  
 The dockerd should locate at `C:\Program Files\Docker\Docker\resources` by default  
-```Command
+``` Console
 # Stop your service:
 sc stop docker
 
@@ -98,3 +108,4 @@ sc start docker
 [How to Change Docker Data Root Path on Windows 10](https://kontext.tech/article/1216/how-to-change-docker-data-root-path-on-windows-10)  
 [Change Docker Data Root on command line](https://forums.docker.com/t/how-could-i-install-docker-for-windows-on-drive-e-my-ssd-c-is-full/52347/3)  
 [Re-register the docker service](https://github.com/moby/moby/issues/27696#issue-184965250)  
+[Access an NVIDIA GPU](https://docs.docker.com/engine/reference/commandline/run/#gpus)  
