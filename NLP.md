@@ -15,6 +15,12 @@ spacy.prefer_gpu()
 nlp_model = spacy.load("en_core_web_sm")
 ```
 
+## HanLP
+### Run on GPU
+Seems there are no setting or validation for checking HanLP running on GPU  
+[怎么查看GPU是否成功使用](https://github.com/hankcs/HanLP/issues/1406)  
+
+
 ## Troubleshoot
 ### ModuleNotFoundError: No module named 'pip'
 ```console
