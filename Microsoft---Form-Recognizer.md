@@ -25,6 +25,6 @@ To build application using the features on Form Recognizer, you could use SDK pr
 - .NET/C#
 - JAVA
 - JavaScript
-- Python
+- Python  
 Since there are multiple version of the Form Recognizer API, you need to check the version of SDK you using support for the API version you aims.  
 Check the support client [here](https://learn.microsoft.com/zh-tw/azure/applied-ai-services/form-recognizer/sdk-preview?view=form-recog-3.0.0&tabs=csharp#supported-languages)  
