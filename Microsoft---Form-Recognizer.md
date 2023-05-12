@@ -29,3 +29,10 @@ To build application using the features on Form Recognizer, you could use SDK pr
 
 Since there are multiple version of the Form Recognizer API, you need to check the version of SDK you using support for the API version you aims.  
 Check the support client [here](https://learn.microsoft.com/zh-tw/azure/applied-ai-services/form-recognizer/sdk-preview?view=form-recog-3.0.0&tabs=csharp#supported-languages)  
+
+## Train your model
+There are 2 type of custom model:
+- Custom Template Model (custom form)  
+- Custom Neural Model (custom document)  
+
+If you would like to use custom model, you must make use of [Form Recognizer v3.0 or above](https://learn.microsoft.com/zh-tw/azure/applied-ai-services/form-recognizer/containers/form-recognizer-container-install-run?view=form-recog-3.0.0&tabs=read)  
