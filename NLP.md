@@ -17,11 +17,11 @@ nlp_model = spacy.load("en_core_web_sm")
 
 ## HanLP
 ### Run on GPU
-Seems there are no setting or validation for checking HanLP running on GPU  
-[怎么查看GPU是否成功使用](https://github.com/hankcs/HanLP/issues/1406)  
 In the offical document (maybe already out-dated), it mentioned that HanLP will look for the GPU on runtime  
 And no need for user to set whether HanLP using GPU or CPU  
 [HanLP Documentation - Use GPUs](https://hanlp.hankcs.com/docs/configure.html#use-gpus)
+There are no setting or validation for checking HanLP running on GPU  
+[怎么查看GPU是否成功使用](https://github.com/hankcs/HanLP/issues/1406)  
 
 #### Limit which GPU available 
 ```console
@@ -30,7 +30,8 @@ export CUDA_VISIBLE_DEVICES=0,1
 # Windows
 set CUDA_VISIBLE_DEVICES=0,1
 ```
-HanLP made dependency on PyTorch / Tensorflow  
+#### PyTorch / Tensorflow in HanLP
+HanLP made dependency on PyTorch / Tensorflow, therefore, you need to set PyTorch and Tensorflow to use GPU as well  
 
 
 ## Troubleshoot
