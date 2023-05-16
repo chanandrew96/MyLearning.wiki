@@ -8,3 +8,4 @@
 [PointE - OpenAI Text To 3D Model - HuggingFace](https://www.google.com/search?q=openai+text+to+3d+model+huggingface&rlz=1C1GCEU_zh-HKHK999HK999&sxsrf=APwXEdeOKCdof6Ulbbc_igb4fNUkdvL-Pw%3A1684205244587&ei=vO5iZMK_I4mPoATaoLEw&ved=0ahUKEwjCjdS66fj-AhWJB4gKHVpQDAYQ4dUDCA8&uact=5&oq=openai+text+to+3d+model+huggingface&gs_lcp=Cgxnd3Mtd2l6LXNlcnAQAzIFCAAQogQyBQgAEKIEMgUIABCiBDIFCAAQogQyBQgAEKIEOgoIABBHENYEELADOgQIABAeOgUIIRCgAToHCCEQoAEQCkoECEEYAFCsAViMFWCeFmgEcAF4AIABaogBqAiSAQQxMy4ymAEAoAEByAEKwAEB&sclient=gws-wiz-serp)  
 [GitHub Copilot](https://github.com/features/copilot)  
 [Copilot](https://www.google.com/search?q=copilot&rlz=1C1GCEU_zh-HKHK999HK999&oq=copil&aqs=chrome.0.0i67i433i650j69i57j0i67i650l2j0i67i433i650j0i67i650j0i512l4.2991j0j7&sourceid=chrome&ie=UTF-8)  
+[DBCC](https://learn.microsoft.com/en-us/sql/t-sql/database-console-commands/dbcc-showcontig-transact-sql?view=sql-server-ver16)  
