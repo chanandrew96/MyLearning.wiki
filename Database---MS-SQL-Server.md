@@ -3,3 +3,35 @@
 ### Tools
 - [DBCC](https://learn.microsoft.com/en-us/sql/t-sql/database-console-commands/dbcc-showcontig-transact-sql?view=sql-server-ver16)  
 Shows each table level scan result, provide value like: Fragmentation, Pages, Avg. Bytes Free per Page, Avg. Page Density (full)  
+
+## Latency Check
+### Use SQL Script for checking
+Find reference SQL file [Database_File_Latency_Check.sql](https://github.com/chanandrew96/MyLearning/blob/main/MSSQL/LatencyCheck/Database_File_Latency_Check.sql) for getting the average tot latency for each database  
+![image](https://github.com/chanandrew96/MyLearning/assets/12830221/867617f9-a752-4a24-b42f-1274e2359661)  
+> The code reference from [Disk Latency for SQL Server Database and Transaction Log Files](https://www.mssqltips.com/sqlservertip/6125/disk-latency-for-sql-server-database-and-transaction-log-files/) and  
+[Identifying SQL Server Disk Latency](https://theserogroup.com/dba/identifying-sql-server-disk-latency/)  
+The latency ms and corresponding description  
+![image](https://github.com/chanandrew96/MyLearning/assets/12830221/59ccae04-c944-4ec8-8e62-4a202fb9f854)  
+### Use dbatools for checking
+[dbatools.io](https://dbatools.io/) provided tool [Test-DbaDiskSpeed](https://docs.dbatools.io/#Test-DbaDiskSpeed) which can be executed on PowerShell and return the performance and latency on I/O read & write  
+``` PowerShell
+# Sample from https://theserogroup.com/dba/identifying-sql-server-disk-latency/
+Test-DbaDiskSpeed -SqlInstance localhost -SqlCredential sa | Format-Table -Property Database, SizeGB, FileName, FileID, FileType, DiskLocation, Reads, AverageReadStall, ReadPerformance, Writes, AverageWriteStall, WritePerformance, 'Avg Overall Latency' | Out-String -Width 4096 |out-file c:\temp\DbaDiskSpeed.txt
+```  
+
+## Fragmentation Check
+Find reference SQL file [Table_Index_Fragmentation_Check.sql](https://github.com/chanandrew96/MyLearning/blob/a21143985529b7f0decd75afad4f0ed164653e03/MSSQL/LatencyCheck/Table_Index_Fragmentation_Check.sql)  
+
+### Rebuild Index to decrease the fragmentation percentage and page
+``` SQL
+-- Format
+ALTER INDEX [INDEX_KEY] ON [TABLE_NAME] REBUILD
+-- Sample
+ALTER INDEX PK__AMDItemD__727E838BA714CE58 ON AMDItemDetail REBUILD
+```  
+
+## References
+[RDS SQL Server - 最佳实践 - 高CPU使用率系列之索引缺失](https://developer.aliyun.com/article/72265)  
+[RDS SQL Server - 最佳实践 - 高CPU使用率系列之二索引碎片](https://developer.aliyun.com/article/72348)  
+
+
