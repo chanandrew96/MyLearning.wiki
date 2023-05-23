@@ -24,6 +24,15 @@ You may find the Python folder location by `where python`
 Then execute the wfastcgi-enable.exe  
 Or you may execute `wfastcgi wfastcgi-enable` to enable wfastcgi
 
+## IIS Permission Setting
+Add Permission for IUSR in order for IIS to access your application folder  
+```console
+icacls . /grant "NT AUTHORITY\IUSR:(OI)(CI)(RX)"
+icacls . /grant "Builtin\IIS_IUSRS:(OI)(CI)(RX)"
+```
+Or you can add permission using the GUI  
+Search user "IUSR" and "IIS_IUSRS" and grant the permission  
+
 ## IIS Setting
 When wfastcgi enabled, you should able to find the "FastCGI Settings" in your IIS root  
 ![image](https://github.com/chanandrew96/MyLearning/assets/12830221/3eac98c2-e103-42c6-b495-2acac165cfaa)  
