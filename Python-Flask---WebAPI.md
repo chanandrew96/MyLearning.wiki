@@ -26,5 +26,7 @@ Or you may execute `wfastcgi wfastcgi-enable` to enable wfastcgi
 
 
 # References
-[如何將 Django 架設在 IIS 上](https://ithelp.ithome.com.tw/articles/10210064)  
 [Deploy a Python Flask Application in IIS Server and run on machine IP address](https://medium.com/@dpralay07/deploy-a-python-flask-application-in-iis-server-and-run-on-machine-ip-address-ddb81df8edf3)  
+[IIS部署python Web 使用Flask](https://medium.com/ai%E5%8F%8D%E6%96%97%E5%9F%8E/iis%E9%83%A8%E7%BD%B2python-web-%E4%BD%BF%E7%94%A8flask-89263dd8f945)  
+[如何將 Django 架設在 IIS 上](https://ithelp.ithome.com.tw/articles/10210064)  
+
