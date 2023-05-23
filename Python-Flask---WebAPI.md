@@ -38,7 +38,7 @@ When wfastcgi enabled, you should able to find the "FastCGI Settings" in your II
 ![image](https://github.com/chanandrew96/MyLearning/assets/12830221/3eac98c2-e103-42c6-b495-2acac165cfaa)  
 In your Site Application, open "Handler Mappings" page and select "Add Module Mapping..." on Actions  
 <pre>
-Request path:
+<b>Request path:</b>
 *
 <b>Module:</b>
 FastCgiModule
