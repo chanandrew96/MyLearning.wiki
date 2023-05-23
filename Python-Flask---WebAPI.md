@@ -24,6 +24,40 @@ You may find the Python folder location by `where python`
 Then execute the wfastcgi-enable.exe  
 Or you may execute `wfastcgi wfastcgi-enable` to enable wfastcgi
 
+## IIS Setting
+When wfastcgi enabled, you should able to find the "FastCGI Settings" in your IIS root  
+![image](https://github.com/chanandrew96/MyLearning/assets/12830221/3eac98c2-e103-42c6-b495-2acac165cfaa)  
+In your Site Application, open "Handler Mappings" page and select "Add Module Mapping..." on Actions  
+```
+Request path:
+*
+Module:
+FastCgiModule
+Executable (optional):
+[YOUR_PYTHON_EXE_PATH]|[YOUR_WFASTCGI_EXE_PATH]
+Name:
+FlaskHandler
+```
+![image](https://github.com/chanandrew96/MyLearning/assets/12830221/bfc81635-1a40-4323-bc33-33dffe8af350)  
+```
+Click the "Request Restrictions..." button
+Uncheck the "Invoke handler only if request is mapped to:" checkbox
+```
+![image](https://github.com/chanandrew96/MyLearning/assets/12830221/6f0a40ee-92da-4858-9775-051f20644f47)  
+Back to the IIS root FastCGI Settings, and you should able to see record which "Full Path" and "Arguments" defined with your Python and wfastcgi path  
+Double click to Edit the record  
+Edit the Environment Variables under FastCGI Properties  
+```
+Create 2 new members
+Name: PYTHONPATH
+Value: [YOUR_APPLICATION_ROOT_FOLDER]
+
+Name: WSGI_HANDLER
+Value: [YOUR_ENTRY_PY_FILE_NAME].app
+```
+![image](https://github.com/chanandrew96/MyLearning/assets/12830221/67873c9a-b1ff-4480-bb44-f463fd0e2e34)  
+![image](https://github.com/chanandrew96/MyLearning/assets/12830221/6e3fe806-dfe3-4bf8-9e5f-246b71dda7f5)  
+![image](https://github.com/chanandrew96/MyLearning/assets/12830221/aa430181-d8bd-4e1a-848e-c9ecba62c0b0)  
 
 # References
 [Deploy a Python Flask Application in IIS Server and run on machine IP address](https://medium.com/@dpralay07/deploy-a-python-flask-application-in-iis-server-and-run-on-machine-ip-address-ddb81df8edf3)  
