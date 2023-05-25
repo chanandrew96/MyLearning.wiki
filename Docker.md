@@ -97,9 +97,12 @@ dockerd --register-service --data-root e:\ProgramData\docker
 # Then start your service
 sc start docker
 ```
+
 ## MSSQL in Docker  
 [Docker Hub - MSSQL](https://docs.docker.com/samples/ms-sql/)  
 [awesome-compose](https://github.com/docker/awesome-compose)  
+The MSSQL docker image is using Ubuntu, you may select and install the related Ubuntu OS in order to process  
+(Check the "Full Tag Listing" on [Docker Hub](https://hub.docker.com/_/microsoft-mssql-server) for the Ubuntu Version you need)  
 
 ### Restore database backup file into the container
 [Microsoft Learn - Copy and Restore database backup file into the container](https://learn.microsoft.com/en-us/sql/linux/tutorial-restore-backup-in-sql-server-container?view=sql-server-ver16#copy-a-backup-file-into-the-container)  
