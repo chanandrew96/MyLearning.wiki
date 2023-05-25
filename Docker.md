@@ -101,8 +101,38 @@ sc start docker
 [Docker Hub - MSSQL](https://docs.docker.com/samples/ms-sql/)  
 [awesome-compose](https://github.com/docker/awesome-compose)  
 
+### Restore database backup file into the container
+[Microsoft Learn - Copy and Restore database backup file into the container](https://learn.microsoft.com/en-us/sql/linux/tutorial-restore-backup-in-sql-server-container?view=sql-server-ver16#copy-a-backup-file-into-the-container)  
+1. Copy the database backup image into the container and place to the Database Backup folder  
+2. Use sqlcmd command to restore the backup file to the container  
+
 ## Flask + Docker
 [實作 Dockerfile + flask 教學 (附GitHub完整程式)](https://www.maxlist.xyz/2020/01/11/docker-flask/)  
+
+## Dockerize .Net Framework 4.x Application
+Below sample based on .Net Framework 4.7.2 and reference from [Running a simple ASP.NET 4.7.2 Framework Web application on Docker](https://github.com/ovishesh/Docker-NET472#running-a-simple-aspnet-472-framework-web-application-on-docker)  
+1. Create dockerfile
+``` docker
+FROM microsoft/dotnet-framework:4.7.2-sdk-windowsservercore-1803 AS build
+WORKDIR /app
+
+# copy csproj and restore as distinct layers
+COPY *.sln .
+COPY <path-to>/*.csproj ./<path-to>/
+COPY <path-to>/*.config ./<path-to>/
+RUN nuget restore
+
+# copy everything else and build app
+COPY <path-to>/. ./<path-to>/
+WORKDIR /app/<path-to>
+RUN msbuild /p:Configuration=Release
+
+
+FROM microsoft/aspnet:4.7.2-windowsservercore-1803 AS runtime
+WORKDIR /inetpub/wwwroot
+COPY --from=build /app/<path-to>/. ./
+```
+2. Run docker build & run command  
 
 # Nerdctl
 [Nerdctl](https://github.com/containerd/nerdctl) is a docker-compatible CLI for containerd  
@@ -118,3 +148,5 @@ Support docker command
 [Change Docker Data Root on command line](https://forums.docker.com/t/how-could-i-install-docker-for-windows-on-drive-e-my-ssd-c-is-full/52347/3)  
 [Re-register the docker service](https://github.com/moby/moby/issues/27696#issue-184965250)  
 [Access an NVIDIA GPU](https://docs.docker.com/engine/reference/commandline/run/#gpus)  
+[Dockerize .Net Framework Application](https://github.com/ovishesh/Docker-NET472#running-a-simple-aspnet-472-framework-web-application-on-docker)  
+
