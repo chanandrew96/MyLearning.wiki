@@ -30,9 +30,10 @@ Deep Learning is a part of AI, which is insupervised learning
 print("Number of axes:", tf.rank([YOUR_TENSOR]))
 print("Shape of tensor:", tf.shape([YOUR_TENSOR]))
 ```  
-另外有一些非長方體型的Tensor:  
+另外有一些非四方體型的Tensor:  
 - [Ragged Tensors](#Ragged-Tensors)  
 - [Sparse Tensors](#Sparse-Tensors)  
+- [String Tensors](#String-Tensors)  
 
 #### Broadcast
 當我們處理兩個不同大小的Tensor(如相乘)的時候，較小的Tensor會進行被擴張，而這個動作被稱為Broadcasting  
@@ -70,8 +71,8 @@ print(x_stretch * y_stretch)  # Again, operator overloading
 當我們需要儲存一些稀疏矩陣的資料時便要用到Sparse Tensor來確保數據當中的空白  
 ![Sparse Tensors Sample](https://www.tensorflow.org/static/guide/images/tensor/sparse.png)  
 
-#### String tensors
-
+#### String Tensors
+用於儲存`tf.string`的數據  
 
 #### 其他功能在TensorFlow中的實現
 - Tensor的運算和比較(Basic Math & Ops)
