@@ -10,4 +10,13 @@ Deep Learning is a part of AI, which is insupervised learning
 ### PyTorch
 
 ### Tensorflow
+#### TensorFlow中可用的類型(DType)
+除了常用的`floats`和`ints`以外還有多種可用的類型:
+- Complex Numbers
+- Strings
 
+#### TensorFlow中Tensor的型態
+TensorFlow中最基本的Tensor要求每條軸線上的元素(Element)量相同以型成一個長方體  
+另外有一些非長方體型的Tensor:  
+- Ragged Tensors  
+- Sparse Tensors  
