@@ -20,3 +20,5 @@ TensorFlow中最基本的Tensor要求每條軸線上的元素(Element)量相同�
 另外有一些非長方體型的Tensor:  
 - Ragged Tensors  
 - Sparse Tensors  
+
+#### Tensor的運算
