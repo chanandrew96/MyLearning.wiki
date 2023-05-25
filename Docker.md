@@ -115,7 +115,7 @@ The MSSQL docker image is using Ubuntu, you may select and install the related U
 ## Dockerize .Net Framework 4.x Application
 Below sample based on .Net Framework 4.7.2 and reference from [Running a simple ASP.NET 4.7.2 Framework Web application on Docker](https://github.com/ovishesh/Docker-NET472#running-a-simple-aspnet-472-framework-web-application-on-docker)  
 1. Create dockerfile
-``` docker
+``` dockerfile
 FROM microsoft/dotnet-framework:4.7.2-sdk-windowsservercore-1803 AS build
 WORKDIR /app
 
@@ -130,14 +130,17 @@ COPY <path-to>/. ./<path-to>/
 WORKDIR /app/<path-to>
 RUN msbuild /p:Configuration=Release
 
-
 FROM microsoft/aspnet:4.7.2-windowsservercore-1803 AS runtime
 WORKDIR /inetpub/wwwroot
 COPY --from=build /app/<path-to>/. ./
 ```
 2. Run docker build & run command  
 
-# Nerdctl
+## Docker Compose File
+You can use Docker Compose file to pack multiple application together  
+[Reference for the docker-compose-file](https://learn.microsoft.com/zh-tw/visualstudio/docker/tutorials/tutorial-multi-container-app-mysql#create-a-docker-compose-file)  
+
+## Nerdctl
 [Nerdctl](https://github.com/containerd/nerdctl) is a docker-compatible CLI for containerd  
 Support docker command  
 
