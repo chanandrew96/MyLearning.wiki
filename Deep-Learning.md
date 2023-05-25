@@ -15,8 +15,12 @@ Deep Learning is a part of AI, which is insupervised learning
 - Complex Numbers
 - Strings
 
-#### TensorFlow中Tensor的型態
+#### TensorFlow中Tensor的形狀 (Shapes)
 TensorFlow中最基本的Tensor要求每條軸線上的元素(Element)量相同以型成一個長方體  
+在Tensor的Shapes裡面，Shape指每條軸線上的元素數量(The length/number of elements of each axes)  
+Rank則指一個Tensor裡面軸線(Axes)的數量  
+Axis/Dimension則指Tensor裡的軸線/維度  
+Size指Tensor裡元素的總數  
 另外有一些非長方體型的Tensor:  
 - Ragged Tensors  
 - Sparse Tensors  
