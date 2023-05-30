@@ -9,6 +9,7 @@
 | | | [CSV file][Dynamics 365 Customer Insights - Import Data] |
 | [Backbase][Backbase] | | |
 | [Oracle Unity Customer Data Platform][Oracle Unity Customer Data Platform] | | |
+| [Tealium](https://tealium.com/) | | | 
 
 
 # How to achive
