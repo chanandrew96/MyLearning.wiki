@@ -5,8 +5,11 @@
 # Products and Collector provided
 | Product | Based | Collector |
 | --- | --- | --- |
-| Microsoft Dynamics 365 (Power Automate) | Cloud-based | [APIs][Dynamics 365 Customer Insights - Connector reference] |
+| [Microsoft Dynamics 365][Microsoft Dynamics 365 Customer Insights] ([Power Automate][Power Automate]) | Cloud-based | [APIs][Dynamics 365 Customer Insights - Connector reference] |
 | | | [CSV file][Dynamics 365 Customer Insights - Import Data] |
+| [Backbase][Backbase] | | |
+| [Oracle Unity Customer Data Platform][Oracle Unity Customer Data Platform] | | |
+
 
 # How to achive
 1. Collect data
@@ -53,5 +56,9 @@ To work with direct connection APIs, you could make use of the [library](https:/
 
 --- 
 
+[Backbase]: https://www.backbase.com/
+[Oracle Unity Customer Data Platform]: https://www.oracle.com/hk/cx/customer-data-platform/
+[Microsoft Dynamics 365 Customer Insights]: https://dynamics.microsoft.com/en-sg/ai/customer-insights/
+[Power Automate]: https://powerautomate.microsoft.com/zh-tw/
 [Dynamics 365 Customer Insights - Connector reference]: https://learn.microsoft.com/en-us/connectors/customerinsights/
 [Dynamics 365 Customer Insights - Import Data]: https://learn.microsoft.com/en-us/dynamics365/customer-insights/get-started#step-2-import-data
