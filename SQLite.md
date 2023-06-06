@@ -11,7 +11,90 @@
 ``` HTML
 <script src="https://cdnjs.cloudflare.com/ajax/libs/sql.js/1.8.0/sql-wasm.js"></script>
 ```
+更多例子和相關文檔可於[SQLite官方網頁](https://sql.js.org/#/)查看  
 
+## 創建新數據庫
+``` JavaScript
+initSqlJs(config).then(function(SQL){
+      //Create the database
+      db = new SQL.Database();
+      // Run a query without reading the results
+      db.run("CREATE TABLE test (col1, col2);");
+      // Insert two rows: (1,111) and (2,222)
+      db.run("INSERT INTO test VALUES (?,?), (?,?)", [1,111,2,222]);
+
+      // Prepare a statement
+      const stmt = db.prepare("SELECT * FROM test WHERE col1 BETWEEN $start AND $end");
+      stmt.getAsObject({$start:1, $end:1}); // {col1:1, col2:111}
+
+      // Bind new values
+      stmt.bind({$start:1, $end:2});
+      while(stmt.step()) { //
+        const row = stmt.getAsObject();
+        console.log('Here is a row: ' + JSON.stringify(row));
+      }
+    });
+```
+
+## 導出數據庫
+**Method 1:**
+``` JavaScript
+dbFileElm.onchange = () => {
+  const f = dbFileElm.files[0];
+  const r = new FileReader();
+  r.onload = function() {
+    const Uints = new Uint8Array(r.result);
+    db = new SQL.Database(Uints);
+  }
+  r.readAsArrayBuffer(f);
+}
+```
+**Method 2:**
+``` JavaScript
+async function saveDatabase() {
+  // const db = new SQL.Database();
+  // [...](create the database)
+  const data = db.export();
+  const blob = new Blob([data], { type: 'application/octet-stream' });
+  saveAs(blob, 'filename.sqlite');
+  console.log('Database saved successfully.');
+}
+```
+
+## 導入數據庫
+**Method 1:**
+``` JavaScript
+const sqlPromise = initSqlJs({
+  locateFile: file => `https://path/to/your/dist/folder/dist/${file}`
+});
+const dataPromise = fetch("/path/to/database.sqlite").then(res => res.arrayBuffer());
+const [SQL, buf] = await Promise.all([sqlPromise, dataPromise])
+const db = new SQL.Database(new Uint8Array(buf));
+```
+**Method 2:**
+``` JavaScript
+async function loadDatabase() {
+  const input = document.createElement('input');
+  input.type = 'file';
+  input.accept = '.sqlite';
+  input.onchange = async function(e) {
+    const file = input.files[0];
+    const filebuffer = await file.arrayBuffer();
+    db = new gSql.Database(new Uint8Array(filebuffer));
+    console.log('Database loaded successfully.');
+  };
+  input.click();
+}
+```
+
+# 數據庫瀏覽器 (DB4S)
+[DB Browser for SQLite (DB4S)](https://sqlitebrowser.org/)提供一個高質量可視化的開源工具以便用戶新增、修改及設計SQLite數據庫檔案  
+同時支援Windows, macOS和Linux  
+
+# 參考文件
+| Application | Reference | 
+| --- | --- |
+| SQLite | [SQL.js：在浏览器中创建和查询一个关系数据库](https://segmentfault.com/a/1190000040529096) |
 
 
 [SQLite]: https://github.com/sql-js/sql.js/
