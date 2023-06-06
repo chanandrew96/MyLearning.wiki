@@ -7,6 +7,11 @@ Function:
   - Table data  
   - Key-Value data  
 There are pre-built model for process command documents (in US)  
+Form Recognizer is part of Azure Cognitive Service, and provided [list of features](https://learn.microsoft.com/en-us/azure/cognitive-services/language-service/overview)  
+
+| Features & Limitation | 
+| --- |
+| [Characteristics and limitations of Form Recognizer - Accuracy](https://learn.microsoft.com/en-us/legal/cognitive-services/form-recognizer/fr-characteristics-and-limitations) |
 
 ## Pre-Request for using Form Recognizer  
 To use Form Recognizer, you must create a Azure Pay-as-you-go account and create Form Recognizer Resource on Azure Portal  
@@ -38,8 +43,23 @@ There are 2 type of custom model:
 If you would like to use custom model, you must make use of [Form Recognizer v3.0 or above](https://learn.microsoft.com/zh-tw/azure/applied-ai-services/form-recognizer/containers/form-recognizer-container-install-run?view=form-recog-3.0.0&tabs=read)  
 
 ## Using Form Recognizer in container
-[GitHub Azure-Docs - Form Recognizer Container Configuration](https://github.com/MicrosoftDocs/azure-docs/blob/main/articles/applied-ai-services/form-recognizer/containers/form-recognizer-container-configuration.md)  
-Using Form Recognizer in container, you may reference to Azure Docs on GitHub  
+Using Form Recognizer in container, you may reference to Azure Docs on [GitHub](https://github.com/MicrosoftDocs/azure-docs/blob/main/articles/applied-ai-services/form-recognizer/containers/form-recognizer-container-configuration.md)) or [Microsoft Learn](https://learn.microsoft.com/en-us/azure/applied-ai-services/form-recognizer/containers/form-recognizer-container-install-run?view=form-recog-3.0.0&tabs=read)  
+You could find the Container Images from [Microsoft Artiface Registry](https://mcr.microsoft.com/en-us/catalog?search=form%20recognizer)  
+
+| Image | Source |
+| --- | --- |
+| [Azure Cognitive Services](https://hub.docker.com/_/microsoft-azure-cognitive-services) | Docker |
+| [Azure Cognitive Services Form Recognizer Studio](https://hub.docker.com/_/microsoft-azure-cognitive-services-form-recognizer-studio) | Docker |
+| [Azure Cognitive Services Form Recognizer Custom API](https://hub.docker.com/_/microsoft-azure-cognitive-services-form-recognizer-custom-api) | Docker |
+| [Azure Cognitive Services Form Recognizer Custom Supervised](https://hub.docker.com/_/microsoft-azure-cognitive-services-form-recognizer-custom-supervised) | Docker |
+| [Azure Cognitive Services Form Recognizer Studio](https://mcr.microsoft.com/en-us/product/azure-cognitive-services/form-recognizer/studio/about) | Microsoft Artifact Registry |
+| [Azure Cognitive Services Form Recognizer Custom Template 3.0](https://mcr.microsoft.com/en-us/product/azure-cognitive-services/form-recognizer/custom-template-3.0/about) | Microsoft Artifact Registry |
+
+
+
+
+## Latest udpates in Azure Form Recognizer
+[What's new in Azure Form Recognizer](https://learn.microsoft.com/en-us/azure/applied-ai-services/form-recognizer/whats-new?view=form-recog-3.0.0&tabs=csharp)  
 
 ## Reference
 [Form Recognizer 3.0 Documentation](https://learn.microsoft.com/pdf?url=https%3A%2F%2Flearn.microsoft.com%2Fzh-tw%2Fazure%2Fapplied-ai-services%2Fform-recognizer%2Ftoc.json%3Fview%3Dform-recog-3.0.0)  
