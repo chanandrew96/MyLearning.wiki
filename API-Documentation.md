@@ -1,8 +1,10 @@
 | Type | Documentation | Reference |
 | --- | --- | --- |
-| Specification with Tool | [Swagger](https://swagger.io/docs/specification/adding-examples/) | [Flask-RESTX][Flask-RESTX-Swagger] |
+| Specification | [Swagger](https://swagger.io/docs/specification/adding-examples/) | [Flask-RESTX][Flask-RESTX-Swagger] |
 | | | [Swagger Client](https://editor.leonh.space/2022/openapi/#swagger-client-yong-fa) |
+| Tool | [Swagger UI](https://swagger.io/tools/swagger-ui/) | Tool based on Swagger |
 | Tool | [Redoc](https://github.com/Redocly/redoc) | Using OpenAPI Standard (fka Swagger) |
+| Tool | [DapperDox](http://dapperdox.io/docs/overview) | Open-Source API documentation generator and server for OpenAPI Swagger specifications |
 | Specification | [OpenAPI](https://www.openapis.org/) | [Work with WebSphere Application Server Liberty (Java)](https://www.ibm.com/docs/zh-tw/was-liberty/base?topic=liberty-generating-rest-api-documentation-openapi) |
 | | | [FaskAPI + OpenAPI](https://editor.leonh.space/2022/openapi/#openapi-yu-fastapi) |
 
@@ -50,8 +52,9 @@ class MyResource(Resource):
 [Flask RestPlus VS flask-restx](https://www.libhunt.com/compare-flask-restplus-vs-flask-restx)  
 [月光下的Flask之旅系列 第 28 篇 - Day 28 Flask-RESTX](https://ithelp.ithome.com.tw/articles/10273719)  
 [Flask 学习-46.Flask-RESTX 生成 Swagger 文档入门教程](https://www.cnblogs.com/yoyoketang/p/16656220.html)  
-[Documenting with the decorator](https://flask-restx.readthedocs.io/en/latest/swagger.html#documenting-with-the-api-doc-decorator)
-
+[Documenting with the decorator](https://flask-restx.readthedocs.io/en/latest/swagger.html#documenting-with-the-api-doc-decorator)  
+[Flask API Documentation using Flask-Restx (Swagger for Flask)](https://abhtri.medium.com/flask-api-documentation-using-flask-restx-swagger-for-flask-84be13d70e0)  
+[Setting Up Swagger 2 with a Spring REST API Using Springfox](https://www.baeldung.com/swagger-2-documentation-for-spring-rest-api)  
 
 
 
