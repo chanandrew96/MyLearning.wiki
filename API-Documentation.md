@@ -5,6 +5,7 @@
 | Tool | [Swagger UI](https://swagger.io/tools/swagger-ui/) | Tool based on Swagger |
 | Tool | [Redoc](https://github.com/Redocly/redoc) | Using OpenAPI Standard (fka Swagger) |
 | Tool | [DapperDox](http://dapperdox.io/docs/overview) | Open-Source API documentation generator and server for OpenAPI Swagger specifications |
+| Tool | [42Crunch](https://42crunch.com/get-started/) | Create API Documentation based on OpenAPI with Swagger, also provided function for checking API Security |
 | Specification | [OpenAPI](https://www.openapis.org/) | [Work with WebSphere Application Server Liberty (Java)](https://www.ibm.com/docs/zh-tw/was-liberty/base?topic=liberty-generating-rest-api-documentation-openapi) |
 | | | [FaskAPI + OpenAPI](https://editor.leonh.space/2022/openapi/#openapi-yu-fastapi) |
 
