@@ -147,6 +147,9 @@ Support docker command
 ## Azure Container Instances
 Azure allow user to run Docker container on-demand in a managed and serverless environment  
 
+## Related - Kubernetes
+Check [Kubernetes](https://github.com/chanandrew96/MyLearning/wiki/Kubernetes-(K8s)) for more information about how to work Kubernetes with Docker
+
 ## References  
 [How to Dockerize a Flask Application
 ](https://www.freecodecamp.org/news/how-to-dockerize-a-flask-app/)  
