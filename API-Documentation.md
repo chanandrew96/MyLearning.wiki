@@ -44,10 +44,6 @@ class MyResource(Resource):
 ## Generate TypeScript using OpenAPI Documentation
 [真・用 OpenAPI 打通前後端任督二脈](https://editor.leonh.space/2022/openapi-ts-codegen/)  
 
-
-# [42crunch](https://42crunch.com/)
-
-
 # References
 [difference between Flask-RESTful and Flask-RESTx](https://stackoverflow.com/questions/71061348/difference-between-flask-restful-and-flask-restx)  
 [Flask RestPlus VS flask-restx](https://www.libhunt.com/compare-flask-restplus-vs-flask-restx)  
