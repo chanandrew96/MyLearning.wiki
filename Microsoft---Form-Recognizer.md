@@ -36,3 +36,15 @@ There are 2 type of custom model:
 - Custom Neural Model (custom document)  
 
 If you would like to use custom model, you must make use of [Form Recognizer v3.0 or above](https://learn.microsoft.com/zh-tw/azure/applied-ai-services/form-recognizer/containers/form-recognizer-container-install-run?view=form-recog-3.0.0&tabs=read)  
+
+## Using Form Recognizer in container
+[GitHub Azure-Docs - Form Recognizer Container Configuration](https://github.com/MicrosoftDocs/azure-docs/blob/main/articles/applied-ai-services/form-recognizer/containers/form-recognizer-container-configuration.md)  
+Using Form Recognizer in container, you may reference to Azure Docs on GitHub  
+
+## Reference
+[Form Recognizer 3.0 Documentation](https://learn.microsoft.com/pdf?url=https%3A%2F%2Flearn.microsoft.com%2Fzh-tw%2Fazure%2Fapplied-ai-services%2Fform-recognizer%2Ftoc.json%3Fview%3Dform-recog-3.0.0)  
+[Microsoft Learn - Use prebuilt Form Recognizer models](https://learn.microsoft.com/en-us/training/modules/use-prebuilt-form-recognizer-models/)  
+[Azure Products available by region](https://azure.microsoft.com/en-us/explore/global-infrastructure/products-by-region/?products=cognitive-services&regions=all)  
+[Language support for Form Recognizer](https://learn.microsoft.com/en-us/azure/applied-ai-services/form-recognizer/language-support?view=form-recog-3.0.0)  
+[Prerequisties - Install and run Form Recognizer containers](https://learn.microsoft.com/en-us/azure/applied-ai-services/form-recognizer/containers/form-recognizer-container-install-run?view=form-recog-3.0.0&tabs=custom#prerequisites)  
+[GitHub - Azure-Docs](https://github.com/MicrosoftDocs/azure-docs)  
