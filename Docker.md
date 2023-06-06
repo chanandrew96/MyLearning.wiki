@@ -144,6 +144,9 @@ You can use Docker Compose file to pack multiple application together
 [Nerdctl](https://github.com/containerd/nerdctl) is a docker-compatible CLI for containerd  
 Support docker command  
 
+## Azure Container Instances
+Azure allow user to run Docker container on-demand in a managed and serverless environment  
+
 ## References  
 [How to Dockerize a Flask Application
 ](https://www.freecodecamp.org/news/how-to-dockerize-a-flask-app/)  
@@ -155,4 +158,5 @@ Support docker command
 [Re-register the docker service](https://github.com/moby/moby/issues/27696#issue-184965250)  
 [Access an NVIDIA GPU](https://docs.docker.com/engine/reference/commandline/run/#gpus)  
 [Dockerize .Net Framework Application](https://github.com/ovishesh/Docker-NET472#running-a-simple-aspnet-472-framework-web-application-on-docker)  
+[Azure Container Instances documentation](https://learn.microsoft.com/en-us/azure/container-instances/?view=form-recog-3.0.0)  
 
