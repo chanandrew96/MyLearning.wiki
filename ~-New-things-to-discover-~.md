@@ -10,3 +10,14 @@
 [Copilot](https://www.google.com/search?q=copilot&rlz=1C1GCEU_zh-HKHK999HK999&oq=copil&aqs=chrome.0.0i67i433i650j69i57j0i67i650l2j0i67i433i650j0i67i650j0i512l4.2991j0j7&sourceid=chrome&ie=UTF-8)  
 [DBCC](https://learn.microsoft.com/en-us/sql/t-sql/database-console-commands/dbcc-showcontig-transact-sql?view=sql-server-ver16)  
 [Amazon CodeWhisperer](https://aws.amazon.com/tw/codewhisperer/)  
+
+# AI related
+| Name | Description |
+| --- | --- |
+| [Reclaim.AI](https://reclaim.ai/) | Team scheduler / Time Management for meetings |
+| [Socratic](https://socratic.org/) | Learning Tools |
+| [checklist.gg](https://checklist.gg/) | Check-list |
+| [Waitroom](https://waitroom.com/) | Solution for online meetings |
+| [Xembly](https://www.xembly.com/) | Schedule your tasks / For works |
+| [Mem.ai](https://get.mem.ai/?_gl=1*1omb7ev*_ga*MzA1MTA5MTE5LjE2ODYwMzc4MTg.*_ga_8RS1T2CFLQ*MTY4NjAzNzgxNy4xLjAuMTY4NjAzNzgxOS4wLjAuMA..) | Make memo for reminder |
+| [TopApps](https://topapps.ai/) | List AI tools for your discover |
