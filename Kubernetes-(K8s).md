@@ -1,5 +1,5 @@
 # Introduction
-Kubernetes is a system used to maintenance microservices, and allow to automated deploy & maintenance multi-container on multi-device
+Kubernetes is a open-source system used to maintenance microservices, and allow to automating deployment, scalling & management of multi-container on multi-device
 
 # Azure Kubernetes Service
 - Allow to transfer and deploy Kubernetes collection services on Azure  
