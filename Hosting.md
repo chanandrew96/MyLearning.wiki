@@ -33,4 +33,7 @@
 | Google Domains | | |
 
 ## Reference
-- [《賴田捕手：番外篇》第 37 天：用 Netlify 佈署前端網頁 (二)](https://ithelp.ithome.com.tw/articles/10257115)
+- [《賴田捕手：番外篇》第 37 天：用 Netlify 佈署前端網頁 (二)](https://ithelp.ithome.com.tw/articles/10257115)  
+- [使用 Cloud Build 打造無伺服器服務的自動化部署流程](https://mile.cloud/zh/resources/blog/Building-an-automated-serverless-deployment-pipeline-with-Cloud-Build_590)  
+- [CloudMile - #GCP手把手教學](https://mile.cloud/zh/resources/category/blog/32)  
+
