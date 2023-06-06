@@ -87,6 +87,8 @@ async function loadDatabase() {
 }
 ```
 
+## Stored Procedure
+
 # 數據庫瀏覽器 (DB4S)
 [DB Browser for SQLite (DB4S)](https://sqlitebrowser.org/)提供一個高質量可視化的開源工具以便用戶新增、修改及設計SQLite數據庫檔案  
 同時支援Windows, macOS和Linux  
@@ -96,6 +98,8 @@ async function loadDatabase() {
 | --- | --- |
 | SQLite | [SQL.js：在浏览器中创建和查询一个关系数据库](https://segmentfault.com/a/1190000040529096) |
 | SQLite | [sqlite3 WebAssembly & JavaScript Documentation Index](https://sqlite.org/wasm/doc/trunk/index.md) |
+| SQLite | [SQLite Stored Procedures](https://www.educba.com/sqlite-stored-procedures/) |
+| SQLite & GitHub | [Hosting SQLite databases on Github Pages](https://phiresky.github.io/blog/2021/hosting-sqlite-databases-on-github-pages/) |
 | DB4S | [DB Browser for SQLite](https://sqlitebrowser.org/) |
 
 
