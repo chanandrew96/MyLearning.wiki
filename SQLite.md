@@ -95,6 +95,8 @@ async function loadDatabase() {
 | Application | Reference | 
 | --- | --- |
 | SQLite | [SQL.js：在浏览器中创建和查询一个关系数据库](https://segmentfault.com/a/1190000040529096) |
+| SQLite | [sqlite3 WebAssembly & JavaScript Documentation Index](https://sqlite.org/wasm/doc/trunk/index.md) |
+| DB4S | [DB Browser for SQLite](https://sqlitebrowser.org/) |
 
 
 [SQLite]: https://github.com/sql-js/sql.js/
