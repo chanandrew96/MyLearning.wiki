@@ -22,6 +22,8 @@ Epsilon / Mathcal{E}
 
 
 # LaTeX document
+用於編寫可讀取的微積分文檔  
+[Latexhelp](https://latexhelp.com/)可搜索不同符號所對應的Latex command  
 
 
 # Reference
