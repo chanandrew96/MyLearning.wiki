@@ -21,3 +21,13 @@
 | [Xembly](https://www.xembly.com/) | Schedule your tasks / For works |
 | [Mem.ai](https://get.mem.ai/?_gl=1*1omb7ev*_ga*MzA1MTA5MTE5LjE2ODYwMzc4MTg.*_ga_8RS1T2CFLQ*MTY4NjAzNzgxNy4xLjAuMTY4NjAzNzgxOS4wLjAuMA..) | Make memo for reminder |
 | [TopApps](https://topapps.ai/) | List AI tools for your discover |
+
+# YouTube Learning Materials
+| Link |
+| --- |
+| [Keras Tutorial For Beginners | Keras For Deep Learning | Deep Learning Tutorial | Simplilearn](https://www.youtube.com/watch?v=pWp3PhYI-OU) |
+| [Learn PyTorch for deep learning in a day. Literally.](https://www.youtube.com/watch?v=Z_ikDlimN6A) |
+| [🔥Data Science Full Course 2022 | Data Science | Data Science For Beginners | Simplilearn](https://www.youtube.com/watch?v=xvEKQefqQ7A) |
+| [How Deep Neural Networks Work - Full Course for Beginners](https://www.youtube.com/watch?v=dPWYUELwIdM) |
+| [Session 1: Docker : Instructor-led Live Training on Docker Container | Basic to Expert](https://www.youtube.com/watch?v=-lpDRE3Fcj0) |
+| [🔥RPA UiPath Full Course | RPA UiPath Tutorial For Beginners | RPA Course | RPA Tutorial |Simplilearn](https://www.youtube.com/watch?v=t8GD483JBSA) |
