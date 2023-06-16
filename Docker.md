@@ -1,4 +1,3 @@
-# Docker
 ![Docker](https://www.freecodecamp.org/news/content/images/size/w1000/2021/11/docker-illustration-2.png)
 
 ## Installation
@@ -9,6 +8,10 @@ You could find the installer on [Docker offical website](https://www.docker.com/
 Install WSL2 Linux Core Update Patch from [Microsoft](https://learn.microsoft.com/zh-tw/windows/wsl/install-manual#step-4---download-the-linux-kernel-update-package)  
 [Download MSI Installer](https://wslstorestorage.blob.core.windows.net/wslblob/wsl_update_x64.msi)  
 Or you can execute command `wsl --update` to install the WSL
+
+### Run Docker in WSL without Docker Desktop
+[Run Docker in WSL Without Docker Desktop](https://linuxhint.com/run-docker-in-wsl-without-docker-desktop/)  
+Install docker in WSL using command `sudo apt install docker.io -y`, then you can execute the docker command  
 
 ## Docker Container
 - Include dependency, code
