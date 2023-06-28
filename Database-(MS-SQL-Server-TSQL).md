@@ -1,5 +1,5 @@
 # Create Trigger
-In SQL Server / TSQL, the trigger will fire as statement trigger, which means it will fire even there are no record affected  
+In SQL Server / TSQL, the trigger will fire as [statement trigger](https://dba.stackexchange.com/a/214783), which means it will fire even there are no record affected  
 It caused lock of resource and long loading time for executing the trigger  
 For [Optimizing DML Triggers](https://learn.microsoft.com/en-us/sql/t-sql/statements/create-trigger-transact-sql?view=sql-server-ver16#optimizing-dml-triggers), Microsoft officially suggested to check the affected row and return if no row affected  
 ``` SQL
@@ -8,6 +8,23 @@ RETURN;
 ```  
 [`ROWCOUNT_BIG()`](https://learn.microsoft.com/en-us/sql/t-sql/functions/rowcount-big-transact-sql?view=sql-server-ver16) will return the number of rows affected by the last statement executed  
 Remember to put this at the begining of the trigger without any statement before, and before the `SET NOCOUNT ON` (if any)  
+
+## Syntax in PL/SQL
+[CREATE TRIGGER statement (PL/SQL)](https://www.ibm.com/docs/en/db2/11.1?topic=plsql-create-trigger-statement)  
+[CREATE TRIGGER statement (oracle)](https://docs.oracle.com/javadb/10.10.1.2/ref/rrefsqlj43125.html)  
+``` SQL
+CREATE TRIGGER triggerName
+{ AFTER | NO CASCADE BEFORE } 
+{ INSERT | DELETE | UPDATE [ OF columnName [ , columnName ]* ] }
+ON tableName
+[ referencingClause ]
+[ FOR EACH { ROW | STATEMENT } ] [ MODE DB2SQL ] 
+triggeredSQLStatement
+```
+
+## Obtain the user name in Trigger/Stored procedure
+[[1](https://stackoverflow.com/questions/18535074/getting-current-user-with-a-sql-trigger)]: Use [system_user](http://technet.microsoft.com/en-us/library/ms179930.aspx) of [suser_name()](http://technet.microsoft.com/en-us/library/ms187934.aspx)  
+> **Reminder:** this will return the domain of the user as well (`domain_name\user_name`)  
 
 # Resolving performance issue
 ## Tools
