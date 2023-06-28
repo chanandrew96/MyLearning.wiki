@@ -5,7 +5,9 @@ For [Optimizing DML Triggers](https://learn.microsoft.com/en-us/sql/t-sql/statem
 ``` SQL
 IF (ROWCOUNT_BIG() = 0)
 RETURN;
-```
+```  
+[`ROWCOUNT_BIG()`](https://learn.microsoft.com/en-us/sql/t-sql/functions/rowcount-big-transact-sql?view=sql-server-ver16) will return the number of rows affected by the last statement executed  
+Remember to put this at the begining of the trigger without any statement before, and before the `SET NOCOUNT ON` (if any)  
 
 # Resolving performance issue
 ## Tools
