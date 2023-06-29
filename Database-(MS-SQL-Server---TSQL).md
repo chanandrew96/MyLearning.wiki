@@ -26,6 +26,9 @@ triggeredSQLStatement
 [[1](https://stackoverflow.com/questions/18535074/getting-current-user-with-a-sql-trigger)]: Use [system_user](http://technet.microsoft.com/en-us/library/ms179930.aspx) of [suser_name()](http://technet.microsoft.com/en-us/library/ms187934.aspx)  
 > **Reminder:** this will return the domain of the user as well (`domain_name\user_name`)  
 
+# SSIS
+Microsoft SQL Server Integration Services (SSIS) not supported in Free version of SQL Express  
+
 # Resolving performance issue
 ## Tools
 - [DBCC](https://learn.microsoft.com/en-us/sql/t-sql/database-console-commands/dbcc-showcontig-transact-sql?view=sql-server-ver16)  
@@ -56,6 +59,40 @@ ALTER INDEX [INDEX_KEY] ON [TABLE_NAME] REBUILD
 -- Sample
 ALTER INDEX PK__AMDItemD__727E838BA714CE58 ON AMDItemDetail REBUILD
 ```  
+
+# DBCC
+To execute DBCC in SSMS, you may need to enable SQLCMD Mode  
+![image](https://github.com/chanandrew96/MyLearning/assets/12830221/337a483f-c610-48ce-86ef-b80c81910714)  
+[Enable SQLCMD Scripting in Query Editor](https://learn.microsoft.com/en-us/sql/tools/sqlcmd/edit-sqlcmd-scripts-query-editor?view=sql-server-ver16#enable-sqlcmd-scripting-in-query-editor)  
+
+## Check Fragmentation
+Execute `DBCC SHOWCONTIG`  
+![image](https://github.com/chanandrew96/MyLearning/assets/12830221/7ae24375-5f9f-4496-bbda-f5c9d1426f75)  
+Check the Scan Density (掃描密度) for each table, there are fragmentation if the value is less than 100  
+Logical Scan Fragmentation (邏輯掃描碎片) with 0% is the best result  
+> If fragmentation is less than 5%, it is not worthy to perform reindex or index defrag  
+
+### Reindex with DBCC
+Execute `DBCC DBREINDEX` to perform reindex on all index  
+New index will be created and replace the old index  
+**Advantages:**
+- Rebuild the statistics
+- Can work faster with multi-processor on large and table with high fragmentation
+
+**Disadvantage:**
+- Take the table to Offline when reindexing
+- Require storage space 
+
+### Index Defrag with DBCC
+Execute `DBCC INDEXDEFRAG` to perform reindex on specific index  
+**Advantages:**
+- Smaller performance affect than reindex
+- Better work in production environment with no downtime
+
+**Disadvantage:**
+- Slow when working with large index
+- Dependcy on the server
+
 
 # References
 [RDS SQL Server - 最佳实践 - 高CPU使用率系列之索引缺失](https://developer.aliyun.com/article/72265)  
