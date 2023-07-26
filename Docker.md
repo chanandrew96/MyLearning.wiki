@@ -112,6 +112,31 @@ The MSSQL docker image is using Ubuntu, you may select and install the related U
 1. Copy the database backup image into the container and place to the Database Backup folder  
 2. Use sqlcmd command to restore the backup file to the container  
 
+### Sample Dockerfile to restore the database (SQL Server)
+```Dockerfile
+# Base image 
+FROM mcr.microsoft.com/mssql/server:2019-GA-ubuntu-16.04
+
+# Use SQL Server Express Edition
+ENV ACCEPT_EULA=Y MSSQL_PID=Express
+
+# Enable SA account 
+ENV ACCEPT_EULA=Y
+ENV SA_PASSWORD=YourStrong@Passw0rd
+
+# Copy backup file from Windows mount location
+COPY ./[DATABASE].bak /var/opt/mssql/backup/
+
+# Restore database 
+RUN /opt/mssql/bin/sqlservr & sleep 30 && /opt/mssql-tools/bin/sqlcmd -S localhost -U SA -P $SA_PASSWORD -Q "RESTORE DATABASE [DATABASE]FROM DISK='/var/opt/mssql/backup/[DATABASE].bak' WITH MOVE '[DATABASE]' TO '/var/opt/mssql/data/[DATABASE].mdf', MOVE '[DATABASE]_log' TO '/var/opt/mssql/data/[DATABASE].ldf'"  
+
+# Expose port 1433 
+EXPOSE 1433
+
+# Run SQL Server
+CMD ["/opt/mssql/bin/sqlservr"]
+```
+
 # Flask + Docker
 [實作 Dockerfile + flask 教學 (附GitHub完整程式)](https://www.maxlist.xyz/2020/01/11/docker-flask/)  
 
