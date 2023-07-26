@@ -1,6 +1,6 @@
 ![Docker](https://www.freecodecamp.org/news/content/images/size/w1000/2021/11/docker-illustration-2.png)
 
-## Installation
+# Installation
 - Docker Hub / Docker Windows  
 To start using Docker, you must install the Docker first  
 You could find the installer on [Docker offical website](https://www.docker.com/)  
@@ -9,20 +9,20 @@ Install WSL2 Linux Core Update Patch from [Microsoft](https://learn.microsoft.co
 [Download MSI Installer](https://wslstorestorage.blob.core.windows.net/wslblob/wsl_update_x64.msi)  
 Or you can execute command `wsl --update` to install the WSL
 
-### Run Docker in WSL without Docker Desktop
+## Run Docker in WSL without Docker Desktop
 [Run Docker in WSL Without Docker Desktop](https://linuxhint.com/run-docker-in-wsl-without-docker-desktop/)  
 Install docker in WSL using command `sudo apt install docker.io -y`, then you can execute the docker command  
 
-## Docker Container
+# Docker Container
 - Include dependency, code
 
-## Docker Image
+# Docker Image
 - Dockerfile that specific how the application run
 
-### Choose your Python Image on Docker Hub
+## Choose your Python Image on Docker Hub
 [Docker Hub - Python Image](https://hub.docker.com/_/python)  
 
-## Build Docker Image
+# Build Docker Image
 - Using Command Line  
   Execute `docker build --tag [YOUR TAG FOR THE IMAGE]`  
 - Visual Studio Code  
@@ -32,13 +32,13 @@ Then, right-click on the Dockerfile and select "Build Image..." option
 Insert the Image Tag, and the build will be started  
 ![image](https://user-images.githubusercontent.com/12830221/237058537-1cab1e83-4b03-4d34-a242-ff754ec08dbf.png)  
 
-## Run Image
+# Run Image
 Execute the command `docker images` to show all available images  
 Then execute command `docker run` or `docker run [IMAGE_NAME]` to run the image  
 Options:  
 - `-d`: Run in detached mode
 - `-p`: Specify the port to be exposed
-### Allow container to access NVIDIA GPU
+## Allow container to access NVIDIA GPU
 To allow docker container to use NVIDIA GPU, you can add `--gpus [GPU SELECTION]` in the `run` command  
 ``` console
 # Allow access to all GPUs
@@ -49,7 +49,7 @@ docker run -it --rm --gpus device=GPU-3a23c669-1f69-c64e-cf85-44e9b07e7a2a [IMAG
 docker run -it --rm --gpus '"device=0,2"' [IMAGE_NAME]
 ```
 
-## Docker Command
+# Docker Command
 `docker login -u "[USER_NAME]" -p "[PASSWORD]" docker.io`  
 Login to docker  
 `docker images`  
@@ -65,7 +65,7 @@ Create tag for the image (Remember to include your username for you to push the 
 `docker push [USER_NAME]/[IMAGE_NAME]:[TAG_NAME]`  
 Push your docker image to hub (You need to tag the image before push)  
 
-## Change docker build location on Windows
+# Change docker build location on Windows
 Go to folder `%USERPROFILE%\.docker` and create/open `daemon.json` file  
 Add below json content into the file  
 ``` Json
@@ -83,7 +83,7 @@ You could execute PowerShell command for the restart
 Restart-Service Docker
 ```
 
-## Change Docker Data Root on command line  
+# Change Docker Data Root on command line  
 Locate and add dockerd folder to your PATH parameter  
 The dockerd should locate at `C:\Program Files\Docker\Docker\resources` by default  
 ``` Console
@@ -101,21 +101,21 @@ dockerd --register-service --data-root e:\ProgramData\docker
 sc start docker
 ```
 
-## MSSQL in Docker  
+# MSSQL in Docker  
 [Docker Hub - MSSQL](https://docs.docker.com/samples/ms-sql/)  
 [awesome-compose](https://github.com/docker/awesome-compose)  
 The MSSQL docker image is using Ubuntu, you may select and install the related Ubuntu OS in order to process  
 (Check the "Full Tag Listing" on [Docker Hub](https://hub.docker.com/_/microsoft-mssql-server) for the Ubuntu Version you need)  
 
-### Restore database backup file into the container
+## Restore database backup file into the container
 [Microsoft Learn - Copy and Restore database backup file into the container](https://learn.microsoft.com/en-us/sql/linux/tutorial-restore-backup-in-sql-server-container?view=sql-server-ver16#copy-a-backup-file-into-the-container)  
 1. Copy the database backup image into the container and place to the Database Backup folder  
 2. Use sqlcmd command to restore the backup file to the container  
 
-## Flask + Docker
+# Flask + Docker
 [實作 Dockerfile + flask 教學 (附GitHub完整程式)](https://www.maxlist.xyz/2020/01/11/docker-flask/)  
 
-## Dockerize .Net Framework 4.x Application
+# Dockerize .Net Framework 4.x Application
 Below sample based on .Net Framework 4.7.2 and reference from [Running a simple ASP.NET 4.7.2 Framework Web application on Docker](https://github.com/ovishesh/Docker-NET472#running-a-simple-aspnet-472-framework-web-application-on-docker)  
 1. Create dockerfile
 ``` dockerfile
@@ -139,21 +139,40 @@ COPY --from=build /app/<path-to>/. ./
 ```
 2. Run docker build & run command  
 
-## Docker Compose File
+# Docker Compose File
 You can use Docker Compose file to pack multiple application together  
 [Reference for the docker-compose-file](https://learn.microsoft.com/zh-tw/visualstudio/docker/tutorials/tutorial-multi-container-app-mysql#create-a-docker-compose-file)  
 
-## Nerdctl
+# Nerdctl
 [Nerdctl](https://github.com/containerd/nerdctl) is a docker-compatible CLI for containerd  
 Support docker command  
 
-## Azure Container Instances
+# Azure Container Instances
 Azure allow user to run Docker container on-demand in a managed and serverless environment  
 
-## Related - Kubernetes
+# Related - Kubernetes
 Check [Kubernetes](https://github.com/chanandrew96/MyLearning/wiki/Kubernetes-(K8s)) for more information about how to work Kubernetes with Docker
 
-## References  
+# Troubleshoot
+## Docker no space left on device
+When you are using WSL on Windows for building the docker image, you may need check the disk space assigned to WSL (vhd file)  
+Reference to [Microsoft Document](https://learn.microsoft.com/en-us/windows/wsl/disk-space#how-to-expand-the-size-of-your-wsl-2-virtual-hard-disk), follow step below to expand the size of WSL2 Virtual Hard Disk  
+1. Shutdown all WSL instance  
+`wsl.exe --shutdown`  
+2. Find the path of your vhdx file  
+3. Start diskpart  
+`diskpart`  
+4. Select your vhdx file  
+`Select vdisk file="<pathToVHD>"`  
+5. Check assigned disk space for VHD  
+`detail vdisk`  
+6. Expand the disk space  
+`expand vdisk maximum=<sizeInMegaBytes>`  
+7. Exit Diskpart  
+`exit`  
+
+
+# References  
 [How to Dockerize a Flask Application
 ](https://www.freecodecamp.org/news/how-to-dockerize-a-flask-app/)  
 [Push error - requested access to the resource is denied](https://forums.docker.com/t/docker-push-error-requested-access-to-the-resource-is-denied/64468/10)  
