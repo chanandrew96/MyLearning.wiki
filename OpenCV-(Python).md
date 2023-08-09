@@ -7,6 +7,9 @@ For finding contours on image, we need to remove the noise as possible. Below ar
   3. [Image Blurring (Image Smoothing)](#Image-Blurring-Image-Smoothing)
   4. [CLAHE (Contrast Limited Adaptive Histogram Equalization)](#CLAHE)
   5. [Threshold](#threshold)
+  6. [Find Contours](#Find-Contours)
+  7. [Find Contours Area](#Find-Contours-Area)
+  8. [Draw contour](#Draw-contour)
 
 ### Read your image
 Before processing with the image, you will need to read the image using OpenCV  
@@ -87,12 +90,49 @@ Mode:
   - cv2.RETR_EXTERNAL: Only return the outest contour 只返回最外層的輪廓
   - cv2.RETR_CCOMP: Divided all layer into 2 layer (Internal & External)
 Method:
-  - cv2.CHAIN_APPROX_NONE
-  - cv2.CHAIN_APPROX_SIMPLE
+  - cv2.CHAIN_APPROX_NONE: Save all contours point on edge  
+  - cv2.CHAIN_APPROX_SIMPLE: Save contours corner point only
   - cv2.CHAIN_APPROX_TC89_L1: Similar to Teh-Chini chain
   - cv2.CHAIN_APPROX_TC89_KCOS: Similar to Teh-Chini chain
 ``` Python
 contours, hierarchy = cv2.findContours(img, cv2.RETR_TREE, cv2.CHAIN_APPROX_SIMPLE)
+```
+### Find Contours Reference
+[findContours函数参数详解](https://blog.csdn.net/dcrmg/article/details/51987348)  
+[Contours: Getting Stated](https://docs.opencv.org/4.x/d4/d73/tutorial_py_contours_begin.html)  
+
+
+## Find Contours Area
+Call `cv2.contourArea()` for the contour area
+``` Python
+cnt = contours[0]
+area = cv2.contourArea(cnt)
+```
+In case you want the contour with largest area, you could sort the contours list by contourArea first  
+``` Python
+cnts_Sorted = sorted(contours, key=cv2.contourArea, reverse=True)   
+```
+Or, you can directly get the contour with max contour area  
+``` Python
+c = max(contours, key = cv2.contourArea)
+x,y,w,h = cv2.boundingRect(c)
+```
+You could calculate and compare the area with the input image area  
+``` Python
+# Get the total area of input image in pixels
+total_pixels = img.shape[0] * img.shape[1]
+# Get the contour area ratio
+contour_ratio = contour_area / float(total_pixels) * 100
+# Get the non-contour area ratio
+non_contour_ratio = 100 - contour_ratio
+```
+
+## Draw contour
+Most of the time, you may like to check the contour return in image, you can draw the contour using cv2 also  
+``` Python
+# Create a empty image for drawing contours (using same shape as the input image)  
+img_contours = np.zeros(img.shape)
+cv2.drawContours(img_contours, contours, -1, (0,255,0), 3)
 ```
 
 # Post-processing & other operation for image in Python using OpenCV
