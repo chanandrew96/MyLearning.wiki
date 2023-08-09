@@ -132,6 +132,8 @@ Most of the time, you may like to check the contour return in image, you can dra
 ``` Python
 # Create a empty image for drawing contours (using same shape as the input image)  
 img_contours = np.zeros(img.shape)
+# Create a empty image for drawing contours (Custom the shape of the image)
+img_contours = np.zeros((height, width, channels), dtype = "uint8")
 cv2.drawContours(img_contours, contours, -1, (0,255,0), 3)
 ```
 
