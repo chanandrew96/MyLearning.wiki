@@ -82,8 +82,15 @@ ret,thresh_img = cv2.threshold(img, thresh, maxval, cv2.THRESH_BINARY)
 Calling `cv2.findContours`  
 Select difference mode and method  
 Mode: 
-  - cv2.RETR_TREE
-  - cv2.RETR_LIST: More effective, without 
+  - cv2.RETR_TREE: With parent-child relationship
+  - cv2.RETR_LIST: More effective, without parent-child relationship
+  - cv2.RETR_EXTERNAL: Only return the outest contour 只返回最外層的輪廓
+  - cv2.RETR_CCOMP: Divided all layer into 2 layer (Internal & External)
+Method:
+  - cv2.CHAIN_APPROX_NONE
+  - cv2.CHAIN_APPROX_SIMPLE
+  - cv2.CHAIN_APPROX_TC89_L1: Similar to Teh-Chini chain
+  - cv2.CHAIN_APPROX_TC89_KCOS: Similar to Teh-Chini chain
 ``` Python
 contours, hierarchy = cv2.findContours(img, cv2.RETR_TREE, cv2.CHAIN_APPROX_SIMPLE)
 ```
