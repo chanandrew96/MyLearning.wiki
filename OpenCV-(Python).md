@@ -94,3 +94,18 @@ Method:
 ``` Python
 contours, hierarchy = cv2.findContours(img, cv2.RETR_TREE, cv2.CHAIN_APPROX_SIMPLE)
 ```
+
+# Post-processing & other operation for image in Python using OpenCV
+## Crop Image
+``` Python
+img = cv2.imread("YOUR_IMG.png")
+crop_img = img[y:y+h, x:x+w]
+```
+## Shape of Image
+``` Python
+img = cv2.imread("YOUR_IMG.png")
+# If the image is not GrayScale/having multi-channels
+height, width, channels = img.shape
+# Else
+height, width= img.shape
+```
