@@ -10,6 +10,7 @@
 [Copilot](https://www.google.com/search?q=copilot&rlz=1C1GCEU_zh-HKHK999HK999&oq=copil&aqs=chrome.0.0i67i433i650j69i57j0i67i650l2j0i67i433i650j0i67i650j0i512l4.2991j0j7&sourceid=chrome&ie=UTF-8)  
 [DBCC](https://learn.microsoft.com/en-us/sql/t-sql/database-console-commands/dbcc-showcontig-transact-sql?view=sql-server-ver16)  
 [Amazon CodeWhisperer](https://aws.amazon.com/tw/codewhisperer/)  
+[Llama 2](https://huggingface.co/spaces/huggingface-projects/llama-2-7b-chat)  
 
 # AI related
 | Name | Description |
