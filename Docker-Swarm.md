@@ -38,6 +38,8 @@ services:
   - 設定Ubuntu的SSH Port `docker run -it ubuntu -p {remote_container_pot}:{container_ssh_port}
 
 ## 為Ubuntu Container安裝SSH元件
+[Reference: Install & Setup for SSH](https://hackmd.io/@jimmy801/SSH_docker)  
+[Reference: Create User](https://www.howtogeek.com/806104/create-linux-user/)  
 ``` shell
 * 進入Ubuntu Container
 docker exec -it {containerID_or_name} bash
@@ -75,6 +77,11 @@ apt-cache policy docker-ce
 sudo apt install docker-ce -y
 * Check Docker Status
 sudo systemctl status docker
+```
+
+## 安裝net-tools以查看IP Address
+``` shell
+sudo apt install net-tools
 ```
 
 # 以當前的Container新建為一個Image
