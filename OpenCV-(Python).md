@@ -1,3 +1,13 @@
+# Knowledge about image & color
+## RGB / HSV / HSL
+RGB:
+  - RGB使用RGB三種顏色顯示，亮度改變的時候三種顏色都會同時改變，人眼對這種顏色改變的敏感程度較低，常用於系統顯示，較少用於圖像處理  
+HSV:
+  - HSV基於三種元素: Hue(色調)、Saturation(飽和度)、Value，由於整體的色彩改變敏感度較高，比較多用於圖像識別  
+HLS:
+  - HLS基於三種元素: Hue(色調)、Saturation(飽和度)、Lightness(亮度)，
+  - 由於HLS中白色由亮度決定，而HSV中的白色由Saturation和Value共同決定，所以在檢測白色的時候使用HLS會更準確  
+
 # Contours
 For finding contours on image, we need to remove the noise as possible. Below are some common way to pre-process the image  
 
@@ -137,6 +147,18 @@ img_contours = np.zeros((height, width, channels), dtype = "uint8")
 cv2.drawContours(img_contours, contours, -1, (0,255,0), 3)
 ```
 
+## Get contour arc length
+Call `cv2.arcLength()`  
+``` Python
+perimeter = cv2.arcLength(cnt, True)
+```
+
+## Get contour with less points
+Use Douglas-Peucker algorithm to return contour with less points to form  
+``` Python
+approx = cv2.approxPolyDP(cnt, epsilon, True)
+```
+
 # Post-processing & other operation for image in Python using OpenCV
 ## Crop Image
 ``` Python
@@ -151,3 +173,11 @@ height, width, channels = img.shape
 # Else
 height, width= img.shape
 ```
+
+# Features Detection
+We can detect the features on image using `cv2.goodFeaturesToTrack()` in pixel level, or using `cv2.cornerSubPix()` in subpixel level  
+
+
+# OpenCV Python Reference
+[OpenCV-Python-Tutorial](https://github.com/makelove/OpenCV-Python-Tutorial)  
+[python opencv入门 轮廓特征（18）](https://blog.csdn.net/tengfei461807914/article/details/76626631)  
