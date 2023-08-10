@@ -1,0 +1,86 @@
+> Updated on 2023-08-10
+# 參考資料:
+  - [Docker官方文檔](https://docs.docker.com/get-started/swarm-deploy/#prerequisites)
+# Prerequisites 
+- 確認你的裝置上已安裝Docker Desktop
+- 查看docker swarm 是否已active (執行`docker system info`並查看輸出是否帶有`Swarm: active`)  
+  - 使用`docker swarm init`來開啟Docker Swarm
+  - 當前的Node將會以Manager Node加入
+# 介紹
+- 使用Swarm後，所有的Workload都會以服務(Services)的形式存在
+- 在有Swarm的物件(Object)都可以被stack files所描述及使用YAML來建立或清除Swarm環境  
+## YAML File範例
+``` YAML
+version: '3.7'
+
+services:
+  bb-app:
+    image: getting-started
+    ports:
+      - "8000:3000"
+```
+上面的YAML檔案會新建一個`service`的物件  
+在上面的Container中我們會使用`getting-started`的Image  
+`8000:3000`會要求Swarm將所有送到8000 port的traffic轉至3000 port  
+> Kubernetes Services和Swarm Services所指的並非同一樣東西  
+
+# 部署你的程式到Swarm
+要使用YAML檔案來部署你的程式到Swarm，請執行`docker stack deploy -c [YAML FILE.yaml] [APP NAME]`  
+查看已部署的所有Services `docker service ls`  
+
+# 移除已部署的程式
+執行`docker stack rm [APP NAME]`來移除已部署的程式  
+
+# 在Windows上使用Ubuntu的Docker Container
+[Reference: How To Install Docker on Ubuntu 20.04 and 22.04](https://phoenixnap.com/kb/install-docker-on-ubuntu-20-04)  
+- `docker pull ubuntu`提取Ubuntu Image  
+- `docker run -it ubuntu`使用Ubuntu Image新建並運行Container  
+  - 設定Ubuntu的SSH Port `docker run -it ubuntu -p {remote_container_pot}:{container_ssh_port}
+
+## 為Ubuntu Container安裝SSH元件
+``` shell
+* 進入Ubuntu Container
+docker exec -it {containerID_or_name} bash
+* 安裝ssh
+apt-get update && apt-get install -y ssh
+* 重啟Container後，重啟SSH
+/etc/init.d/ssh restart
+* 新建一個User用於SSH
+sudo useradd -s /bin/bash -m {user}
+sudo passwd {user}
+```
+使用ssh連接
+  `ssh {user}@{IP address} -p {port_number}`
+
+## 為Ubuntu Container安裝Docker元件
+由於Ubuntu Image中沒有帶有docker元件，我們需要自行安裝  
+- 查看sudo是否已安裝 `find /etc/sudoers.d`
+``` shell
+* Update apt
+apt-get update
+* Install sudo
+apt-get install sudo
+* Update the Package Repository
+sudo apt update
+* Install Prerequisite Packages
+sudo apt install apt-transport-https ca-certificates curl software-properties-common -y
+* Add GPG Key
+curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
+curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo gpg --dearmor -o /etc/apt/trusted.gpg.d/docker-archive-keyring.gpg
+* Add Docker Repository
+sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu $(lsb_release -cs) stable"
+* Specify Installation Source
+apt-cache policy docker-ce
+* Install Docker
+sudo apt install docker-ce -y
+* Check Docker Status
+sudo systemctl status docker
+```
+
+# 以當前的Container新建為一個Image
+[Reference](https://stackoverflow.com/a/26622041)  
+- 停止運行當前的Container  
+  `docker stop {container_name}`
+- Commit你的Container  
+  `docerk commit {container_name} {image_name}`
+
