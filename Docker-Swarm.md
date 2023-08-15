@@ -91,3 +91,5 @@ sudo apt install net-tools
 - Commit你的Container  
   `docerk commit {container_name} {image_name}`
 
+# 查看當前Docker Swarm網絡中的所有節點
+`docker node ls`  
