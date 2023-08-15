@@ -105,5 +105,19 @@ docker container ls -a
 ## 啟動一個已存在的Container
 `docker start -ai [ID]`
 
+# Networking for Container
+每個Container在預設狀況下都給予了一個獨立的網絡，不能與Host或其他Container交流  
+## 查看現有的Network  
+下面的這個命令會列出所有存在的Network及其對應的Network Drive & Scope  
+`docker network ls`
+## 使用Host Networking
+透過`docker network ls`我們應該可以看到有一個`host`的Network，我們可以設定Container使用這個網絡以連接到Host的網絡  
+``` shell
+* Start container with specific network
+docker run --net=host <image-name>
+* Update the network use
+docker network connect <network-name> <container-name>
+```
+
 # 查看當前Docker Swarm網絡中的所有節點
 `docker node ls`  
