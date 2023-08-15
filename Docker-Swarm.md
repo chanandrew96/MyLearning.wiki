@@ -119,5 +119,18 @@ docker run --net=host <image-name>
 docker network connect <network-name> <container-name>
 ```
 
+# Services on Container
+## 查看當前Container上正在運行的服務
+`sudo service --status-all`
+## Services運作
+``` shell
+* Start Service
+sudo service <service-name> start
+* Restart
+sudo service <service-name> restart
+* Status
+sudo service <service-name> status
+```
+
 # 查看當前Docker Swarm網絡中的所有節點
 `docker node ls`  
