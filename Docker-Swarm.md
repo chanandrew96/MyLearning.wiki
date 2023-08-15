@@ -84,14 +84,15 @@ sudo systemctl status docker
 sudo apt install net-tools
 ```
 
-# 以當前的Container新建為一個Image
+# 上手Container
+## 以當前的Container新建為一個Image
 [Reference](https://stackoverflow.com/a/26622041)  
 - 停止運行當前的Container  
   `docker stop {container_name}`
 - Commit你的Container  
   `docerk commit {container_name} {image_name}`
 
-# 查看所有Container
+## 查看所有Container
 ``` shell
 * List all running containers
 docker ps
@@ -101,7 +102,7 @@ docker ps -a
 docker container ls -a
 ```
 
-# 啟動一個已存在的Container
+## 啟動一個已存在的Container
 `docker start -ai [ID]`
 
 # 查看當前Docker Swarm網絡中的所有節點
