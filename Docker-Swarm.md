@@ -91,5 +91,18 @@ sudo apt install net-tools
 - Commit你的Container  
   `docerk commit {container_name} {image_name}`
 
+# 查看所有Container
+``` shell
+* List all running containers
+docker ps
+docker container ls 
+* List all containers (Included container not running)
+docker ps -a
+docker container ls -a
+```
+
+# 啟動一個已存在的Container
+`docker start -ai [ID]`
+
 # 查看當前Docker Swarm網絡中的所有節點
 `docker node ls`  
