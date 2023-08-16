@@ -35,7 +35,9 @@ services:
 [Reference: How To Install Docker on Ubuntu 20.04 and 22.04](https://phoenixnap.com/kb/install-docker-on-ubuntu-20-04)  
 - `docker pull ubuntu`提取Ubuntu Image  
 - `docker run -it ubuntu`使用Ubuntu Image新建並運行Container  
-  - 設定Ubuntu的SSH Port `docker run -it ubuntu -p {host_IP}:{host_port}:{container_ssh_port}`
+  - 設定Ubuntu的SSH Port  
+    緊記Image的名稱必須放於所有Arguments的後方  
+  `docker run -it -p {host_IP}:{host_port}:{container_ssh_port} ubuntu`
 
 ## 為Ubuntu Container安裝SSH元件
 [Reference: Install & Setup for SSH](https://hackmd.io/@jimmy801/SSH_docker)  
