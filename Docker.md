@@ -101,16 +101,31 @@ dockerd --register-service --data-root e:\ProgramData\docker
 sc start docker
 ```
 
+# Swap Memory
+Before moving to setting Memory limit in Docker, here are some concept about Swap Memory  
+If running out of physical memory (RAM), virtual memory can be used, which will store data in memory on disk  
+However, reading from disk will slows down the performance  
+
 # CPU & Memory limit in Docker
+It is important to set the memory limit for each container, since OOME (Out Of Memory Exception) will be throw and starts killing any processes (Include docker & system process)  
+It turns out may caused docker or system process killed  
 ## Memory
-We can set memory limit that container can use (Maximun of memory)  
+We can set memory limit that container can use (Maximum of memory)  
+The minumum allowed value is 6m (6MB)  
 In below sample command, we limited the nginx container only allow to use 512MB memory  
 `docker run -m 512m nginx`  
-Or, we can set reservation for each container (Minimun of memory)  
+If `--memory-swap` is not set, the container is allowed to use 2 times of the memory set in `-m`/`--memory`. In above sample, the nginx container will allowed to use in total 1024MB memory and swap  
+By setting a higher value in `--memory-swap` allow container to use (swap - memory) swap memory  
+To prevent container use memory swap, set `--memory-swap` with same value set in `--memory`  
+Setting swap memory can help to decrease the chances from throwing OOME  
+Or, we can set reservation for each container (Minimum of memory), it will works when the host machine detected with contention or low memory  
 In below sample command, we set 256MB memory reserved for nginx and 512MB memory for maximun  
 `docker run -m 512m --memory-reservation=256m nginx`  
+### References
+[Docker Container Memory Limits Explained](https://www.thorsten-hans.com/limit-memory-for-docker-containers/)  
+![Swap Memory](https://www.thorsten-hans.com/limit-memory-for-docker-containers/images/docker-memory-2.png)  
 ## CPU
-We can set CPUs limit (Maximun of CPUs)  
+We can set CPUs limit (Maximum of CPUs)  
 In below sample command, we limit 2 CPUs allowed for container to use  
 `docker run --cpus=2 nginx`  
 Or, we can set the priority for container  
