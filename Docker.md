@@ -101,6 +101,39 @@ dockerd --register-service --data-root e:\ProgramData\docker
 sc start docker
 ```
 
+# CPU & Memory limit in Docker
+## Memory
+We can set memory limit that container can use (Maximun of memory)  
+In below sample command, we limited the nginx container only allow to use 512MB memory  
+`docker run -m 512m nginx`  
+Or, we can set reservation for each container (Minimun of memory)  
+In below sample command, we set 256MB memory reserved for nginx and 512MB memory for maximun  
+`docker run -m 512m --memory-reservation=256m nginx`  
+## CPU
+We can set CPUs limit (Maximun of CPUs)  
+In below sample command, we limit 2 CPUs allowed for container to use  
+`docker run --cpus=2 nginx`  
+Or, we can set the priority for container  
+Defaul each container with 1024, higher number with higher priority  
+`docker run --cpus=2 --cpu-shares=2000 nginx`  
+## Docker-compose file setting (CPUs & Memory)  
+For detail, you can reference to [Baeldung tutorial](https://www.baeldung.com/ops/docker-memory-limit#compose)  
+```
+services:
+  service:
+    image: nginx
+    deploy:
+        resources:
+            limits:
+              cpus: 0.50
+              memory: 512M
+            reservations:
+              cpus: 0.25
+              memory: 128M
+```
+## Verify the setting
+We can verify the limit we set by command `docker stats`  
+
 # MSSQL in Docker  
 [Docker Hub - MSSQL](https://docs.docker.com/samples/ms-sql/)  
 [awesome-compose](https://github.com/docker/awesome-compose)  
