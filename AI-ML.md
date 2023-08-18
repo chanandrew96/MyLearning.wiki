@@ -32,3 +32,6 @@ Chinese Labeled text data
 # Data Annotation
 ## Doccano
 ## Label Studio
+
+# Text Detection
+## [clovaai](https://github.com/clovaai)/[deep-text-recognition-benchmark](https://github.com/clovaai/deep-text-recognition-benchmark)
