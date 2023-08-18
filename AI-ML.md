@@ -31,3 +31,4 @@ Chinese Labeled text data
 
 # Data Annotation
 ## Doccano
+## Label Studio
