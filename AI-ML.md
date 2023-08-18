@@ -28,3 +28,6 @@ Chinese Labeled text data
 
 # Neural Network
 ## [用Python实现神经网络（附完整代码）！](https://blog.csdn.net/Datawhale/article/details/110458691)  
+
+# Data Annotation
+## Doccano
