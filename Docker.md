@@ -212,8 +212,8 @@ COPY --from=build /app/<path-to>/. ./
 ```
 2. Run docker build & run command  
 
-# Docker Compose File
-Docker Compose allowwed us to start and connect multiple container  
+# Docker Compose
+Docker Compose allowed us to start and connect multiple container  
 We can start multiple container, which marked in the `yaml` file by using the command `docker compose up`  
 Or we can stop all container in `yaml` file by `docker compose down`, even delete all related container by `docker compose rm`  
 You can use Docker Compose file to pack multiple application together  
@@ -231,6 +231,12 @@ services:
       image: "redis:alpine"
 ```
 The sample above copied from [Docker Docs](https://docs.docker.com/compose/gettingstarted/)  
+
+# Docker Stack
+If you are using Docker Swarm, you may use Docker Stack besides from Docker-compose (`docker stack deploy`)  
+Using Docker Stack can set the number of instances and replicas for the containers  
+Since `build` command is not supported in Docker Stack (the `build` in `yaml` file cannot be processed using Docker Stack), `docker build` is needed for building the image before passing into Docker Stack. And update the `yaml` file to include the image `image: <image-name>`  
+[Reference for converting the yaml file from Docker Compose to Docker Stack](https://www.libe.net/en-docker-swarm)  
 
 # Nerdctl
 [Nerdctl](https://github.com/containerd/nerdctl) is a docker-compatible CLI for containerd  
