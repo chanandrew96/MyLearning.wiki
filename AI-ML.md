@@ -44,5 +44,6 @@ Chinese Labeled text data
 # Data Set
 ## CUDA
 ## SQUAD
+## DocVQA
 
 # CRF Model
