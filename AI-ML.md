@@ -36,3 +36,11 @@ Chinese Labeled text data
 # Text Detection
 ## [clovaai](https://github.com/clovaai)/[deep-text-recognition-benchmark](https://github.com/clovaai/deep-text-recognition-benchmark)
 ## [clovaai](https://github.com/clovaai)/[CRAFT-pytorch](https://github.com/clovaai/CRAFT-pytorch)
+
+# Donut
+
+# Document Question Answering Model
+
+# CUDA
+
+# CRF Model
