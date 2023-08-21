@@ -213,8 +213,24 @@ COPY --from=build /app/<path-to>/. ./
 2. Run docker build & run command  
 
 # Docker Compose File
+Docker Compose allowwed us to start and connect multiple container  
+We can start multiple container, which marked in the `yaml` file by using the command `docker compose up`  
+Or we can stop all container in `yaml` file by `docker compose down`, even delete all related container by `docker compose rm`  
 You can use Docker Compose file to pack multiple application together  
 [Reference for the docker-compose-file](https://learn.microsoft.com/zh-tw/visualstudio/docker/tutorials/tutorial-multi-container-app-mysql#create-a-docker-compose-file)  
+## Sample Docker Compose file (`yaml` file)
+Using the `yaml` file below will build current folder for web application and host on port 8000 (mapping with default port 5000 for Flask application), also start redis using the image `redis:alpine`  
+``` yaml
+version: '2'
+services:
+  web:
+    build: .
+    ports:
+      - "8000:5000:
+    redis:
+      image: "redis:alpine"
+```
+The sample above copied from [Docker Docs](https://docs.docker.com/compose/gettingstarted/)  
 
 # Nerdctl
 [Nerdctl](https://github.com/containerd/nerdctl) is a docker-compatible CLI for containerd  
