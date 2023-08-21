@@ -134,5 +134,13 @@ sudo service <service-name> restart
 sudo service <service-name> status
 ```
 
+# Visualizer
+在Docker Hub上提供了一個參考項目 - [Docker Swarm Visualizer](https://hub.docker.com/r/dockersamples/visualizer)可以用於提供一個網頁用於顯示當前的Docker Swarm中所使用的節點及在各節點上運行中的程式  
+```shell
+docker pull dockersamples/visualizer
+```
+透過提供的界面可以更直觀地知道Docker Swarm當前的運行狀態  
+![Docker Swarm Visualizer](https://github.com/dockersamples/docker-swarm-visualizer/raw/master/nodes.png)  
+
 # 查看當前Docker Swarm網絡中的所有節點
 `docker node ls`  
