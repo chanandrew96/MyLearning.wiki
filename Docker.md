@@ -266,6 +266,13 @@ Reference to [Microsoft Document](https://learn.microsoft.com/en-us/windows/wsl/
 7. Exit Diskpart  
 `exit`  
 
+## Docker Engine failed to run after installed 
+Try to reinstall Docker & WSL
+``` Powershell
+# Execute after uninstalled Docker Desktop to clean up
+wsl --unregister docker-desktop
+wsl --unregister docker-desktop-data
+```
 
 # References  
 [How to Dockerize a Flask Application
