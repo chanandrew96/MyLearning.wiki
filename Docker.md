@@ -268,12 +268,17 @@ Reference to [Microsoft Document](https://learn.microsoft.com/en-us/windows/wsl/
 
 ## Docker Engine failed to run after installed / Stuck at Docker is starting 
 1. Try to reinstall Docker & WSL
+``` shell
+# Uninstall Docker Desktop via Command
+"<Docker-Desktop-Installer>" "uninstall"
+```
 ``` Powershell
 # Execute after uninstalled Docker Desktop to clean up
 wsl --unregister docker-desktop
 wsl --unregister docker-desktop-data
 ```
 2. Switch to Windows Container in Docker Desktop and switch back after Docker Engine started
+3. Delete `%appdata%\Docker\settings.json` file, or check if any syntax error in the Json file ([Reference](https://forums.docker.com/t/solved-docker-failed-to-start-docker-desktop-for-windows/106976/7))
 
 # References  
 [How to Dockerize a Flask Application
