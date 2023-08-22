@@ -267,7 +267,7 @@ Reference to [Microsoft Document](https://learn.microsoft.com/en-us/windows/wsl/
 `exit`  
 
 ## Docker Engine failed to run after installed / Stuck at Docker is starting 
-1. Try to reinstall Docker & WSL
+1. Try to reinstall Docker & WSL (Tested worked)
 ``` shell
 # Uninstall Docker Desktop via Command
 "<Docker-Desktop-Installer>" "uninstall"
