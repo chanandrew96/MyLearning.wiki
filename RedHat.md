@@ -50,4 +50,9 @@ spec:
 使用命令`podman play kube <YAML-File-Name>`執行預先寫好的YAML檔案  
 當你刪除由這個檔案建立的Pod時，其相關的Container也會用時刪除  
 
-
+# 防火牆設定
+設定Port Forwarding  
+``` sh
+sudo firewall-cmd --add-forward-port=port=<Port-Number>:proto=<Protocol>:toport=<To-Port-Number>
+sydo firewall-cmd --add-forward-port=port=8080:proto=tcp:toport=8080
+```
