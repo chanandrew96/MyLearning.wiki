@@ -1,3 +1,9 @@
+# 安裝套件
+RedHat使用`yum`來安裝套件  
+``` sh
+sudo yum install <Package-Name>
+```
+
 # Podman
 ## 命令 Commands
 - 列出所有Images  
