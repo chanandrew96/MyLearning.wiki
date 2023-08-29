@@ -26,6 +26,10 @@ sudo yum install <Package-Name>
   ```
   podman pod rm <Pod-Name>
   ```
+- 使用已知的Image來建立和啟動Container
+  ```
+  podman run <Image-Name> -e <Parameter-Name>='<Parameter-Value>' -e <Parameter-Name>='<Parameter-Value>'
+  ```
 
 ## 使用YAML檔案同時建立多個Container 
 使用YAML可以同時建立多個Container，會把這些Container放到同一個Pod中  
