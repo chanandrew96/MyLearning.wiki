@@ -58,5 +58,5 @@ spec:
 設定Port Forwarding  
 ``` sh
 sudo firewall-cmd --add-forward-port=port=<Port-Number>:proto=<Protocol>:toport=<To-Port-Number>
-sydo firewall-cmd --add-forward-port=port=8080:proto=tcp:toport=8080
+sudo firewall-cmd --add-forward-port=port=8080:proto=tcp:toport=8080
 ```
