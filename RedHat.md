@@ -14,6 +14,10 @@ sudo yum install <Package-Name>
   ```
   podman ps -a
   ```
+- 停止正在運行的Container
+  ```
+  podman stop <Container-ID/Container-Name>
+  ```
 - 刪除Container
   ```
   podman rm <Container-Name>
