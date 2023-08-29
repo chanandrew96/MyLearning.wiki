@@ -232,6 +232,13 @@ services:
 ```
 The sample above copied from [Docker Docs](https://docs.docker.com/compose/gettingstarted/)  
 
+## Start Container by `yaml` file
+Execute command with specific `yaml` file  
+``` sh
+docker compose -f <yaml-file> up
+docker compose -f <yaml-file> down
+```
+
 # Docker Stack
 If you are using Docker Swarm, you may use Docker Stack besides from Docker-compose (`docker stack deploy`)  
 Using Docker Stack can set the number of instances and replicas for the containers  
