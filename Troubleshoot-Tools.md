@@ -51,3 +51,8 @@ For more parameters, check the list on [GitHub](https://github.com/Microsoft/dis
 ``` sh
 tracert <IP-Address>
 ```
+### SSH
+#### Upload all files & folder in current directory from Host to Remote
+``` sh
+scp -r * <Remote-User>@<Remote-Server-IP>:<Folder-Need-To-Be-Exist>
+```
