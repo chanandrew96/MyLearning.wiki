@@ -3,6 +3,11 @@ RedHat使用`yum`來安裝套件
 ``` sh
 sudo yum install <Package-Name>
 ```
+``` sh
+yum install git
+yum install python3
+yum install python3-pip
+```
 
 # Podman
 ## 命令 Commands
@@ -57,6 +62,18 @@ spec:
 ```
 使用命令`podman play kube <YAML-File-Name>`執行預先寫好的YAML檔案  
 當你刪除由這個檔案建立的Pod時，其相關的Container也會用時刪除  
+
+# Podman-Compose
+## 安裝`pip`及`podman-compose`
+``` sh
+yum install python3-pip
+pip install podman-compose
+```
+## 安裝`podman-plugins` & `dnsmasq`
+根據[這網站的教學](https://dale-bingham-soteriasoftware.medium.com/how-i-got-my-docker-compose-yml-to-work-switching-to-podman-compose-5252856c6eea)，我們在直接使用Podman-compose來執行Docker-compose的`yml`檔案前我們需要安裝`podman-plugins` & `dnsmasq`  
+``` sh
+yum install podman-plugins
+```
 
 # 防火牆設定
 設定Port Forwarding  
