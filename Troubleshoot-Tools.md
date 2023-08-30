@@ -65,3 +65,7 @@ Give Read, Write, and Execute to everyone.
 ``` sh
 chmod ugo+rwx <Folder-Name>
 ```
+Sample: Give Read, Write Execute permission to everyone and apply to all folder & files in current directory
+``` sh
+chmod ugo+rwx *
+```
