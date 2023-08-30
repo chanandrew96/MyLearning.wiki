@@ -44,3 +44,10 @@ For more parameters, check the list on [GitHub](https://github.com/Microsoft/dis
 #### Replacement of DISKSPD
 - IOMeter  
 - FIO (More friendly for Linux)  
+
+## Network related
+### `tracert`
+`tracert` can trace the routing path between two IP, you can use it to check which IP connected between your Windows and the Server/device you want to connect  
+``` sh
+tracert <IP-Address>
+```
