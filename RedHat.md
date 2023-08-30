@@ -74,6 +74,10 @@ pip install podman-compose
 ``` sh
 yum install podman-plugins
 ```
+## 使用podman-compose執行docker-compose `yml`檔案
+``` sh
+podman-compose -f <yml-file> up -d
+```
 
 # 防火牆設定
 設定Port Forwarding  
