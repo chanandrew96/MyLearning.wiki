@@ -58,3 +58,10 @@ scp -rp * <Remote-User>@<Remote-Server-IP>:<Folder-Need-To-Be-Exist>
 * Copy with hidden file
 scp -rp <Full-Folder-Path>\. <Remote-User>@<Remote-Server-IP>:<Folder-Need-To-Be-Exist>
 ```
+
+## Linux related
+### Permission
+Give Read, Write, and Execute to everyone.
+``` sh
+chmod ugo+rwx <Folder-Name>
+```
