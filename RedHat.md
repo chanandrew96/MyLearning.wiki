@@ -40,6 +40,19 @@ yum install python3-pip
   podman run <Image-Name> -e <Parameter-Name>='<Parameter-Value>' -e <Parameter-Name>='<Parameter-Value>'
   ```
 
+### 在Podman中使用`-v` (Mounting Volume)
+使用`-v`的時候有可能在運行Pod的時候出現Access Denied的問題，可用以下其中一個解決方式  
+1. 在`podman run`或`podman create`中加上`--security-opt label=disable`  
+[例子](https://github.com/containers/podman/issues/3683#issuecomment-517237050)：
+``` sh
+podman run -it --rm -v /var/data:/sqm  --security-opt label=disable  docker.io/library/alpine sh 
+```
+2. 在`-v`後加上`:Z`
+[例子](https://github.com/containers/podman/issues/3683#issuecomment-517239831)：
+``` sh
+podman run -it --rm -v /var/data:/sqm:Z docker.io/library/alpine sh
+```
+
 ## 使用YAML檔案同時建立多個Container 
 使用YAML可以同時建立多個Container，會把這些Container放到同一個Pod中  
 ``` YAML
