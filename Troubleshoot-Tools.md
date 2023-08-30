@@ -54,5 +54,7 @@ tracert <IP-Address>
 ### SSH
 #### Upload all files & folder in current directory from Host to Remote
 ``` sh
-scp -r * <Remote-User>@<Remote-Server-IP>:<Folder-Need-To-Be-Exist>
+scp -rp * <Remote-User>@<Remote-Server-IP>:<Folder-Need-To-Be-Exist>
+* Copy with hidden file
+scp -rp <Full-Folder-Path>\. <Remote-User>@<Remote-Server-IP>:<Folder-Need-To-Be-Exist>
 ```
