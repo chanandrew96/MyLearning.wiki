@@ -47,7 +47,7 @@ yum install python3-pip
 ``` sh
 podman run -it --rm -v /var/data:/sqm  --security-opt label=disable  docker.io/library/alpine sh 
 ```
-2. 在`-v`後加上`:Z`
+2. 在`-v`後加上`:Z`  
 [例子](https://github.com/containers/podman/issues/3683#issuecomment-517239831)：
 ``` sh
 podman run -it --rm -v /var/data:/sqm:Z docker.io/library/alpine sh
