@@ -74,6 +74,7 @@ spec:
 
 ```
 使用命令`podman play kube <YAML-File-Name>`執行預先寫好的YAML檔案  
+使用`podman kube down <YAML-File-Name>`來停止及刪除由`yml`檔建立的Container
 當你刪除由這個檔案建立的Pod時，其相關的Container也會用時刪除  
 
 # Podman-Compose
