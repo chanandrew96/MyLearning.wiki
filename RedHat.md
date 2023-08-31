@@ -100,6 +100,12 @@ sudo firewall-cmd --add-forward-port=port=8080:proto=tcp:toport=8080
 ```
 
 # 轉換Docker Compose的`yml`檔為Podman可用的kubernetes `yml`檔
+## 更新`yml`檔使用`.env`中的數值
+如果在`yml`檔中使用了`${}`的方法來取得`.env`檔中的數值，我們可以以下面的命令更新並取得帶有數值的`yml`檔用於轉換  
+> 記得需要把.env檔放於yml檔的相同路徑
+``` sh
+docker compose -f <original-yml-file> config > <output-yml-file>
+```
 ## 使用`kompose`
 ``` sh
 kompose convert -f <Docker-Compose-yml-file>
