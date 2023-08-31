@@ -98,3 +98,9 @@ podman-compose -f <yml-file> up -d
 sudo firewall-cmd --add-forward-port=port=<Port-Number>:proto=<Protocol>:toport=<To-Port-Number>
 sudo firewall-cmd --add-forward-port=port=8080:proto=tcp:toport=8080
 ```
+
+# 轉換Docker Compose的`yml`檔為Podman可用的kubernetes `yml`檔
+## 使用`kompose`
+``` sh
+kompose convert -f <Docker-Compose-yml-file>
+```
