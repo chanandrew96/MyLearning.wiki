@@ -6,6 +6,8 @@ For using embed block to show PDF, you could add parameters into the src url to 
 ```
 For detail of parameters, you can reference to [Adobe Document - Parameters for Opening PDF Files](https://pdfobject.com/pdf/pdf_open_parameters_acro8.pdf)  
 
+# Make changes on PDF in C#
+You may need to make use of [Ghostscript](https://www.ghostscript.com/licensing/)  
 # PDFSharp (C#)
 [Reference](https://forum.pdfsharp.net/viewtopic.php?f=2&t=2652)  
 Save changes to PDF with image changes on WinForm  
