@@ -51,3 +51,15 @@ if (int.TryParse(txtPageNum.Text, out int pageNum))
   document.Dispose();
 }
 ```
+
+# Draw Highlight with PDFSharp (C#)
+``` C#
+XPen border = new XPen(XColor.FromKnownColor(XKnownColor.Blue));
+XSolidBrush brush = new XSolidBrush(XColor.FromArgb(64, 238, 255, 0));
+PointF x = new PointF(x, y);
+PointF y = new PointF(x, y);
+float width = 100;
+float height = 100;
+XRect rect = new XRect(x, y, width, height);
+g.DrawRectangle(border, brush, rect);
+```
