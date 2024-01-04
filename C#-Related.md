@@ -12,3 +12,22 @@ You need to make use of CSS to make the link look like button
           text-decoration:none' 
    href='#'>Button Text</a>
 ```
+
+# Call async from sync method
+``` C#
+var task = Task.Run(async () => await MyAsyncMethod());
+```
+
+## References
+- [How to call asynchronous method from synchronous method in C#?](https://stackoverflow.com/a/9343733)
+
+# Add Environment Parameter in Publish Profile
+1. After created the publish profile, you should able to find the profile in Visual Studio Solution Explorer.  
+![image](https://github.com/chanandrew96/MyLearning/assets/12830221/f4d14009-b100-4de3-a58c-b79b6986ecbe)  
+2. Open the `pubxml` file and add the `<environmentVariables>`  
+![image](https://github.com/chanandrew96/MyLearning/assets/12830221/5225d4cb-aa07-4d3b-b149-3e9cae1b4e40)  
+3. It will add the environment parameter into the `Web.Config` file in published files  
+![image](https://github.com/chanandrew96/MyLearning/assets/12830221/d57b7d18-04df-4a64-80e2-085cb50eca8b)  
+
+## References
+- [How to set aspnetcore_environment in publish file?](https://stackoverflow.com/a/53056912)  
