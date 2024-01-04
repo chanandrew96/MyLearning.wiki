@@ -10,3 +10,18 @@
 # Ubuntu
 ## Reference
 [samwhelp - Ubuntu Basic Skill](https://samwhelp.github.io/book-ubuntu-basic-skill/book/index.html)  
+
+# Timestamp & DateTime
+- Unix Timestamp sample: `1704271981`
+- Unix DateTime sample: `2024-01-03T07:20:50.022686119Z`
+
+| Command | Purpose |
+| --- | --- |
+| `DateTimeOffset.FromUnixTimeSeconds(Timestamp).DateTime` | Convert Unix Timestamp to DateTime in C# |
+| `DATEADD(s, CAST(Timestamp as float), '1970-01-01')` | Convert Unix Timestamp to DateTime in SQL Server |
+| `CAST(Timestamp as datetime2)` | Convert Unix DateTime to DateTime2 in SQL Server |
+
+## References (Timestamp & DateTime)
+- [C# conversion between Unix timestamps and DateTime](https://aske.wachs.dk/06/07/2021/c-conversion-between-unix-timestamps-and-datetime/)
+- [How can I convert bigint (UNIX timestamp) to datetime in SQL Server?](https://stackoverflow.com/a/8236811)
+- [How to Convert a Unix Timestamp to a Date/Time in SQL](https://database.guide/how-to-convert-a-unix-timestamp-to-a-date-time-in-sql/)
