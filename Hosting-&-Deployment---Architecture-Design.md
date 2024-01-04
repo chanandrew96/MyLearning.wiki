@@ -17,6 +17,7 @@
 | --- | --- | --- |
 | [Netlify](https://www.netlify.com/) | Both Free & Paid Plan | Host static Front-end website & Serverless backend Service |
 | [Glitch](https://glitch.com/) | Both Free & Paid Plan | WebApp |
+| [w3schools](https://www.w3schools.com/spaces/index.php) | | |
 
 # VPS
 | VPS Platform | Free? | Remarks |
