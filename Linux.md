@@ -20,6 +20,7 @@
 | `DateTimeOffset.FromUnixTimeSeconds(Timestamp).DateTime` | Convert Unix Timestamp to DateTime in C# |
 | `DATEADD(s, CAST(Timestamp as float), '1970-01-01')` | Convert Unix Timestamp to DateTime in SQL Server |
 | `CAST(Timestamp as datetime2)` | Convert Unix DateTime to DateTime2 in SQL Server |
+| `(Get-Date -Date "1970-01-01 00:00:00Z").toUniversalTime().addSeconds(1704272015)` | Convert Unix Timestamp to DateTime in PowerShell |
 
 ## References (Timestamp & DateTime)
 - [C# conversion between Unix timestamps and DateTime](https://aske.wachs.dk/06/07/2021/c-conversion-between-unix-timestamps-and-datetime/)
