@@ -31,6 +31,7 @@ Adding the columns into index could speed up the JOIN & SELECT query.
 
 ## References (Indexes)
 - [Speeding up Joins with Indexes](https://stackoverflow.com/a/50857868)
+- [SQL index overview and strategy](https://www.sqlshack.com/sql-index-overview-and-strategy/)
 
 # SSIS
 Microsoft SQL Server Integration Services (SSIS) not supported in Free version of SQL Express  
@@ -99,9 +100,10 @@ Execute `DBCC INDEXDEFRAG` to perform reindex on specific index
 - Slow when working with large index
 - Dependcy on the server
 
-
 # References
 [RDS SQL Server - 最佳实践 - 高CPU使用率系列之索引缺失](https://developer.aliyun.com/article/72265)  
 [RDS SQL Server - 最佳实践 - 高CPU使用率系列之二索引碎片](https://developer.aliyun.com/article/72348)  
 
-
+# SQL Server Tools for Debug & Monitor
+- [ApexSQL (Not Free)](https://www.apexsql.com/)
+- [Best FREE SQL Server Tools for Database Developers and Administrators!](https://codingsight.com/free-tools-for-mssql-database-developers-and-administrators/)  
