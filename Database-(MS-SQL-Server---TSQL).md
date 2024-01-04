@@ -26,6 +26,12 @@ triggeredSQLStatement
 [[1](https://stackoverflow.com/questions/18535074/getting-current-user-with-a-sql-trigger)]: Use [system_user](http://technet.microsoft.com/en-us/library/ms179930.aspx) of [suser_name()](http://technet.microsoft.com/en-us/library/ms187934.aspx)  
 > **Reminder:** this will return the domain of the user as well (`domain_name\user_name`)  
 
+# Indexes
+Adding the columns into index could speed up the JOIN & SELECT query.  
+
+## References (Indexes)
+- [Speeding up Joins with Indexes](https://stackoverflow.com/a/50857868)
+
 # SSIS
 Microsoft SQL Server Integration Services (SSIS) not supported in Free version of SQL Express  
 
