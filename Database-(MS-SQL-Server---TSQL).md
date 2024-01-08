@@ -33,6 +33,17 @@ Adding the columns into index could speed up the JOIN & SELECT query.
 - [Speeding up Joins with Indexes](https://stackoverflow.com/a/50857868)
 - [SQL index overview and strategy](https://www.sqlshack.com/sql-index-overview-and-strategy/)
 
+# Store & Obtain Json in Database
+## Store
+``` SQL
+DECLARE @Json varbinary(max)
+COMPRESS(@Json)
+```
+## Obtain
+``` SQL
+CONVERT(varchar(max), DECOMPRESS(CAST(Json as varbinary(max))))
+```
+
 # SSIS
 Microsoft SQL Server Integration Services (SSIS) not supported in Free version of SQL Express  
 
