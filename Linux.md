@@ -7,6 +7,14 @@
 `apt`整合了`apt-get`和`apt-cache`的功能  
 兩者間更多的差異可參考[aws上的文件](https://aws.amazon.com/tw/compare/the-difference-between-apt-and-apt-get/)  
 
+# Service Unit
+Linux上使用Service Unit來建立與Windows Service類似的服務，要建立Service Unit我們先要建一個`.service`檔案  
+
+## Service Unit Reference
+- [Running a .NET application as a service on Linux with Systemd](https://blog.maartenballiauw.be/post/2021/05/25/running-a-net-application-as-a-service-on-linux-with-systemd.html)
+- [How To Use Systemctl to Manage Systemd Services and Units](https://www.digitalocean.com/community/tutorials/how-to-use-systemctl-to-manage-systemd-services-and-units)
+- [How to start program at Linux boot automatically](https://www.simplified.guide/linux/automatically-run-program-on-startup)
+
 # Ubuntu
 ## Reference
 [samwhelp - Ubuntu Basic Skill](https://samwhelp.github.io/book-ubuntu-basic-skill/book/index.html)  
