@@ -300,3 +300,10 @@ wsl --unregister docker-desktop-data
 [Dockerize .Net Framework Application](https://github.com/ovishesh/Docker-NET472#running-a-simple-aspnet-472-framework-web-application-on-docker)  
 [Azure Container Instances documentation](https://learn.microsoft.com/en-us/azure/container-instances/?view=form-recog-3.0.0)  
 
+# Docker Lifecycle
+![Docker Lifecycle Img](https://miro.medium.com/v2/resize:fit:828/format:webp/1*djgbdaqV3oR40wbGTQYk3w.png)
+
+## Docker Lifecycle Reference
+- [docker events](https://docs.docker.com/engine/reference/commandline/events/)
+- [The Docker Container Lifecycle | Docker made easy #3](https://medium.com/techmormo/the-docker-container-lifecycle-docker-made-easy-part-3-1452764263ca)
+- [What is Docker Container Lifecycle? A Complete Guide](https://www.theknowledgeacademy.com/blog/docker-container-lifecyle/)
