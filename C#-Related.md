@@ -31,3 +31,8 @@ var task = Task.Run(async () => await MyAsyncMethod());
 
 ## References
 - [How to set aspnetcore_environment in publish file?](https://stackoverflow.com/a/53056912)  
+
+# Task
+
+## Task Reference
+- [關於 CancellationToken 使用說明](https://hackmd.io/@SuFrank/Sk0yfCX39)
