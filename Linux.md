@@ -10,10 +10,25 @@
 # Service Unit
 Linux上使用Service Unit來建立與Windows Service類似的服務，要建立Service Unit我們先要建一個`.service`檔案  
 
+## Automount
+Automount need to use with Mount  
+Quota from [Mount vs automount systemd units: which one to use for what?](https://unix.stackexchange.com/questions/570958/mount-vs-automount-systemd-units-which-one-to-use-for-what)  
+> automount units are optional; but, when they exist, corresponding mount units must also exist.
+
 ## Service Unit Reference
 - [Running a .NET application as a service on Linux with Systemd](https://blog.maartenballiauw.be/post/2021/05/25/running-a-net-application-as-a-service-on-linux-with-systemd.html)
 - [How To Use Systemctl to Manage Systemd Services and Units](https://www.digitalocean.com/community/tutorials/how-to-use-systemctl-to-manage-systemd-services-and-units)
 - [How to start program at Linux boot automatically](https://www.simplified.guide/linux/automatically-run-program-on-startup)
+- [How to Specify a Working Directory for a systemd Service](https://www.baeldung.com/linux/systemd-service-working-directory)
+- [Systemd Unit File Permissions](https://www.baeldung.com/linux/systemd-unit-file-permissions)
+- [Chapter 10. Managing Services with systemd](https://access.redhat.com/documentation/zh-tw/red_hat_enterprise_linux/7/html/system_administrators_guide/chap-managing_services_with_systemd)
+- [automount(8) - Linux man page](https://linux.die.net/man/8/automount)
+- [Automatic mounts with systemd](https://blog.tomecek.net/post/automount-with-systemd/)
+- [systemd.service](https://www.freedesktop.org/software/systemd/man/latest/systemd.service.html#)
+- [systemd.mount](https://www.freedesktop.org/software/systemd/man/latest/systemd.mount.html#)
+- [How to mount partition using systemd unit file?](https://www.golinuxcloud.com/mount-partition-using-systemd/)
+- [Where do I put my systemd service? [duplicate]](https://unix.stackexchange.com/questions/379411/where-do-i-put-my-systemd-service)
+
 
 # Ubuntu
 ## Reference
