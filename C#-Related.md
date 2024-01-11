@@ -13,6 +13,18 @@ You need to make use of CSS to make the link look like button
    href='#'>Button Text</a>
 ```
 
+## Request Delivery Receipt & Read Receipt
+``` C#
+MailMessage SendMail = new MailMessage();
+//for read receipt
+SendMail.Headers.Add ("Disposition-Notification-To", "email@gmail.com"); 
+//for delivery receipt
+SendMail.DeliveryNotificationOptions = DeliveryNotificationOptions.OnSuccess
+```
+### Receipt Reference
+- [Request a Delivery Receipt and Read Receipt using System.Net.Mail](https://stackoverflow.com/questions/23312506/request-a-delivery-receipt-and-read-receipt-using-system-net-mail)
+- [Request delivery and reading confirmation](https://afterlogic.com/mailbee-net/docs/request_delivery_confirmation.html)
+
 # Call async from sync method
 ``` C#
 var task = Task.Run(async () => await MyAsyncMethod());
