@@ -44,6 +44,16 @@ COMPRESS(@Json)
 CONVERT(varchar(max), DECOMPRESS(CAST(Json as varbinary(max))))
 ```
 
+# Hardcoded-records
+``` SQL
+select * 
+from 
+(values ('test-a1', 'test-a2'), ('test-b1', 'test-b2'), ('test-c1', 'test-c2')) 
+x(col1, col2)
+```
+## Hardcoded-records References
+- [How to select several hardcoded SQL rows?](https://stackoverflow.com/a/29517921)
+
 # SSIS
 Microsoft SQL Server Integration Services (SSIS) not supported in Free version of SQL Express  
 
