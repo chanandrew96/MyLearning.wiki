@@ -26,6 +26,15 @@ triggeredSQLStatement
 [[1](https://stackoverflow.com/questions/18535074/getting-current-user-with-a-sql-trigger)]: Use [system_user](http://technet.microsoft.com/en-us/library/ms179930.aspx) of [suser_name()](http://technet.microsoft.com/en-us/library/ms187934.aspx)  
 > **Reminder:** this will return the domain of the user as well (`domain_name\user_name`)  
 
+# Stored Procedure
+## Search Stored Procedure with specific content
+``` SQL
+SELECT ROUTINE_NAME, ROUTINE_DEFINITION
+FROM INFORMATION_SCHEMA.ROUTINES 
+WHERE ROUTINE_DEFINITION LIKE '%Foo%' 
+  AND ROUTINE_TYPE='PROCEDURE'
+```
+
 # Indexes
 Adding the columns into index could speed up the JOIN & SELECT query.  
 
