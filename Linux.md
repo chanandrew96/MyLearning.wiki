@@ -1,3 +1,14 @@
+# SSH
+在使用SSH連線時，如果發現了現有的連線與以往在電腦上的紀錄不同時會出現`WARNING: REMOTE HOST IDENTIFICATION HAS CHANGED!`的警告。  
+如果這是一個已知的原因，可以通過清除對應的紀錄。  
+``` sh
+ssh-keygen -R <IP-Address>
+rm -rf  /root/.ssh/known_hosts
+vim /root/.ssh/known_hosts
+```
+## SSH Reference
+[SSH連線出現錯誤 WARNING REMOTE HOST IDENTIFICATION HAS CHANGED](https://ithelp.ithome.com.tw/articles/10083004)  
+
 # Command
 ## `systemctl`
 `systemctl`用於控制systemd系統和管理系統上運行的服務  
