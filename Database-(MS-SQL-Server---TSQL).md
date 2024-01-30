@@ -1,3 +1,41 @@
+# Transaction
+當我們進行寫入(Insert)/更新(Update)/刪除(Delete)的動作時，可以使用Transaction包起這些Statement，當中有任何錯誤Exception的時候可以讓我們把當中所有的改動取消及Rollback。  
+而當我們使用`BEGIN TRANSACTION`的時候將會在`@@TRANCOUNT`中加上一個Transaction，使用`ROLLBACK`時會將當前在`@@TRANCOUNT`中所有的Transaction清除及歸零。  
+如果將Transaction Commit後，`@@TRANCOUNT`將會減一。  
+以下是一段使用Try-Catch和Transaction的例子：  
+``` SQL
+BEGIN TRANSACTION;  
+  
+BEGIN TRY  
+    -- Generate a constraint violation error.  
+    DELETE FROM Production.Product  
+    WHERE ProductID = 980;  
+END TRY  
+BEGIN CATCH  
+    SELECT   
+        ERROR_NUMBER() AS ErrorNumber  
+        ,ERROR_SEVERITY() AS ErrorSeverity  
+        ,ERROR_STATE() AS ErrorState  
+        ,ERROR_PROCEDURE() AS ErrorProcedure  
+        ,ERROR_LINE() AS ErrorLine  
+        ,ERROR_MESSAGE() AS ErrorMessage;  
+  
+    IF @@TRANCOUNT > 0  
+        ROLLBACK TRANSACTION;  
+END CATCH;  
+  
+IF @@TRANCOUNT > 0  
+    COMMIT TRANSACTION;  
+GO  
+```
+
+## Transaction Reference
+- [Using TRY...CATCH in a transaction](https://learn.microsoft.com/en-us/sql/t-sql/language-elements/try-catch-transact-sql?view=sql-server-ver16#b-using-trycatch-in-a-transaction)  
+- [T-SQL TRANSACTION - 巢狀交易原來是要這樣思考的阿！？](https://littlehorseboy.github.io/2020/07/05/202007-t-sql-save-tran/#%E5%8A%A0%E4%B8%8A-TRY-CATCH-%E5%8F%8A-TRANSACTION)
+- [When it's necessary to check @@trancount > 0 in try catch block?](https://stackoverflow.com/questions/13983467/when-its-necessary-to-check-trancount-0-in-try-catch-block)  
+- [Exception handling and nested transactions](https://rusanu.com/2009/06/11/exception-handling-and-nested-transactions/)  
+
+
 # Create Trigger
 In SQL Server / TSQL, the trigger will fire as [statement trigger](https://dba.stackexchange.com/a/214783), which means it will fire even there are no record affected  
 It caused lock of resource and long loading time for executing the trigger  
