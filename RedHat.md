@@ -111,3 +111,8 @@ docker compose -f <original-yml-file> config > <output-yml-file>
 ``` sh
 kompose convert -f <Docker-Compose-yml-file>
 ```
+
+# 加添CA Certificate
+1. 將CA Cert放到`/etc/pki/ca-trust/source/anchors`
+2. 執行`update-ca-trust extract`更新CA Trust列表
+3. 查看現有CA Trust `trust list | grep <Cert>`
