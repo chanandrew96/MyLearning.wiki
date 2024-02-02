@@ -122,6 +122,12 @@ kompose convert -f <Docker-Compose-yml-file>
 openssl verify <.crt>
 ```
 
+## 測試連接
+``` sh
+openssl s_client -connect <cert.page:port> -CAfile <.crt>
+curl -v --cacert <.crt> <https://link:port>
+```
+
 # 修改Host/IP Mapping
 1. 修改`/etc/hosts`檔案
 2. 加上新的Mapping
