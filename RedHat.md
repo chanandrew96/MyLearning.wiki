@@ -116,3 +116,10 @@ kompose convert -f <Docker-Compose-yml-file>
 1. 將CA Cert放到`/etc/pki/ca-trust/source/anchors`
 2. 執行`update-ca-trust extract`更新CA Trust列表
 3. 查看現有CA Trust `trust list | grep <Cert>`
+
+# 修改Host/IP Mapping
+1. 修改`/etc/hosts`檔案
+2. 加上新的Mapping
+``` 
+192.168.0.101 new-device
+```
