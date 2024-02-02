@@ -117,6 +117,11 @@ kompose convert -f <Docker-Compose-yml-file>
 2. 執行`update-ca-trust extract`更新CA Trust列表
 3. 查看現有CA Trust `trust list | grep <Cert>`
 
+## Verify CA Certificate (Openssl)
+``` sh
+openssl verify <.crt>
+```
+
 # 修改Host/IP Mapping
 1. 修改`/etc/hosts`檔案
 2. 加上新的Mapping
