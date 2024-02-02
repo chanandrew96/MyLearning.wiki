@@ -116,6 +116,7 @@ kompose convert -f <Docker-Compose-yml-file>
 1. 將CA Cert放到`/etc/pki/ca-trust/source/anchors`
 2. 執行`update-ca-trust extract`更新CA Trust列表
 3. 查看現有CA Trust `trust list | grep <Cert>`
+4. 如果未能成功使用SSL連線，可以嘗試`update-ca-trust extract --anchor <.crt>`
 
 ## Verify CA Certificate (Openssl)
 ``` sh
