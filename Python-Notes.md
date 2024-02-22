@@ -27,3 +27,13 @@ For handling images on Python
 ## Augmentor Reference
 - [Augmentor：影像資料增強工具庫](https://cynthiachuang.github.io/Augmentor-Image-Augmentation-Library-in-Python/)
 
+# [Shutil](https://docs.python.org/3/library/shutil.html)
+用於操作(新增、複製、移動、刪除...)檔案及資料夾的工具
+## Shutil Reference
+- [使用shutil模組協助複製、移動、刪除](https://jennaweng0621.pixnet.net/blog/post/403501712-%e4%bd%bf%e7%94%a8shutil%e6%a8%a1%e7%b5%84%e5%8d%94%e5%8a%a9%e8%a4%87%e8%a3%bd%e3%80%81%e7%a7%bb%e5%8b%95%e3%80%81%e5%88%aa%e9%99%a4)
+
+# tqdm 進度條
+用於顯示進度
+## tqdm Reference
+- [python进度条库tqdm详解](https://zhuanlan.zhihu.com/p/163613814)
+- [python的Tqdm模块](https://blog.csdn.net/langb2014/article/details/54798823)
