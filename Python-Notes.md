@@ -37,3 +37,8 @@ For handling images on Python
 ## tqdm Reference
 - [python进度条库tqdm详解](https://zhuanlan.zhihu.com/p/163613814)
 - [python的Tqdm模块](https://blog.csdn.net/langb2014/article/details/54798823)
+
+# argsparse
+用於在命令行中傳入參數讓Python取得參數運行
+# argparse Reference
+- [argparse模块用法实例详解](https://zhuanlan.zhihu.com/p/56922793)
