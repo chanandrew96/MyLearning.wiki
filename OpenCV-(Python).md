@@ -182,3 +182,4 @@ We can detect the features on image using `cv2.goodFeaturesToTrack()` in pixel l
 - [OpenCV-Python-Tutorial](https://github.com/makelove/OpenCV-Python-Tutorial)  
 - [python opencv入门 轮廓特征（18）](https://blog.csdn.net/tengfei461807914/article/details/76626631)  
 - [Canny Edge Detection](https://docs.opencv.org/3.4/da/d22/tutorial_py_canny.html)
+- [Hough Line Transform](https://docs.opencv.org/3.4/d9/db0/tutorial_hough_lines.html)
