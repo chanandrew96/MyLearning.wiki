@@ -2,7 +2,6 @@
 
 # Format the output in print()
 
-
 # Walk all files in specific directory
 ``` Python
 import os
@@ -17,3 +16,14 @@ for dirpath,_,filenames in os.walk("DIRECTORY_PATH"):
         print(filename)
         break
 ```
+
+# [ImageIO](https://github.com/imageio/imageio)
+For handling images on Python  
+## ImageIO Reference
+- [Core API v2 Document](https://imageio.readthedocs.io/en/stable/reference/userapi.html)
+
+# Augmentor
+用於影像處理(增強、修改、生成)
+## Augmentor Reference
+- [Augmentor：影像資料增強工具庫](https://cynthiachuang.github.io/Augmentor-Image-Augmentation-Library-in-Python/)
+
