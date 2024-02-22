@@ -51,3 +51,8 @@ var task = Task.Run(async () => await MyAsyncMethod());
 
 ## Task Reference
 - [關於 CancellationToken 使用說明](https://hackmd.io/@SuFrank/Sk0yfCX39)
+
+# Multicast Delegates
+## Multicast Delegates Reference
+- [How to combine delegates (Multicast Delegates) (C# Programming Guide)](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/delegates/how-to-combine-delegates-multicast-delegates)
+- [C#/.Net的多播委托到底是啥？彻底剖析下](https://www.cnblogs.com/tangyanzhi1111/p/17489381.html)
