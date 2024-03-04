@@ -82,6 +82,9 @@ Adding the columns into index could speed up the JOIN & SELECT query.
 
 # Store & Obtain Json in Database
 ## Store
+``` C#
+byte[] bytes = Encoding.UTF8.GetBytes(json);
+```
 ``` SQL
 DECLARE @Json varbinary(max)
 COMPRESS(@Json)
@@ -89,6 +92,14 @@ COMPRESS(@Json)
 ## Obtain
 ``` SQL
 CONVERT(varchar(max), DECOMPRESS(CAST(Json as varbinary(max))))
+```
+``` C#
+string json = Encoding.UTF8.GetString(fileBytes);
+```
+## Read in SSMS
+可以在SSMS同時輸出中英文
+``` SQL
+SELECT CAST(CONCAT('<?xml version="1.0" encoding="UTF-8" ?><![CDATA[',DECOMPRESS(varbinaryJson),']]>') AS XML)
 ```
 
 # Hardcoded-records
