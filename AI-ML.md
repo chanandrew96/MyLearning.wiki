@@ -6,6 +6,8 @@
 # OCR related
 ## [TrOCR](https://huggingface.co/transformers/v4.12.5/model_doc/trocr.html)  
 ## LayoutLM / LayoutLMV2
+## LayoutLMV3
+[Hugging Face - LayoutLMV3](https://huggingface.co/docs/transformers/model_doc/layoutlmv3)  
 ## [CRAFT-pytorch](https://github.com/clovaai/CRAFT-pytorch)  
 For text detection  
 ## [LASER](https://github.com/facebookresearch/LASER)
@@ -38,6 +40,11 @@ Chinese Labeled text data
 ## [clovaai](https://github.com/clovaai)/[CRAFT-pytorch](https://github.com/clovaai/CRAFT-pytorch)
 
 # Donut
+[Hugging Face - Donut](https://huggingface.co/docs/transformers/model_doc/donut)  
+[GitHub - Donut](https://github.com/clovaai/donut)  
+
+## Visual NLP + Donut Model
+[Question Answering in Visual NLP: A Picture is Worth a Thousand Answers](https://medium.com/spark-nlp/question-answering-in-visual-nlp-a-picture-is-worth-a-thousand-answers-535bbcb53d3c)  
 
 # Document Question Answering Model
 
@@ -45,5 +52,15 @@ Chinese Labeled text data
 ## CUDA
 ## SQUAD
 ## DocVQA
+[arxiv - DocVQA](https://arxiv.org/abs/2007.00398)  
+## LongNet
+[arxiv - LongNet](https://arxiv.org/abs/2307.02486)  
+
+# DocQuery
+[Hugging Face Space - DocQuery: Document Query Engine](https://huggingface.co/spaces/impira/docquery)  
+[GitHub - DocQuery](https://github.com/impira/docquery)  
 
 # CRF Model
+
+# PaLM (Deep Learning)
+[arxiv - PaLM](https://arxiv.org/abs/2204.02311)  
