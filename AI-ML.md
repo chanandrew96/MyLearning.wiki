@@ -135,3 +135,4 @@ Chinese Labeled text data
 [What is scikit-learn and use cases of scikit-learn?](https://www.devopsschool.com/blog/what-is-scikit-learn-and-use-cases-of-scikit-learn/)  
 [Who is using scikit-learn?](https://scikit-learn.org/stable/testimonials/testimonials.html)  
 [SciKit - Examples](https://scikit-learn.org/stable/auto_examples/index.html)  
+[Installing scikit-learn](https://scikit-learn.org/stable/install.html)  
