@@ -93,9 +93,36 @@ Chinese Labeled text data
 # Question Answering
 ## Qanary 
 [Qanary手册-如何构建QA pipeline](https://blog.csdn.net/u013819513/article/details/81135969)  
-
 ## txtai
 [训练 QA 模型](https://blog.csdn.net/weixin_42486623/article/details/122104790)  
-
 ## FiD 
 [NLP实践——知识图谱问答模型FiD](https://blog.csdn.net/weixin_44826203/article/details/128939386)  
+
+# BERT
+[中文文章的抽取式摘要—使用bert-extractive-summarizer](https://geek.digiasset.org/pages/nlp/nlpinfo/bert-text-summarizer-chinese/)  
+[没有模型训练情况下用BERT做文本分类](https://geek.digiasset.org/pages/nlp/nlpinfo/training-text-model-classification-bert_21Mar13104632238439/#bert)  
+
+# SpaCy
+[搜索引擎如何检索结果：Python和spaCy信息提取简介](https://geek.digiasset.org/pages/nlp/nlpinfo/information-extract-basedon-rule-search-engin/#pythonspacy)  
+
+# Serverless & Text Extraction
+[Serverless 实战：如何结合 NLP 实现文本摘要和关键词提取?](https://geek.digiasset.org/pages/nlp/nlpinfo/server-less-textsummary-keywords-extract/#serverless-nlp)  
+
+# Text Classification
+[DataScience_ArtificialIntelligence_Utils](https://github.com/mdipietro09/DataScience_ArtificialIntelligence_Utils)  
+
+# OpenMMLab
+[OpenMMLab](https://openmmlab.com/)  
+[GitHub - OpenMMLab](https://github.com/open-mmlab)  
+
+# Pickle - Python
+[Python 对象序列化](https://docs.python.org/zh-cn/3/library/pickle.html)  
+
+# GraphQL
+[GraphQL](https://graphql.org/)  
+[一文看懂GraphQL 是什么？都有哪些优缺点- 红帽](https://www.redhat.com/zh/topics/api/what-is-graphql)  
+
+# Vector DB
+[What is a Vector Database & How Does it Work? Use Cases + Examples](https://www.pinecone.io/learn/vector-database/)  
+[The Top 5 Vector Databases](https://www.datacamp.com/blog/the-top-5-vector-databases)  
+[Vector DB 初探與 Weaviate DB 教學](https://medium.com/yuanchiehcheng/vector-db-%E5%88%9D%E6%8E%A2%E8%88%87-weaviate-db-%E6%95%99%E5%AD%B8-8d24c6a549c5)  
