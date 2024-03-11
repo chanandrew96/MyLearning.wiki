@@ -53,8 +53,13 @@ Chinese Labeled text data
 ## SQUAD
 ## DocVQA
 [arxiv - DocVQA](https://arxiv.org/abs/2007.00398)  
-## LongNet
+
+# LongNet
 [arxiv - LongNet](https://arxiv.org/abs/2307.02486)  
+[arxiv PDF - LongNet](https://arxiv.org/pdf/2307.02486.pdf)  
+[Microsoft’s LongNet Scales Transformer to One Billion Tokens](https://syncedreview.com/2023/07/10/microsofts-longnet-scales-transformer-to-one-billion-tokens/)  
+[【骆驼读论文】微软发布1B长度的LongNet;长对话模型测评LongEval;工具模型测评ToolQA等12篇串读](https://zhuanlan.zhihu.com/p/642028052)  
+[GitHub - LongNet](https://github.com/kyegomez/LongNet)  
 
 # DocQuery
 [Hugging Face Space - DocQuery: Document Query Engine](https://huggingface.co/spaces/impira/docquery)  
@@ -64,3 +69,26 @@ Chinese Labeled text data
 
 # PaLM (Deep Learning)
 [arxiv - PaLM](https://arxiv.org/abs/2204.02311)  
+[GitHub - PaLM](https://github.com/conceptofmind/PaLM)  
+
+# LangChain (Question Answering Models)
+[GitHub - LangChain](https://github.com/langchain-ai/langchain)  
+[4 Ways to Do Question Answering in LangChain](https://towardsdatascience.com/4-ways-of-question-answering-in-langchain-188c6707cc5a)  
+[The easiest way to work with large language models?](https://towardsdatascience.com/the-easiest-way-to-interact-with-language-models-4da158cfb5c5)  
+[tutorials-LangChain QA](https://github.com/sophiamyang/tutorials-LangChain)  
+
+# Pipeline
+[到底什么是Pipeline？](https://blog.csdn.net/txpp520/article/details/105935282)  
+[机器学习tips：什么是pipeline？](https://blog.csdn.net/qq_39521554/article/details/80653463)  
+[Sklearn中Pipeline的用法介绍 （使用Pipelines简化Python机器学习代码）](https://blog.csdn.net/WHYbeHERE/article/details/125074001)
+
+# Transformer
+## QA
+[Transformers预训练模型使用：抽取式问答 Extractive Question Answering](https://blog.csdn.net/qq_42464569/article/details/122411213)  
+[Transformers库Question Answering任务样例](https://blog.csdn.net/qq_42388742/article/details/113843510)  
+
+# Qanary (Question Answering)
+[Qanary手册-如何构建QA pipeline](https://blog.csdn.net/u013819513/article/details/81135969)  
+
+# txtai (Question Answering)
+[训练 QA 模型](https://blog.csdn.net/weixin_42486623/article/details/122104790)  
