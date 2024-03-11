@@ -80,15 +80,21 @@ Chinese Labeled text data
 # Pipeline
 [到底什么是Pipeline？](https://blog.csdn.net/txpp520/article/details/105935282)  
 [机器学习tips：什么是pipeline？](https://blog.csdn.net/qq_39521554/article/details/80653463)  
-[Sklearn中Pipeline的用法介绍 （使用Pipelines简化Python机器学习代码）](https://blog.csdn.net/WHYbeHERE/article/details/125074001)
+[Sklearn中Pipeline的用法介绍 （使用Pipelines简化Python机器学习代码）](https://blog.csdn.net/WHYbeHERE/article/details/125074001)  
+[Transformers从零到精通教程——Pipeline](https://blog.csdn.net/qq_49821869/article/details/131989818)  
+[使用HuggingFace的Transformers库的学习笔记(pipeline实战+官方readme文件的解读）](https://blog.csdn.net/weixin_41545780/article/details/107021523)
 
 # Transformer
 ## QA
 [Transformers预训练模型使用：抽取式问答 Extractive Question Answering](https://blog.csdn.net/qq_42464569/article/details/122411213)  
 [Transformers库Question Answering任务样例](https://blog.csdn.net/qq_42388742/article/details/113843510)  
 
-# Qanary (Question Answering)
+# Question Answering
+## Qanary 
 [Qanary手册-如何构建QA pipeline](https://blog.csdn.net/u013819513/article/details/81135969)  
 
-# txtai (Question Answering)
+## txtai
 [训练 QA 模型](https://blog.csdn.net/weixin_42486623/article/details/122104790)  
+
+## FiD 
+[NLP实践——知识图谱问答模型FiD](https://blog.csdn.net/weixin_44826203/article/details/128939386)  
