@@ -126,3 +126,12 @@ Chinese Labeled text data
 [What is a Vector Database & How Does it Work? Use Cases + Examples](https://www.pinecone.io/learn/vector-database/)  
 [The Top 5 Vector Databases](https://www.datacamp.com/blog/the-top-5-vector-databases)  
 [Vector DB 初探與 Weaviate DB 教學](https://medium.com/yuanchiehcheng/vector-db-%E5%88%9D%E6%8E%A2%E8%88%87-weaviate-db-%E6%95%99%E5%AD%B8-8d24c6a549c5)  
+
+# Gemini
+[Google Gemini: What We Know So Far](https://www.searchenginejournal.com/google-gemini-what-we-know-so-far/496494/)  
+[Google新AI模型「Gemini」將推出！曝算力比GPT-4強五倍，能打敗OpenAI？](https://www.blocktempo.com/googles-new-ai-software-gemini-coming-soon-to-challenge-gpt-4/)  
+
+# scikit-learn
+[What is scikit-learn and use cases of scikit-learn?](https://www.devopsschool.com/blog/what-is-scikit-learn-and-use-cases-of-scikit-learn/)  
+[Who is using scikit-learn?](https://scikit-learn.org/stable/testimonials/testimonials.html)  
+[SciKit - Examples](https://scikit-learn.org/stable/auto_examples/index.html)  
