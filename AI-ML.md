@@ -85,6 +85,7 @@ Chinese Labeled text data
 [使用HuggingFace的Transformers库的学习笔记(pipeline实战+官方readme文件的解读）](https://blog.csdn.net/weixin_41545780/article/details/107021523)
 
 # Transformer
+[Simple Transformer](https://simpletransformers.ai/about/)  
 ## QA
 [Transformers预训练模型使用：抽取式问答 Extractive Question Answering](https://blog.csdn.net/qq_42464569/article/details/122411213)  
 [Transformers库Question Answering任务样例](https://blog.csdn.net/qq_42388742/article/details/113843510)  
