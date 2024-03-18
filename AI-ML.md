@@ -4,6 +4,7 @@
 
 
 # OCR related
+[[Part 1] Evaluating Offline Handwritten Text Recognition: Which Machine Learning Model is the Winner?](https://anno-ai.medium.com/part-1-evaluating-offline-handwritten-text-recognition-which-machine-learning-model-is-the-9c39dcd0c746)  
 ## [TrOCR](https://huggingface.co/transformers/v4.12.5/model_doc/trocr.html)  
 ## LayoutLM / LayoutLMV2
 ## LayoutLMV3
@@ -15,9 +16,17 @@ For tokenizer
 ## [CDLA](https://github.com/buptlihang/CDLA)
 CDLA: A Chinese document layout analysis (CDLA) dataset  
 Chinese Labeled text data  
+## PaddleOCR
+[【OCR入门】一、基于深度学习的OCR技术导论和PaddleOCR](https://blog.csdn.net/qq_38253797/article/details/124891195)  
+## HarvestText
+HarvestText : A Toolkit for Text Mining and Preprocessing  
+[GitHub - HarvestText](https://github.com/blmoistawinde/HarvestText)  
+[用HarvestText自动识别实体及别名，用于实体链接分析](https://github.com/blmoistawinde/HarvestText/blob/master/examples/entity_discover/entity_discover.ipynb)  
 
 # NLP
-## [「59页PDF」自然语言处理 NLP 基本概念大全（免费下载）](https://blog.csdn.net/weixin_43612023/article/details/101264852)  
+[「59页PDF」自然语言处理 NLP 基本概念大全（免费下载）](https://blog.csdn.net/weixin_43612023/article/details/101264852)  
+[變形金剛與抱臉怪---NLP 應用開發之實戰 系列](https://ithelp.ithome.com.tw/users/20120030/ironman/5515)  
+[# Day6-初探 Hugging Face Dataset Library](https://ithelp.ithome.com.tw/articles/10295522)  
 ## nlpaug
 [nlpaug - Github](https://github.com/makcedward/nlpaug)  
 
@@ -104,6 +113,8 @@ Chinese Labeled text data
 # BERT
 [中文文章的抽取式摘要—使用bert-extractive-summarizer](https://geek.digiasset.org/pages/nlp/nlpinfo/bert-text-summarizer-chinese/)  
 [没有模型训练情况下用BERT做文本分类](https://geek.digiasset.org/pages/nlp/nlpinfo/training-text-model-classification-bert_21Mar13104632238439/#bert)  
+## KeyBERT
+[GitHub - KeyBERT](https://github.com/MaartenGr/KeyBERT)  
 
 # SpaCy
 [搜索引擎如何检索结果：Python和spaCy信息提取简介](https://geek.digiasset.org/pages/nlp/nlpinfo/information-extract-basedon-rule-search-engin/#pythonspacy)  
@@ -143,6 +154,10 @@ Chinese Labeled text data
 # Tensorflow
 [The Sequential model](https://www.tensorflow.org/guide/keras/sequential_model)  
 [The Functional API](https://www.tensorflow.org/guide/keras/functional_api)  
+[TensorFlow Core](https://www.tensorflow.org/tutorials?hl=zh-tw)  
+[TensorFlow 2 quickstart for beginners](https://www.tensorflow.org/tutorials/quickstart/beginner)  
+[基本分类：对服装图像进行分类](https://tensorflow.google.cn/tutorials/keras/classification?hl=zh-cn)  
+[Introduction to Tensors](https://www.tensorflow.org/guide/tensor)  
 
 # Keras
 [Introduction to Keras for engineers](https://keras.io/getting_started/intro_to_keras_for_engineers/)  
@@ -181,3 +196,14 @@ Chinese Labeled text data
 
 # LLMs
 [Generative AI 新世界 | 大型语言模型（LLMs）概述](https://segmentfault.com/a/1190000043860162)  
+
+# kwprocessor
+[Github - kwprocessor](https://github.com/hashcat/kwprocessor)  
+
+# Feature Engineering
+[特征工程到底是什么？](https://www.zhihu.com/question/29316149)  
+[特征工程到底是什么？](https://www.zhihu.com/question/29316149/answer/110159647)  
+[特征工程到底是什么？](https://www.zhihu.com/question/29316149/answer/82949813)  
+
+# Kaggle
+[Kaggle入门，看这一篇就够了](https://zhuanlan.zhihu.com/p/25686876)  
