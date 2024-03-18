@@ -171,3 +171,13 @@ Chinese Labeled text data
 
 # DALI
 [NVIDIA DALI从入门到放弃之三：Data Loading](https://blog.csdn.net/shanglianlm/article/details/115007599)  
+
+# Text-To-Image
+[Generative AI 新世界 | 走进文生图（Text-to-Image）领域](https://segmentfault.com/a/1190000043841981)  
+[一分钟跑出 AI 图像的生成平台(StableStudio)](https://segmentfault.com/a/1190000043854604)
+
+# AutoGPT
+[拥有自我意识的AI：AutoGPT ｜ 得物技术](https://segmentfault.com/a/1190000043828365)  
+
+# LLMs
+[Generative AI 新世界 | 大型语言模型（LLMs）概述](https://segmentfault.com/a/1190000043860162)  
