@@ -72,6 +72,7 @@ Chinese Labeled text data
 # PaLM (Deep Learning)
 [arxiv - PaLM](https://arxiv.org/abs/2204.02311)  
 [GitHub - PaLM](https://github.com/conceptofmind/PaLM)  
+[PaLM API & MakerSuite: an approachable way to start prototyping and building generative AI applications](https://developers.googleblog.com/2023/03/announcing-palm-api-and-makersuite.html)  
 
 # LangChain (Question Answering Models)
 [GitHub - LangChain](https://github.com/langchain-ai/langchain)  
@@ -157,3 +158,16 @@ Chinese Labeled text data
 
 # Fine-tuning
 [ChatGPT 應用系統開發(二) -- 微調(Fine-tuning)企業專屬的模型](https://ithelp.ithome.com.tw/articles/10312483)  
+
+# BART
+[Multi-Document Summarization with BART](https://medium.com/@ashwinnaidu1991/multi-document-summarization-with-bart-c06db25df62a)  
+
+# AutoML
+[Google 機器學習三大服務：AutoML, Cloud ML Engine, ML API 介紹與比較](https://ikala.cloud/google-cloud-automl-ml-engine-ml-api/)  
+
+# word2vec
+[CSDN - word2vec](https://blog.csdn.net/Datawhale/article/details/93459463)  
+[从Word2Vec到BERT：上下文嵌入 (Contextual Embedding) 最新综述论文.pdf](https://download.csdn.net/download/syp_net/12255581?spm=1001.2101.3001.6661.1&utm_medium=distribute.pc_relevant_t0.none-task-download-2%7Edefault%7ECTRLIST%7EPaid-1-12255581-blog-93459463.235%5Ev38%5Epc_relevant_sort_base1&depth_1-utm_source=distribute.pc_relevant_t0.none-task-download-2%7Edefault%7ECTRLIST%7EPaid-1-12255581-blog-93459463.235%5Ev38%5Epc_relevant_sort_base1&utm_relevant_index=1)  
+
+# DALI
+[NVIDIA DALI从入门到放弃之三：Data Loading](https://blog.csdn.net/shanglianlm/article/details/115007599)  
