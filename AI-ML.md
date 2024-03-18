@@ -18,6 +18,8 @@ Chinese Labeled text data
 
 # NLP
 ## [「59页PDF」自然语言处理 NLP 基本概念大全（免费下载）](https://blog.csdn.net/weixin_43612023/article/details/101264852)  
+## nlpaug
+[nlpaug - Github](https://github.com/makcedward/nlpaug)  
 
 # Image Generate
 ## Unconditional Image Generation - [HuggingFace](https://huggingface.co/tasks/unconditional-image-generation)  
@@ -136,3 +138,19 @@ Chinese Labeled text data
 [Who is using scikit-learn?](https://scikit-learn.org/stable/testimonials/testimonials.html)  
 [SciKit - Examples](https://scikit-learn.org/stable/auto_examples/index.html)  
 [Installing scikit-learn](https://scikit-learn.org/stable/install.html)  
+
+# Tensorflow
+[The Sequential model](https://www.tensorflow.org/guide/keras/sequential_model)  
+[The Functional API](https://www.tensorflow.org/guide/keras/functional_api)  
+
+# Keras
+[Introduction to Keras for engineers](https://keras.io/getting_started/intro_to_keras_for_engineers/)  
+
+# Gensim (NLP)
+[15分钟入门Gensim](https://zhuanlan.zhihu.com/p/37175253)  
+[Gensim 官方文件學習筆記](https://hackmd.io/@gensimDART/SydKygQa_)  
+
+# Python音頻預處理
+[使用Python对音频文件进行数据预处理](https://zhuanlan.zhihu.com/p/358259499)  
+[音频预处理(数据增强方法总结)](https://blog.csdn.net/wudibaba21/article/details/110843874)  
+[Cocos2d-x中使用音频CocosDenshion引擎介绍与音频文件的预处理](https://cloud.tencent.com/developer/article/2046810?from=article.detail.2086045&areaSource=106000.14&traceId=fBq6X1MYTzGxwTsZMppd9)  
