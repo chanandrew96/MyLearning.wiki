@@ -207,3 +207,4 @@ HarvestText : A Toolkit for Text Mining and Preprocessing
 
 # Kaggle
 [Kaggle入门，看这一篇就够了](https://zhuanlan.zhihu.com/p/25686876)  
+[[資料分析&機器學習] 第1.3講：Kaggle介紹](https://medium.com/jameslearningnote/%E8%B3%87%E6%96%99%E5%88%86%E6%9E%90-%E6%A9%9F%E5%99%A8%E5%AD%B8%E7%BF%92-%E7%AC%AC1-3%E8%AC%9B-kaggle%E4%BB%8B%E7%B4%B9-f0fd99d30f92)  
