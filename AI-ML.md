@@ -154,3 +154,6 @@ Chinese Labeled text data
 [使用Python对音频文件进行数据预处理](https://zhuanlan.zhihu.com/p/358259499)  
 [音频预处理(数据增强方法总结)](https://blog.csdn.net/wudibaba21/article/details/110843874)  
 [Cocos2d-x中使用音频CocosDenshion引擎介绍与音频文件的预处理](https://cloud.tencent.com/developer/article/2046810?from=article.detail.2086045&areaSource=106000.14&traceId=fBq6X1MYTzGxwTsZMppd9)  
+
+# Fine-tuning
+[ChatGPT 應用系統開發(二) -- 微調(Fine-tuning)企業專屬的模型](https://ithelp.ithome.com.tw/articles/10312483)  
