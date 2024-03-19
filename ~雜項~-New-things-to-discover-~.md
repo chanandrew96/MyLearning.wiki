@@ -11,12 +11,15 @@
 [DBCC](https://learn.microsoft.com/en-us/sql/t-sql/database-console-commands/dbcc-showcontig-transact-sql?view=sql-server-ver16)  
 [Amazon CodeWhisperer](https://aws.amazon.com/tw/codewhisperer/)  
 [Llama 2](https://huggingface.co/spaces/huggingface-projects/llama-2-7b-chat)  
-
-# Learning Material
-| Link |
-| --- |
-| [GitHub - Build Your Own X](https://github.com/codecrafters-io/build-your-own-x) |
-| [辛西亞的技能樹](https://cynthiachuang.github.io/) |
+[量子化學計算軟體Gaussian簡介與應用(I):介紹Gaussian輸入檔格式與執行](https://www.cc.ntu.edu.tw/chinese/epaper/0037/20160620_3709.html)  
+[DevDays Asia 2023](https://www.digitimes.com.tw/seminar/DevDaysAsia2023/?from=ITHome)  
+[CYBERSEC 2023 臺灣資安大會](https://cybersec.ithome.com.tw/2023/replay?utm_source=iThome&utm_medium=banner&utm_campaign=20230809)  
+[DevOpsDays Taipei 2023](https://devopsdays.tw/2023/)  
+[在开源项目中看到一个改良版的雪花算法，现在它是你的了。](https://www.cnblogs.com/thisiswhy/p/17611163.html)  
+[你们眼睛干涩，胀痛吗？C# WPF 久坐提醒桌面小程序 - 内附 眼肌运动、远视力表高清图](https://www.cnblogs.com/vipsoft/p/17603959.html)  
+[揭秘 .NET 中的 TimerQueue（下）](https://www.cnblogs.com/eventhorizon/p/17609210.html)  
+[并发冲突：记一次导致流量放大的生产问题](https://www.cnblogs.com/Detector/p/17602502.html)  
+[记一次 .NET某培训学校系统 内存碎片化分析](https://www.cnblogs.com/huangxincheng/p/17602611.html)  
 
 # AI related
 | Name | Description |
@@ -28,6 +31,28 @@
 | [Xembly](https://www.xembly.com/) | Schedule your tasks / For works |
 | [Mem.ai](https://get.mem.ai/?_gl=1*1omb7ev*_ga*MzA1MTA5MTE5LjE2ODYwMzc4MTg.*_ga_8RS1T2CFLQ*MTY4NjAzNzgxNy4xLjAuMTY4NjAzNzgxOS4wLjAuMA..) | Make memo for reminder |
 | [TopApps](https://topapps.ai/) | List AI tools for your discover |
+
+# Learning Material
+| Link |
+| --- |
+| [GitHub - Build Your Own X](https://github.com/codecrafters-io/build-your-own-x) |
+| [辛西亞的技能樹](https://cynthiachuang.github.io/) |
+
+# CSDN 學習材料
+| Link |
+| --- |
+| [新手如何快速参与开源项目](https://www.cnblogs.com/crossoverJie/p/17610759.html) | 
+| [算法笔记](https://blog.csdn.net/kobeyu652453/category_10124673.html) | 
+| [电气 和电力人工智能](https://blog.csdn.net/kobeyu652453/category_10029227.html) | 
+| [机器视觉](https://blog.csdn.net/guduruyu/category_2683069.html) |
+| [数据挖掘](https://blog.csdn.net/ztf312/category_10297446.html) |
+| [机器学习](https://blog.csdn.net/ztf312/category_5889543.html) |
+| [复杂网络](https://blog.csdn.net/ztf312/category_5570673.html) |
+| [计算智能](https://blog.csdn.net/ztf312/category_6953957.html) |
+| [个人随笔](https://blog.csdn.net/ztf312/category_5702703.html) |
+| [万象杂谈](https://blog.csdn.net/ztf312/category_7266943.html) |
+| [老猿学5G](https://blog.csdn.net/laoyuanpython/category_9872289.html) |
+| [人工智能数学基础](https://blog.csdn.net/laoyuanpython/category_10382948.html) |
 
 # YouTube Learning Materials
 | Link |
