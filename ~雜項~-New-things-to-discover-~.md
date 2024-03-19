@@ -50,6 +50,11 @@
 [A future for SQL on the web](https://jlongster.com/future-sql-web)  
 [你究竟有多了解 C#](https://hackmd.io/@sf_cGmuJRQS2k1Z3FHd-zA/HJuOLFq_m?utm_source=preview-mode&utm_medium=rec)  
 [How Well Do You Know C# ?](http://www.dotnetcurry.com/csharp/1417/csharp-common-mistakes)  
+[Coding4Fun - 打造個人專屬 ChatGPT 聊天室 (Azure OpenAI Service 版)](https://blog.darkthread.net/blog/chatty-gpt-azure-openai-version/)  
+[Node.js 之 localhost / 127.0.0.1 解析問題](https://blog.darkthread.net/blog/nodejs-localhost-resolving/)  
+[【茶包射手日記】IIS 管理員看不到 ARR Cache 圖示之謎](https://blog.darkthread.net/blog/iis-arr-cache-icon-missing/)  
+[演算法作業好朋友 - BigInteger](https://blog.darkthread.net/blog/biginteger/)  
+[Web Components](https://developer.mozilla.org/en-US/docs/Web/API/Web_components)  
 
 # AI related
 | Name | Description |
@@ -61,6 +66,12 @@
 | [Xembly](https://www.xembly.com/) | Schedule your tasks / For works |
 | [Mem.ai](https://get.mem.ai/?_gl=1*1omb7ev*_ga*MzA1MTA5MTE5LjE2ODYwMzc4MTg.*_ga_8RS1T2CFLQ*MTY4NjAzNzgxNy4xLjAuMTY4NjAzNzgxOS4wLjAuMA..) | Make memo for reminder |
 | [TopApps](https://topapps.ai/) | List AI tools for your discover |
+
+# CSS / Tailwind CSS
+| Link |
+| --- | 
+| [Tailwind CSS](https://tailwindcss.com/) |
+| [只需书写 HTML 代码，无需书写 CSS，即可快速构建美观的网站。](https://www.tailwindcss.cn/) |
 
 # Crawler 爬蟲
 | Link | 
@@ -99,6 +110,7 @@
 | [GitHub - Build Your Own X](https://github.com/codecrafters-io/build-your-own-x) |
 | [辛西亞的技能樹](https://cynthiachuang.github.io/) |
 | [六小編 Editor Leon](https://editor.leonh.space/#google_vignette) |
+| [黑暗執行緒](https://blog.darkthread.net/) |
 | [Free online courses you can finish in a day](https://www.coursera.org/collections/free-online-courses-finish-in-a-day) |
 
 # CSDN 學習材料
