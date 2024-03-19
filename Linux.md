@@ -18,6 +18,21 @@ vim /root/.ssh/known_hosts
 `apt`整合了`apt-get`和`apt-cache`的功能  
 兩者間更多的差異可參考[aws上的文件](https://aws.amazon.com/tw/compare/the-difference-between-apt-and-apt-get/)  
 
+## `lsblk`
+列出块设备信息  
+[lsblk](https://wangchujiang.com/linux-command/c/lsblk.html)  
+[lsblk命令 – 查看系统的磁盘使用情况](https://www.linuxcool.com/lsblk)  
+
+## `cfdisk`
+磁盘分区  
+[cfdisk命令 – 用于磁盘分区](https://www.linuxcool.com/cfdisk)  
+
+## `sfdisk`
+[sfdisk命令 – 硬盘分区工具](https://www.linuxcool.com/sfdisk)  
+
+## `repquota`
+[repquota命令 – 显示文件系统配额的汇总信息](https://www.linuxcool.com/repquota)
+
 # Service Unit
 Linux上使用Service Unit來建立與Windows Service類似的服務，要建立Service Unit我們先要建一個`.service`檔案  
 
@@ -59,4 +74,4 @@ Quota from [Mount vs automount systemd units: which one to use for what?](https:
 ## References (Timestamp & DateTime)
 - [C# conversion between Unix timestamps and DateTime](https://aske.wachs.dk/06/07/2021/c-conversion-between-unix-timestamps-and-datetime/)
 - [How can I convert bigint (UNIX timestamp) to datetime in SQL Server?](https://stackoverflow.com/a/8236811)
-- [How to Convert a Unix Timestamp to a Date/Time in SQL](https://database.guide/how-to-convert-a-unix-timestamp-to-a-date-time-in-sql/)
+- [How to Convert a Unix Timestamp to a Date/Time in SQL](https://database.guide/how-to-convert-a-unix-timestamp-to-a-date-time-in-sql/) 
