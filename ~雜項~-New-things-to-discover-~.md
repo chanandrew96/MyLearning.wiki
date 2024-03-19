@@ -69,6 +69,12 @@
 [Backend side architecture evolution (N-layered, DDD, Hexagon, Onion, Clean Architecture)](https://medium.com/@iamprovidence/backend-side-architecture-evolution-n-layered-ddd-hexagon-onion-clean-architecture-643d72444ce4)  
 [架構師觀點 - API Design Workshop](https://columns.chicken-house.net/2023/01/01/api-design-workshop/)  
 [Convert a pfx certificate to crt and key files](https://hackmd.io/@ms/H1Paa2frr)  
+[T-SQL TRANSACTION - 巢狀交易原來是要這樣思考的阿！？](https://littlehorseboy.github.io/2020/07/05/202007-t-sql-save-tran/#%E5%8A%A0%E4%B8%8A-TRY-CATCH-%E5%8F%8A-TRANSACTION)  
+[Exception handling and nested transactions](https://rusanu.com/2009/06/11/exception-handling-and-nested-transactions/)  
+[[推薦] MobaXterm – 強大方便好操作的 SSH Client 客戶端連線軟體](https://richarlin.tw/blog/mobaxterm/)  
+[auditd](https://sematext.com/glossary/auditd/)  
+[Linux auditd主机系统安全审计服务配置技术方案](https://blog.csdn.net/watermelonbig/article/details/124154640)  
+[启动和控制 auditd](https://access.redhat.com/documentation/zh-cn/red_hat_enterprise_linux/8/html/security_hardening/starting-the-audit-service_auditing-the-system)  
 
 # AI related
 | Name | Description |
@@ -193,6 +199,10 @@ Elasticsearch 是一個建置在 Apache Lucene 上的分散式搜尋和分析引
 | [满船清梦压星河HK](https://hukai.blog.csdn.net/?type=blog) |
 | [Datawhale](https://blog.csdn.net/Datawhale?type=blog) |
 | [算法工程师面经](https://blog.csdn.net/datawhale/category_8984744.html) |
+| [Python入门技能树](https://edu.csdn.net/skill/python) |
+| [CSDN博客-专业IT技术发表平台](https://blog.csdn.net/?spm=1001.2101.3001.4477) |
+| [动画详解Transformer模型以及变社区-CSDN社区云](https://bbs.csdn.net/forums/course_7422_NO_1) |
+| [IT技术社区_CSDN专业开发者学习和交流平台](https://bbs.csdn.net/?spm=1001.2101.3001.6068) |
 
 # YouTube Learning Materials
 | Link |
