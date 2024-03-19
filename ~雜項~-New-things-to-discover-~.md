@@ -84,10 +84,18 @@
 | --- | --- |
 | C# | [Pact Net](https://github.com/pact-foundation/pact-net) |
 
-# Protocol
+# Grpc / Protocol
 | Link |
 | --- |
+| [Grpc](https://grpc.io/) |
 | [[Note] Protocol Buffer 筆記](https://pjchender.dev/internet/note-protocol-buffer/) |
+
+# Automapper
+| Link |
+| --- | 
+| [AutoMapper —— 類別轉換超省力](https://igouist.github.io/post/2020/07/automapper/) |
+| [Simplify Object Mapping in .NET with AutoMapper](https://medium.com/@josiahmahachi/simplify-object-mapping-in-net-with-automapper-b7fd1569fe2b) |
+| [Automapper - Create a simple mapping between two classes AND use custom converters for specific types](https://stackoverflow.com/questions/69577260/automapper-create-a-simple-mapping-between-two-classes-and-use-custom-converte) |
 
 # Database 數據庫
 | Link |
