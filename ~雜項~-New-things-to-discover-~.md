@@ -53,6 +53,8 @@
 | [万象杂谈](https://blog.csdn.net/ztf312/category_7266943.html) |
 | [老猿学5G](https://blog.csdn.net/laoyuanpython/category_9872289.html) |
 | [人工智能数学基础](https://blog.csdn.net/laoyuanpython/category_10382948.html) |
+| [移动开发](https://blog.csdn.net/dcrmg/category_9537782.html) |
+| [小游戏](https://blog.csdn.net/dcrmg/category_6342703.html) |
 
 # YouTube Learning Materials
 | Link |
