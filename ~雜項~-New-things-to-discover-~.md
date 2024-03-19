@@ -20,6 +20,9 @@
 [揭秘 .NET 中的 TimerQueue（下）](https://www.cnblogs.com/eventhorizon/p/17609210.html)  
 [并发冲突：记一次导致流量放大的生产问题](https://www.cnblogs.com/Detector/p/17602502.html)  
 [记一次 .NET某培训学校系统 内存碎片化分析](https://www.cnblogs.com/huangxincheng/p/17602611.html)  
+[【正则表达式】pyahocorasick介绍](https://blog.csdn.net/pirage/article/details/51657178)  
+[Python - LXML](https://lxml.de/)  
+[Jenkins](https://www.jenkins.io/)  
 
 # AI related
 | Name | Description |
@@ -31,6 +34,12 @@
 | [Xembly](https://www.xembly.com/) | Schedule your tasks / For works |
 | [Mem.ai](https://get.mem.ai/?_gl=1*1omb7ev*_ga*MzA1MTA5MTE5LjE2ODYwMzc4MTg.*_ga_8RS1T2CFLQ*MTY4NjAzNzgxNy4xLjAuMTY4NjAzNzgxOS4wLjAuMA..) | Make memo for reminder |
 | [TopApps](https://topapps.ai/) | List AI tools for your discover |
+
+# Crawler 爬蟲
+| Link | 
+| --- |
+| [从零快速搭建自己的爬虫系统](https://blog.csdn.net/qq_42330464/article/details/80513137?spm=1001.2101.3001.6650.2&utm_medium=distribute.pc_relevant.none-task-blog-2%7Edefault%7ECTRLIST%7ERate-2-80513137-blog-110495762.235%5Ev27%5Epc_relevant_recovery_v2&depth_1-utm_source=distribute.pc_relevant.none-task-blog-2%7Edefault%7ECTRLIST%7ERate-2-80513137-blog-110495762.235%5Ev27%5Epc_relevant_recovery_v2&utm_relevant_index=3) |
+| [
 
 # Learning Material
 | Link |
@@ -55,6 +64,7 @@
 | [人工智能数学基础](https://blog.csdn.net/laoyuanpython/category_10382948.html) |
 | [移动开发](https://blog.csdn.net/dcrmg/category_9537782.html) |
 | [小游戏](https://blog.csdn.net/dcrmg/category_6342703.html) |
+| [满船清梦压星河HK](https://hukai.blog.csdn.net/?type=blog) |
 
 # YouTube Learning Materials
 | Link |
