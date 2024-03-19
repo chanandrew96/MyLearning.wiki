@@ -299,6 +299,7 @@ wsl --unregister docker-desktop-data
 [Access an NVIDIA GPU](https://docs.docker.com/engine/reference/commandline/run/#gpus)  
 [Dockerize .Net Framework Application](https://github.com/ovishesh/Docker-NET472#running-a-simple-aspnet-472-framework-web-application-on-docker)  
 [Azure Container Instances documentation](https://learn.microsoft.com/en-us/azure/container-instances/?view=form-recog-3.0.0)  
+[Session 1: Docker : Instructor-led Live Training on Docker Container | Basic to Expert](https://www.youtube.com/watch?v=-lpDRE3Fcj0)  
 
 # Docker Lifecycle
 ![Docker Lifecycle Img](https://miro.medium.com/v2/resize:fit:828/format:webp/1*djgbdaqV3oR40wbGTQYk3w.png)
