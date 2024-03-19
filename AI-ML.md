@@ -44,9 +44,11 @@ HarvestText : A Toolkit for Text Mining and Preprocessing
 # Neural Network
 ## [用Python实现神经网络（附完整代码）！](https://blog.csdn.net/Datawhale/article/details/110458691)  
 
-# Data Annotation
+# Data Annotation / Labeling
 ## Doccano
 ## Label Studio
+## LabelImg
+[LabelImg 影像標註工具使用教學，製作深度學習用的資料集](https://blog.gtwang.org/useful-tools/labelimg-graphical-image-annotation-tool-tutorial/)  
 
 # Text Detection
 ## [clovaai](https://github.com/clovaai)/[deep-text-recognition-benchmark](https://github.com/clovaai/deep-text-recognition-benchmark)
@@ -162,6 +164,7 @@ HarvestText : A Toolkit for Text Mining and Preprocessing
 [Introduction to Tensors](https://www.tensorflow.org/guide/tensor)  
 [【動手玩系列#2】TensorFlow 帶你無師自通成為植物學家](https://mile.cloud/zh/resources/blog/hands-on-series-TensorFlow-let-you-become-a-botanist-without-teacher_49)  
 [Keras和Tensorflow（CPU）安装、Pytorch（CPU和GPU）安装以及jupyter使用虚拟环境](https://blog.csdn.net/qq_45832050/article/details/118460421?utm_medium=distribute.pc_relevant.none-task-blog-2~default~baidujs_baidulandingword~default-0-118460421-blog-125203951.235^v36^pc_relevant_default_base3&spm=1001.2101.3001.4242.1&utm_relevant_index=1)  
+[The Difference Between The Augmentor Library and TensorFlow’s flow_from_directory](https://akalbir.medium.com/the-difference-between-the-augmentor-library-and-tensorflows-flow-from-directory-5ab93fa2f70a)  
 
 # Keras
 [Introduction to Keras for engineers](https://keras.io/getting_started/intro_to_keras_for_engineers/)  
@@ -232,6 +235,9 @@ HarvestText : A Toolkit for Text Mining and Preprocessing
 # ImageNet
 [Download ImageNet](https://image-net.org/download.php)  
 [ImageNet Large Scale Visual Recognition Challenge (ILSVRC)](https://image-net.org/challenges/LSVRC/index.php)  
+
+# Numpy
+[NumPy: Get the number of dimensions, shape, and size of ndarray](https://note.nkmk.me/en/python-numpy-ndarray-ndim-shape-size/)  
 
 # Learning Materials
 [🔥Data Science Full Course 2022 | Data Science | Data Science For Beginners | Simplilearn](https://www.youtube.com/watch?v=xvEKQefqQ7A)  
