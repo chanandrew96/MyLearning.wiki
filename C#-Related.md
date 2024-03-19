@@ -69,3 +69,6 @@ var task = Task.Run(async () => await MyAsyncMethod());
 
 # C# Model Audit / Monitoring
 [Auditing Your C# Models with Entity Framework](https://blog.devgenius.io/auditing-your-c-models-with-entity-framework-9ab05d6c81e9)
+
+# Code Encryption
+[.NET Reactor](https://www.eziriz.com/dotnet_reactor.htm)
