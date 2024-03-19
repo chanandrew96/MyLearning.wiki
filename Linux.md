@@ -33,6 +33,9 @@ vim /root/.ssh/known_hosts
 ## `repquota`
 [repquota命令 – 显示文件系统配额的汇总信息](https://www.linuxcool.com/repquota)
 
+## `getent`
+[getent命令 – 查看系统数据库中的记录信息](https://www.linuxcool.com/getent)
+
 # Service Unit
 Linux上使用Service Unit來建立與Windows Service類似的服務，要建立Service Unit我們先要建一個`.service`檔案  
 
