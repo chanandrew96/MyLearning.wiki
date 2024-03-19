@@ -183,3 +183,5 @@ We can detect the features on image using `cv2.goodFeaturesToTrack()` in pixel l
 - [python opencv入门 轮廓特征（18）](https://blog.csdn.net/tengfei461807914/article/details/76626631)  
 - [Canny Edge Detection](https://docs.opencv.org/3.4/da/d22/tutorial_py_canny.html)
 - [Hough Line Transform](https://docs.opencv.org/3.4/d9/db0/tutorial_hough_lines.html)
+- [【沒錢ps,我用OpenCV!】Day 15 - 進階修圖2，OpenCV 當然也有像 ps 圖層的功能! 什麼?圖片也能加減法?! Add, Subtract, AddWeighted](https://ithelp.ithome.com.tw/articles/10244900)
+- [【錢不夠買ps的我，只好用OpenCV來修圖了!】 系列](https://ithelp.ithome.com.tw/users/20120424/ironman/3642)
