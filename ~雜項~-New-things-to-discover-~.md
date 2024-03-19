@@ -31,6 +31,25 @@
 [【行行AI活动预告】揭秘AI+设计私董会训练营：未来设计的新引擎](https://www.cnblogs.com/cmt/p/17605479.html)  
 [编写优雅代码，从挖掉恶心的if/else 开始](https://www.cnblogs.com/JulianHuang/p/11567322.html)  
 [[故障排除]CentOS Docker网桥模式无法访问宿主机Redis服务](https://www.cnblogs.com/JulianHuang/p/11636825.html)  
+[System Design: Chat Application](https://medium.com/@m.romaniiuk/system-design-chat-application-1d6fbf21b372)  
+[System Design: Netflix | by Karan Pratap Singh | Medium](https://medium.com/@karan99/system-design-netflix-6962b4f6222)  
+[30天鐵人賽介紹 AWS 雲端世界 - 3: 雲端服務上的Global, Region, Available Zone 與Edge 介紹](https://ithelp.ithome.com.tw/articles/10192075)  
+[IT系統建置--VMWARE建置(4)-vSphere HA功能](https://ithelp.ithome.com.tw/articles/10202444)  
+[[Day 32] NGS QIIME2 : 尋找生物標記(Biomarker) LEfSe + dokdo 套件 (中-實作)](https://ithelp.ithome.com.tw/articles/10312346?sc=iThelpR)  
+[Game - Trick 31: 不用引擎也能偽3D](https://ithelp.ithome.com.tw/articles/10312244?sc=iThelpR)  
+[未來AI的發展重點要放在「硬體加速」](https://ithelp.ithome.com.tw/articles/10311801?sc=iThelpR)  
+[上網與人交際風險（你快點回火星吧，地球是很危險的！）](https://ithelp.ithome.com.tw/articles/10311529?sc=iThelpR)  
+[菜鳥發問 Linux底層是指什麼】(https://ithelp.ithome.com.tw/questions/10213266)  
+[新手教學：螢幕錄影怎麼做？（Windows/Mac）](https://ithelp.ithome.com.tw/articles/10312495)  
+[SVG 自學微筆記(09) - 路徑](https://ithelp.ithome.com.tw/articles/10312187)  
+[單元測試的學習筆記 Day 1](https://ithelp.ithome.com.tw/articles/10312477)  
+[【Day 14】- 實戰爬取 Ubuntu ISO 映像檔下載網址](https://ithelp.ithome.com.tw/articles/10274775)  
+[改变开发的未来 | 探索无服务器与人工智能的协同效应](https://segmentfault.com/a/1190000043834148)  
+[了解CSS Module作用域隔离原理](https://segmentfault.com/a/1190000043843805)  
+[redis.conf 7.0 配置和原理全解，生产王者必备](https://segmentfault.com/a/1190000043845458)  
+[A future for SQL on the web](https://jlongster.com/future-sql-web)  
+[你究竟有多了解 C#](https://hackmd.io/@sf_cGmuJRQS2k1Z3FHd-zA/HJuOLFq_m?utm_source=preview-mode&utm_medium=rec)  
+[How Well Do You Know C# ?](http://www.dotnetcurry.com/csharp/1417/csharp-common-mistakes)  
 
 # AI related
 | Name | Description |
@@ -47,6 +66,7 @@
 | Link | 
 | --- |
 | [从零快速搭建自己的爬虫系统](https://blog.csdn.net/qq_42330464/article/details/80513137?spm=1001.2101.3001.6650.2&utm_medium=distribute.pc_relevant.none-task-blog-2%7Edefault%7ECTRLIST%7ERate-2-80513137-blog-110495762.235%5Ev27%5Epc_relevant_recovery_v2&depth_1-utm_source=distribute.pc_relevant.none-task-blog-2%7Edefault%7ECTRLIST%7ERate-2-80513137-blog-110495762.235%5Ev27%5Epc_relevant_recovery_v2&utm_relevant_index=3) |
+| [網路爬蟲，萬物皆爬 - 30 天搞懂並實戰網路爬蟲及應對反爬蟲技術 系列](https://ithelp.ithome.com.tw/users/20134430/ironman/4307) |
 
 # Database 數據庫
 | Link |
@@ -58,11 +78,18 @@
 | --- |
 | [RPM 打包︰由一竅不通到動手濫用 (一)](https://medium.com/linux-%E9%96%8B%E7%99%BC%E5%85%A5%E9%96%80/rpm-%E6%89%93%E5%8C%85-%E7%94%B1%E4%B8%80%E7%AB%85%E4%B8%8D%E9%80%9A%E5%88%B0%E5%8B%95%E6%89%8B%E6%BF%AB%E7%94%A8-78645effba40) |
 
+# Git & CI/CD
+| Link |
+| --- |
+| [Self-Hosted Git and CI/CD for fun (and profit?)](https://blog.yaakov.online/self-hosted-git-and-ci-cd-for-fun-and-profit/) |
+
 # Learning Material
 | Link |
 | --- |
 | [GitHub - Build Your Own X](https://github.com/codecrafters-io/build-your-own-x) |
 | [辛西亞的技能樹](https://cynthiachuang.github.io/) |
+| [六小編 Editor Leon](https://editor.leonh.space/#google_vignette) |
+| [Free online courses you can finish in a day](https://www.coursera.org/collections/free-online-courses-finish-in-a-day) |
 
 # CSDN 學習材料
 | Link |
@@ -82,6 +109,8 @@
 | [移动开发](https://blog.csdn.net/dcrmg/category_9537782.html) |
 | [小游戏](https://blog.csdn.net/dcrmg/category_6342703.html) |
 | [满船清梦压星河HK](https://hukai.blog.csdn.net/?type=blog) |
+| [Datawhale](https://blog.csdn.net/Datawhale?type=blog) |
+| [算法工程师面经](https://blog.csdn.net/datawhale/category_8984744.html) |
 
 # YouTube Learning Materials
 | Link |
