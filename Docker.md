@@ -239,6 +239,10 @@ docker compose -f <yaml-file> up
 docker compose -f <yaml-file> down
 ```
 
+## Docker Compose Reference
+[Docker 學習筆記 docker-compose.yml](https://jessie75919.medium.com/docker-%E5%AD%B8%E7%BF%92%E7%AD%86%E8%A8%98-docker-compose-yml-968eb83743c6)  
+[Docker — 从入门到实践 - 使用 compose 文件](https://yeasy.gitbook.io/docker_practice/swarm_mode/stack)  
+
 # Docker Stack
 If you are using Docker Swarm, you may use Docker Stack besides from Docker-compose (`docker stack deploy`)  
 Using Docker Stack can set the number of instances and replicas for the containers  
@@ -300,6 +304,14 @@ wsl --unregister docker-desktop-data
 [Dockerize .Net Framework Application](https://github.com/ovishesh/Docker-NET472#running-a-simple-aspnet-472-framework-web-application-on-docker)  
 [Azure Container Instances documentation](https://learn.microsoft.com/en-us/azure/container-instances/?view=form-recog-3.0.0)  
 [Session 1: Docker : Instructor-led Live Training on Docker Container | Basic to Expert](https://www.youtube.com/watch?v=-lpDRE3Fcj0)  
+[Docker内存资源限制](https://jimmysong.io/docker-handbook/docs/memory_resource_limit.html)  
+[Docker 启动](https://yeasy.gitbook.io/docker_practice/container/run)  
+[《Docker —— 從入門到實踐­》正體中文版](https://philipzheng.gitbook.io/docker_practice)  
+[Docker 入门 到部署Web 程序- (阿里面试常用的docker命令和优点)](https://www.cnblogs.com/aspirant/p/8808809.html)  
+[docker-compose、docker stack前世今生](https://www.cnblogs.com/JulianHuang/p/11599170.html)  
+[docker-compose是个好东西，越用越香](https://www.cnblogs.com/JulianHuang/p/10919346.html)  
+
+
 
 # Docker Lifecycle
 ![Docker Lifecycle Img](https://miro.medium.com/v2/resize:fit:828/format:webp/1*djgbdaqV3oR40wbGTQYk3w.png)
