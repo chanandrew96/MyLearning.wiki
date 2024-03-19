@@ -147,3 +147,4 @@ docker pull dockersamples/visualizer
 
 # Reference
 [Deploy a stack to a swarm](https://docs.docker.com/engine/swarm/stack-deploy/)  
+[docker swarm和compose 的使用(阿里)](https://www.cnblogs.com/aspirant/p/11481805.html)  
