@@ -4,7 +4,6 @@
 ## [Kaggle](https://www.kaggle.com/)  
 ## [HuggingFace](https://huggingface.co/)  
 
-
 # OCR related
 [[Part 1] Evaluating Offline Handwritten Text Recognition: Which Machine Learning Model is the Winner?](https://anno-ai.medium.com/part-1-evaluating-offline-handwritten-text-recognition-which-machine-learning-model-is-the-9c39dcd0c746)  
 ## [TrOCR](https://huggingface.co/transformers/v4.12.5/model_doc/trocr.html)  
@@ -238,6 +237,28 @@ HarvestText : A Toolkit for Text Mining and Preprocessing
 
 # Numpy
 [NumPy: Get the number of dimensions, shape, and size of ndarray](https://note.nkmk.me/en/python-numpy-ndarray-ndim-shape-size/)  
+
+# SIFT特征
+[SIFT特征点](https://zhuanlan.zhihu.com/p/384975112)  
+[SIFT特征提取分析](https://blog.csdn.net/abcjennifer/article/details/7639681)  
+[SIFT 特征详解](https://medium.com/@shartoo518/1-%E6%A6%82%E8%A7%88-5921fa471efb)  
+[SIFT - Scale-Invariant Feature Transform](http://weitz.de/sift/index.html?size=large)  
+[Sift算子特征点提取、描述及匹配全流程解析](https://blog.csdn.net/dcrmg/article/details/52577555)  
+## PCA-SIFT 
+[PCA-SIFT](https://ieeexplore.ieee.org/document/1315206)  
+## SIFT vs SURF
+[What are SIFT and SURF?](https://www.i2tutorials.com/what-are-sift-and-surf/)  
+
+# LIME
+[复杂模型局部可解释方法——LIME](https://zhuanlan.zhihu.com/p/79852457)  
+[模型无关可解释方法LIME 和SHAP概述](https://zhuanlan.zhihu.com/p/357295271)  
+
+# Model Explainability 可解釋模型
+[A Look Into Global, Cohort and Local Model Explainability](https://towardsdatascience.com/a-look-into-global-cohort-and-local-model-explainability-973bd449969f)  
+[Local Model-Agnostic Methods](https://christophm.github.io/interpretable-ml-book/local-methods.html)  
+
+# Machine Learning (ML) Model 
+[How to Build ML Models in a Local Machine and Google Colab at the Same Time?](https://betterprogramming.pub/how-to-build-ml-models-in-a-local-machine-and-google-colab-at-the-same-time-9607a1c5fb99)  
 
 # Learning Materials
 [🔥Data Science Full Course 2022 | Data Science | Data Science For Beginners | Simplilearn](https://www.youtube.com/watch?v=xvEKQefqQ7A)  
