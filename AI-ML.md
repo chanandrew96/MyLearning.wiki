@@ -41,7 +41,11 @@ HarvestText : A Toolkit for Text Mining and Preprocessing
 [手把手教你如何开发一个NLP机器学习模型,并将它部署在Flask的Web平台上(译)](https://blog.csdn.net/weixin_42608414/article/details/87460705)  
 
 # Neural Network
-## [用Python实现神经网络（附完整代码）！](https://blog.csdn.net/Datawhale/article/details/110458691)  
+[用Python实现神经网络（附完整代码）！](https://blog.csdn.net/Datawhale/article/details/110458691)  
+[神经网络15分钟入门！足够通俗易懂了吧](https://zhuanlan.zhihu.com/p/65472471)  
+[史上最详细循环神经网络讲解（RNN/LSTM/GRU）](https://zhuanlan.zhihu.com/p/123211148)  
+## CNN
+[Day 09：CNN 經典模型應用](https://ithelp.ithome.com.tw/articles/10192162)  
 
 # Data Annotation / Labeling
 ## Doccano
@@ -264,8 +268,8 @@ HarvestText : A Toolkit for Text Mining and Preprocessing
 # Machine Learning (ML) Model 
 [How to Build ML Models in a Local Machine and Google Colab at the Same Time?](https://betterprogramming.pub/how-to-build-ml-models-in-a-local-machine-and-google-colab-at-the-same-time-9607a1c5fb99)  
 
-# CNN
-[Day 09：CNN 經典模型應用](https://ithelp.ithome.com.tw/articles/10192162)  
+# Softmax
+[一文详解Softmax函数](https://zhuanlan.zhihu.com/p/105722023)  
 
 # Learning Materials
 [🔥Data Science Full Course 2022 | Data Science | Data Science For Beginners | Simplilearn](https://www.youtube.com/watch?v=xvEKQefqQ7A)  
