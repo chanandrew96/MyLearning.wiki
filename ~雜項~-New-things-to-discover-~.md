@@ -12,8 +12,11 @@
 [Amazon CodeWhisperer](https://aws.amazon.com/tw/codewhisperer/)  
 [Llama 2](https://huggingface.co/spaces/huggingface-projects/llama-2-7b-chat)  
 
-# Build Your Own X
-[GitHub - Build Your Own X](https://github.com/codecrafters-io/build-your-own-x)  
+# Learning Material
+| Link |
+| --- |
+| [GitHub - Build Your Own X](https://github.com/codecrafters-io/build-your-own-x) |
+| [辛西亞的技能樹](https://cynthiachuang.github.io/) |
 
 # AI related
 | Name | Description |
