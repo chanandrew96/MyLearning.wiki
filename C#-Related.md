@@ -66,3 +66,6 @@ var task = Task.Run(async () => await MyAsyncMethod());
 
 # OpenCC 翻譯
 [GitHub - OpenCC.NET](https://github.com/CosineG/OpenCC.NET)  
+
+# C# Model Audit / Monitoring
+[Auditing Your C# Models with Entity Framework](https://blog.devgenius.io/auditing-your-c-models-with-entity-framework-9ab05d6c81e9)
