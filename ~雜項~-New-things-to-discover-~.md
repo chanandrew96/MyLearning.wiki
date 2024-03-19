@@ -57,6 +57,9 @@
 [Web Components](https://developer.mozilla.org/en-US/docs/Web/API/Web_components)  
 [ASP.NET Core 6框架揭秘实例演示[40]：基于角色的授权](https://www.cnblogs.com/artech/p/inside-asp-net-core-6-40.html)  
 [对 JsonConvert 的认识太肤浅了，终于还是遇到了问题](https://www.cnblogs.com/huangxincheng/p/13161143.html)  
+[三年，能否成为一名真正的架构师](https://www.cnblogs.com/skychen1218/p/17508657.html)  
+[记一次.net加密神器 Eazfuscator.NET 2023.2 最新版 使用尝试](https://www.cnblogs.com/chaego/p/17507817.html)  
+[Docker 中的 .NET 异常了怎么抓 Dump](https://www.cnblogs.com/huangxincheng/p/17505313.html)  
 
 # AI related
 | Name | Description |
@@ -110,12 +113,29 @@
 | [RPM 打包︰由一竅不通到動手濫用 (一)](https://medium.com/linux-%E9%96%8B%E7%99%BC%E5%85%A5%E9%96%80/rpm-%E6%89%93%E5%8C%85-%E7%94%B1%E4%B8%80%E7%AB%85%E4%B8%8D%E9%80%9A%E5%88%B0%E5%8B%95%E6%89%8B%E6%BF%AB%E7%94%A8-78645effba40) |
 
 # Elastic Kibana
-> Kibana Dashboard 把資料視覺化
-
+Kibana Dashboard 把資料視覺化
 | Link |
 | --- |
 | [Kibana](https://www.elastic.co/kibana) |
 | [Elastic Kibana 快速入門](https://linyencheng.github.io/2020/09/10/elastic-kibana-quick-start/) |
+
+# Elasticsearch
+Elasticsearch 是一個建置在 Apache Lucene 上的分散式搜尋和分析引擎。
+| Link |
+| --- |
+| [什麼是 Elasticsearch？](https://aws.amazon.com/tw/what-is/elasticsearch/) |
+
+# ProcDump 
+| Link |
+| --- |
+| [ProcDump v11.0](https://learn.microsoft.com/en-us/sysinternals/downloads/procdump) |
+| [如何使用 ProcDump 來收集程序傾出的資料？](https://help.webex.com/zh-tw/article/WBX85638/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8-ProcDump-%E4%BE%86%E6%94%B6%E9%9B%86%E7%A8%8B%E5%BA%8F%E5%82%BE%E5%87%BA%E7%9A%84%E8%B3%87%E6%96%99%EF%BC%9F) |
+
+# mRemoteNG
+| Link |
+| --- |
+| [mRemoteNG](https://mremoteng.org/) |
+| [[經驗分享]功能強大的集中式主機管理開源軟體 - mRemoteNG](https://blog.jason.tools/2017/04/mrenoteng-rdp-ssh-ad-http.html) | 
 
 # Git & CI/CD
 | Link |
