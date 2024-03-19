@@ -56,3 +56,10 @@ var task = Task.Run(async () => await MyAsyncMethod());
 ## Multicast Delegates Reference
 - [How to combine delegates (Multicast Delegates) (C# Programming Guide)](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/delegates/how-to-combine-delegates-multicast-delegates)
 - [C#/.Net的多播委托到底是啥？彻底剖析下](https://www.cnblogs.com/tangyanzhi1111/p/17489381.html)
+
+# Memory Control 記憶體控制
+[Analyze memory usage without debugging in the Performance Profiler (C#, Visual Basic, C++, F#)](https://learn.microsoft.com/en-us/visualstudio/profiling/memory-usage-without-debugging2?view=vs-2022)  
+[Taming Duplicate Strings](https://medium.com/@norm.bryar/taming-duplicate-strings-364cad5b3ca1)  
+[String Interning: Effective Memory Management with dotMemory](https://blog.jetbrains.com/dotnet/2015/02/12/string-interning-effective-memory-management-with-dotmemory/)  
+[在 C# 中使用 Span<T> 和 Memory<T> 编写高性能代码](https://www.cnblogs.com/whuanle/p/16607582.html)  
+[.NET高性能编程 - C#如何安全、高效地玩转任何种类的内存之Memory(三)](https://www.cnblogs.com/justmine/p/10092344.html)  
