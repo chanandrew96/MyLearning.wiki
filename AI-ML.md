@@ -158,11 +158,12 @@ HarvestText : A Toolkit for Text Mining and Preprocessing
 [TensorFlow 2 quickstart for beginners](https://www.tensorflow.org/tutorials/quickstart/beginner)  
 [基本分类：对服装图像进行分类](https://tensorflow.google.cn/tutorials/keras/classification?hl=zh-cn)  
 [Introduction to Tensors](https://www.tensorflow.org/guide/tensor)  
+[【動手玩系列#2】TensorFlow 帶你無師自通成為植物學家](https://mile.cloud/zh/resources/blog/hands-on-series-TensorFlow-let-you-become-a-botanist-without-teacher_49)  
+[Keras和Tensorflow（CPU）安装、Pytorch（CPU和GPU）安装以及jupyter使用虚拟环境](https://blog.csdn.net/qq_45832050/article/details/118460421?utm_medium=distribute.pc_relevant.none-task-blog-2~default~baidujs_baidulandingword~default-0-118460421-blog-125203951.235^v36^pc_relevant_default_base3&spm=1001.2101.3001.4242.1&utm_relevant_index=1)  
 
 # Keras
 [Introduction to Keras for engineers](https://keras.io/getting_started/intro_to_keras_for_engineers/)  
 [Keras Tutorial For Beginners | Keras For Deep Learning | Deep Learning Tutorial | Simplilearn](https://www.youtube.com/watch?v=pWp3PhYI-OU)  
-
 
 # Gensim (NLP)
 [15分钟入门Gensim](https://zhuanlan.zhihu.com/p/37175253)  
@@ -213,6 +214,15 @@ HarvestText : A Toolkit for Text Mining and Preprocessing
 
 # PyTorch
 [Learn PyTorch for deep learning in a day. Literally.](https://www.youtube.com/watch?v=Z_ikDlimN6A)  
+[Pytorch 基本介紹與教學](https://medium.com/ching-i/pytorch-%E5%9F%BA%E6%9C%AC%E4%BB%8B%E7%B4%B9%E8%88%87%E6%95%99%E5%AD%B8-ac0e1ebfd7ec)  
+[【深度学习理论】一文搞透pytorch中的tensor、autograd、反向传播和计算图](https://zhuanlan.zhihu.com/p/145353262)  
+[什麼是 PyTorch：完整指南](https://developer.oracle.com/zh-TW/learn/technical-articles/what-is-pytorch)  
+[PyTorch 简介](https://mofanpy.com/tutorials/machine-learning/torch/)  
+[深度學習新手村：PyTorch入門](https://medium.com/pyladies-taiwan/%E6%B7%B1%E5%BA%A6%E5%AD%B8%E7%BF%92%E6%96%B0%E6%89%8B%E6%9D%91-pytorch%E5%85%A5%E9%96%80-511df3c1c025)  
+
+# Deep Learning (DL)
+[深度学习之 Keras vs Tensorflow vs Pytorch 三种深度学习框架](https://blog.csdn.net/shichaog/article/details/125203951)  
+[Deep Learning for Natural Language Processing with Pytorch](https://github.com/rguthrie3/DeepLearningForNLPInPytorch/blob/master/Deep%20Learning%20for%20Natural%20Language%20Processing%20with%20Pytorch.ipynb)  
 
 # Learning Materials
 [🔥Data Science Full Course 2022 | Data Science | Data Science For Beginners | Simplilearn](https://www.youtube.com/watch?v=xvEKQefqQ7A)  
