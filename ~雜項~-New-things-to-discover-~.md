@@ -53,6 +53,11 @@
 | --- | 
 | [Vector Database - Qdrant](https://qdrant.tech/) |
 
+# RPM
+| Link |
+| --- |
+| [RPM 打包︰由一竅不通到動手濫用 (一)](https://medium.com/linux-%E9%96%8B%E7%99%BC%E5%85%A5%E9%96%80/rpm-%E6%89%93%E5%8C%85-%E7%94%B1%E4%B8%80%E7%AB%85%E4%B8%8D%E9%80%9A%E5%88%B0%E5%8B%95%E6%89%8B%E6%BF%AB%E7%94%A8-78645effba40) |
+
 # Learning Material
 | Link |
 | --- |
