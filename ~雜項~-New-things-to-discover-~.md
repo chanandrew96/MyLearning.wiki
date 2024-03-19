@@ -55,6 +55,8 @@
 [【茶包射手日記】IIS 管理員看不到 ARR Cache 圖示之謎](https://blog.darkthread.net/blog/iis-arr-cache-icon-missing/)  
 [演算法作業好朋友 - BigInteger](https://blog.darkthread.net/blog/biginteger/)  
 [Web Components](https://developer.mozilla.org/en-US/docs/Web/API/Web_components)  
+[ASP.NET Core 6框架揭秘实例演示[40]：基于角色的授权](https://www.cnblogs.com/artech/p/inside-asp-net-core-6-40.html)  
+[对 JsonConvert 的认识太肤浅了，终于还是遇到了问题](https://www.cnblogs.com/huangxincheng/p/13161143.html)  
 
 # AI related
 | Name | Description |
@@ -106,6 +108,14 @@
 | Link |
 | --- |
 | [RPM 打包︰由一竅不通到動手濫用 (一)](https://medium.com/linux-%E9%96%8B%E7%99%BC%E5%85%A5%E9%96%80/rpm-%E6%89%93%E5%8C%85-%E7%94%B1%E4%B8%80%E7%AB%85%E4%B8%8D%E9%80%9A%E5%88%B0%E5%8B%95%E6%89%8B%E6%BF%AB%E7%94%A8-78645effba40) |
+
+# Elastic Kibana
+> Kibana Dashboard 把資料視覺化
+
+| Link |
+| --- |
+| [Kibana](https://www.elastic.co/kibana) |
+| [Elastic Kibana 快速入門](https://linyencheng.github.io/2020/09/10/elastic-kibana-quick-start/) |
 
 # Git & CI/CD
 | Link |
