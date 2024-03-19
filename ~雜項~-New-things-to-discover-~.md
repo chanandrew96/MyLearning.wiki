@@ -23,6 +23,14 @@
 [【正则表达式】pyahocorasick介绍](https://blog.csdn.net/pirage/article/details/51657178)  
 [Python - LXML](https://lxml.de/)  
 [Jenkins](https://www.jenkins.io/)  
+[【故障公告】多年的故障老朋友又来了：数据库服务器 CPU 100%](https://www.cnblogs.com/cmt/p/17642411.html)  
+[【故障公告】数据库服务器 CPU 近 100% 造成全站故障，雪上加霜难上加难的三月](https://www.cnblogs.com/cmt/p/17257546.html)  
+[两岸猿声啼不住，轻舟已过万重山——我的四分之一人生](https://www.cnblogs.com/kirito-c/p/a-quarter-of-the-way-through-life.html)  
+[抓的是周树人，与我鲁迅有什么关系？](https://www.cnblogs.com/JulianHuang/p/17642511.html)  
+[Dictionary.Clear 和 new Dictionary() 有什么不同?](https://mp.weixin.qq.com/s/JUtr9TFRDfAvEeu6vJkI1w)  
+[【行行AI活动预告】揭秘AI+设计私董会训练营：未来设计的新引擎](https://www.cnblogs.com/cmt/p/17605479.html)  
+[编写优雅代码，从挖掉恶心的if/else 开始](https://www.cnblogs.com/JulianHuang/p/11567322.html)  
+[[故障排除]CentOS Docker网桥模式无法访问宿主机Redis服务](https://www.cnblogs.com/JulianHuang/p/11636825.html)  
 
 # AI related
 | Name | Description |
@@ -39,7 +47,11 @@
 | Link | 
 | --- |
 | [从零快速搭建自己的爬虫系统](https://blog.csdn.net/qq_42330464/article/details/80513137?spm=1001.2101.3001.6650.2&utm_medium=distribute.pc_relevant.none-task-blog-2%7Edefault%7ECTRLIST%7ERate-2-80513137-blog-110495762.235%5Ev27%5Epc_relevant_recovery_v2&depth_1-utm_source=distribute.pc_relevant.none-task-blog-2%7Edefault%7ECTRLIST%7ERate-2-80513137-blog-110495762.235%5Ev27%5Epc_relevant_recovery_v2&utm_relevant_index=3) |
-| [
+
+# Database 數據庫
+| Link |
+| --- | 
+| [Vector Database - Qdrant](https://qdrant.tech/) |
 
 # Learning Material
 | Link |
