@@ -91,6 +91,10 @@ HarvestText : A Toolkit for Text Mining and Preprocessing
 [4 Ways to Do Question Answering in LangChain](https://towardsdatascience.com/4-ways-of-question-answering-in-langchain-188c6707cc5a)  
 [The easiest way to work with large language models?](https://towardsdatascience.com/the-easiest-way-to-interact-with-language-models-4da158cfb5c5)  
 [tutorials-LangChain QA](https://github.com/sophiamyang/tutorials-LangChain)  
+[LangChain 中文入门教程](https://liaokong.gitbook.io/llm-kai-fa-jiao-cheng)  
+[LangChain - Quickstart](https://python.langchain.com/docs/get_started/quickstart)  
+[LangChain - Chains](https://python.langchain.com/docs/modules/chains)  
+
 
 # Pipeline
 [到底什么是Pipeline？](https://blog.csdn.net/txpp520/article/details/105935282)  
@@ -259,6 +263,9 @@ HarvestText : A Toolkit for Text Mining and Preprocessing
 
 # Machine Learning (ML) Model 
 [How to Build ML Models in a Local Machine and Google Colab at the Same Time?](https://betterprogramming.pub/how-to-build-ml-models-in-a-local-machine-and-google-colab-at-the-same-time-9607a1c5fb99)  
+
+# CNN
+[Day 09：CNN 經典模型應用](https://ithelp.ithome.com.tw/articles/10192162)  
 
 # Learning Materials
 [🔥Data Science Full Course 2022 | Data Science | Data Science For Beginners | Simplilearn](https://www.youtube.com/watch?v=xvEKQefqQ7A)  
