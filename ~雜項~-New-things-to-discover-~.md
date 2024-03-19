@@ -60,6 +60,15 @@
 [三年，能否成为一名真正的架构师](https://www.cnblogs.com/skychen1218/p/17508657.html)  
 [记一次.net加密神器 Eazfuscator.NET 2023.2 最新版 使用尝试](https://www.cnblogs.com/chaego/p/17507817.html)  
 [Docker 中的 .NET 异常了怎么抓 Dump](https://www.cnblogs.com/huangxincheng/p/17505313.html)  
+[How to trust a self-signed SSL certificate in IE11 and Edge](https://ali-dev.medium.com/how-to-trust-any-self-signed-ssl-certificate-in-ie11-and-edge-fa7b416cac68)  
+[20 (Senior Developer) C# Interview Questions and Answers (2023)](https://medium.com/bytehide/20-senior-developer-c-interview-questions-and-answers-2023-516bcb81d2f9)  
+[10 REST API BEST PRACTICES](https://medium.com/javarevisited/10-rest-api-best-practices-cd12e3904d00)  
+[JWT Refresh Token](https://medium.com/@chauhanshubham19765/jwt-refresh-token-61823e888bc7)  
+[Choosing the Right Embedding Model: A Guide for LLM Applications](https://medium.com/@ryanntk/choosing-the-right-embedding-model-a-guide-for-llm-applications-7a60180d28e3)  
+[JSON is incredibly slow: Here’s What’s Faster!](https://medium.com/data-science-community-srm/json-is-incredibly-slow-heres-what-s-faster-ca35d5aaf9e8)  
+[Backend side architecture evolution (N-layered, DDD, Hexagon, Onion, Clean Architecture)](https://medium.com/@iamprovidence/backend-side-architecture-evolution-n-layered-ddd-hexagon-onion-clean-architecture-643d72444ce4)  
+[架構師觀點 - API Design Workshop](https://columns.chicken-house.net/2023/01/01/api-design-workshop/)  
+[Convert a pfx certificate to crt and key files](https://hackmd.io/@ms/H1Paa2frr)  
 
 # AI related
 | Name | Description |
@@ -141,6 +150,19 @@ Elasticsearch 是一個建置在 Apache Lucene 上的分散式搜尋和分析引
 | Link |
 | --- |
 | [Self-Hosted Git and CI/CD for fun (and profit?)](https://blog.yaakov.online/self-hosted-git-and-ci-cd-for-fun-and-profit/) |
+
+# Logging
+| Type | Name | Link |
+| --- | --- | --- |
+| Container | Grafana Loki | [Get Visibility into Your Docker Container Logs with Grafana Loki of a Django Application.](https://medium.com/django-unleashed/get-visibility-into-your-docker-container-logs-with-grafana-loki-of-a-django-application-9584bddfe540) |
+| Container | Promtail | [Promtail agent](https://grafana.com/docs/loki/latest/send-data/promtail/) |
+| Container | Promtail | [Promtail — Loki 御用 Log 收集器](https://ithelp.ithome.com.tw/articles/10331661) |
+| Container | Grafana | [Grafana | 將資料視覺化？簡易的介紹與操作！](https://yiichenhi.medium.com/grafana-%E5%B0%87%E8%B3%87%E6%96%99%E8%A6%96%E8%A6%BA%E5%8C%96-%E7%B0%A1%E6%98%93%E7%9A%84%E4%BB%8B%E7%B4%B9%E8%88%87%E6%93%8D%E4%BD%9C-4af05a0f4d8c) |
+| Container | Grafana | [Grafana-Stack: Building a Comprehensive Monitoring Solution for Docker](https://medium.com/@tomer.klein/lgrafana-stack-building-a-comprehensive-monitoring-solution-for-docker-c1d0ca5b39f5) |
+| Container | Grafana & Loki & Promtail | [【DevOps】Grafana + Loki + Promtail Logging system 小試牛刀](https://medium.com/@NeroHin/devops-grafana-loki-promtail-logging-system-%E5%B0%8F%E8%A9%A6%E7%89%9B%E5%88%80-b922ba8ed0d8) | 
+| Program | NLog | [NLog Configuration options](https://nlog-project.org/config/?tab=layout-renderers&search=value) |
+| Program | NLog | [Var Layout Renderer](https://github.com/NLog/NLog/wiki/Var-Layout-Renderer) |
+| Program | Serilog | [Serilog](https://serilog.net/) |
 
 # Learning Material
 | Link |
