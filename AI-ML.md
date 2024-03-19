@@ -219,11 +219,21 @@ HarvestText : A Toolkit for Text Mining and Preprocessing
 [什麼是 PyTorch：完整指南](https://developer.oracle.com/zh-TW/learn/technical-articles/what-is-pytorch)  
 [PyTorch 简介](https://mofanpy.com/tutorials/machine-learning/torch/)  
 [深度學習新手村：PyTorch入門](https://medium.com/pyladies-taiwan/%E6%B7%B1%E5%BA%A6%E5%AD%B8%E7%BF%92%E6%96%B0%E6%89%8B%E6%9D%91-pytorch%E5%85%A5%E9%96%80-511df3c1c025)  
+[手刻 Deep Learning -第壹章-PyTorch入門教學-基礎概念與再探線性迴歸](https://tree.rocks/deep-learning-from-scratch-pytorch-with-regression-5a12546299ea)  
+
 
 # Deep Learning (DL)
 [深度学习之 Keras vs Tensorflow vs Pytorch 三种深度学习框架](https://blog.csdn.net/shichaog/article/details/125203951)  
 [Deep Learning for Natural Language Processing with Pytorch](https://github.com/rguthrie3/DeepLearningForNLPInPytorch/blob/master/Deep%20Learning%20for%20Natural%20Language%20Processing%20with%20Pytorch.ipynb)  
+[手刻 Deep Learning — 第零章 — 線性回歸](https://tree.rocks/deep-learning-from-scratch-by-linear-regression-e42f5dcdb024)  
+[手刻 Deep Learning — 第零章 — 微分觀念入門](https://tree.rocks/deep-learning-from-scratch-introduce-differential-91f5b4400d1a)  
 
 # Learning Materials
 [🔥Data Science Full Course 2022 | Data Science | Data Science For Beginners | Simplilearn](https://www.youtube.com/watch?v=xvEKQefqQ7A)  
 [How Deep Neural Networks Work - Full Course for Beginners](https://www.youtube.com/watch?v=dPWYUELwIdM)  
+[w3school - Machine Learning](https://www.w3schools.com/ai/default.asp)  
+[w3school CN - AI人工智能 最常见的机器学习算法](https://www.w3cschool.cn/artificial_intelligence/artificial_intelligence-fui93cb2.html)  
+[巨樹磐石](https://tree.rocks/)  
+[初學者學演算法｜從時間複雜度認識常見演算法](https://medium.com/appworks-school/%E5%88%9D%E5%AD%B8%E8%80%85%E5%AD%B8%E6%BC%94%E7%AE%97%E6%B3%95-%E5%BE%9E%E6%99%82%E9%96%93%E8%A4%87%E9%9B%9C%E5%BA%A6%E8%AA%8D%E8%AD%98%E5%B8%B8%E8%A6%8B%E6%BC%94%E7%AE%97%E6%B3%95-%E4%B8%80-b46fece65ba5)  
+
+
