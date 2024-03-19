@@ -12,6 +12,9 @@
 [Amazon CodeWhisperer](https://aws.amazon.com/tw/codewhisperer/)  
 [Llama 2](https://huggingface.co/spaces/huggingface-projects/llama-2-7b-chat)  
 
+# Build Your Own X
+[GitHub - Build Your Own X](https://github.com/codecrafters-io/build-your-own-x)  
+
 # AI related
 | Name | Description |
 | --- | --- |
