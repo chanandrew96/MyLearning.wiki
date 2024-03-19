@@ -146,6 +146,21 @@ ALTER INDEX [INDEX_KEY] ON [TABLE_NAME] REBUILD
 ALTER INDEX PK__AMDItemD__727E838BA714CE58 ON AMDItemDetail REBUILD
 ```  
 
+# Performance Issue 
+## 碎片問題
+
+## Performance Issue Reference 
+[Troubleshoot slow SQL Server performance caused by I/O issues](https://learn.microsoft.com/en-us/troubleshoot/sql/database-engine/performance/troubleshoot-sql-io-performance)  
+[RDS SQL Server - 最佳实践 - 高CPU使用率系列之索引缺失](https://developer.aliyun.com/article/72265)  
+[RDS SQL Server - 最佳实践 - 高CPU使用率系列之二索引碎片](https://developer.aliyun.com/article/72348)  
+[[笔记整理]SQL Server 索引碎片 和 重建索引](https://www.cnblogs.com/hydor/p/4272157.html)  
+[对数据库磁盘驱动器SQL Server进行碎片整理](https://learn.microsoft.com/zh-cn/troubleshoot/sql/database-engine/database-file-operations/defragmenting-database-disk-drives)  
+[[SQL SERVER][Memo]邏輯碎片這檔事(1)](https://dotblogs.com.tw/ricochen/2013/01/02/86641)  
+[Day10_淺談Index與FRAGMENTATION](https://ithelp.ithome.com.tw/articles/10077461)  
+[Day1_TempDB特性與效能簡介](https://ithelp.ithome.com.tw/articles/10075394)  
+[数据表出现了碎片化，严重影响性能怎么办？](https://www.modb.pro/db/50072)  
+[MySQL 碎片问题](https://zhuanlan.zhihu.com/p/534738311)  
+
 # DBCC
 To execute DBCC in SSMS, you may need to enable SQLCMD Mode  
 ![image](https://github.com/chanandrew96/MyLearning/assets/12830221/337a483f-c610-48ce-86ef-b80c81910714)  
@@ -179,9 +194,10 @@ Execute `DBCC INDEXDEFRAG` to perform reindex on specific index
 - Slow when working with large index
 - Dependcy on the server
 
-# References
+## FragmentationReferences
 [RDS SQL Server - 最佳实践 - 高CPU使用率系列之索引缺失](https://developer.aliyun.com/article/72265)  
 [RDS SQL Server - 最佳实践 - 高CPU使用率系列之二索引碎片](https://developer.aliyun.com/article/72348)  
+[MySQL表碎片化（Table Fragmentation）以及处理](https://blog.csdn.net/qq_35789269/article/details/111938089)  
 
 # SQL Server Tools for Debug & Monitor
 - [ApexSQL (Not Free)](https://www.apexsql.com/)
