@@ -63,3 +63,6 @@ var task = Task.Run(async () => await MyAsyncMethod());
 [String Interning: Effective Memory Management with dotMemory](https://blog.jetbrains.com/dotnet/2015/02/12/string-interning-effective-memory-management-with-dotmemory/)  
 [在 C# 中使用 Span<T> 和 Memory<T> 编写高性能代码](https://www.cnblogs.com/whuanle/p/16607582.html)  
 [.NET高性能编程 - C#如何安全、高效地玩转任何种类的内存之Memory(三)](https://www.cnblogs.com/justmine/p/10092344.html)  
+
+# OpenCC 翻譯
+[GitHub - OpenCC.NET](https://github.com/CosineG/OpenCC.NET)  
