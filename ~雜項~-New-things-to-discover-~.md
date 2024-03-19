@@ -39,7 +39,7 @@
 [Game - Trick 31: 不用引擎也能偽3D](https://ithelp.ithome.com.tw/articles/10312244?sc=iThelpR)  
 [未來AI的發展重點要放在「硬體加速」](https://ithelp.ithome.com.tw/articles/10311801?sc=iThelpR)  
 [上網與人交際風險（你快點回火星吧，地球是很危險的！）](https://ithelp.ithome.com.tw/articles/10311529?sc=iThelpR)  
-[菜鳥發問 Linux底層是指什麼】(https://ithelp.ithome.com.tw/questions/10213266)  
+[菜鳥發問 Linux底層是指什麼】](https://ithelp.ithome.com.tw/questions/10213266)  
 [新手教學：螢幕錄影怎麼做？（Windows/Mac）](https://ithelp.ithome.com.tw/articles/10312495)  
 [SVG 自學微筆記(09) - 路徑](https://ithelp.ithome.com.tw/articles/10312187)  
 [單元測試的學習筆記 Day 1](https://ithelp.ithome.com.tw/articles/10312477)  
