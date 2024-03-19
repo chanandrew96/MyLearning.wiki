@@ -144,3 +144,6 @@ docker pull dockersamples/visualizer
 
 # 查看當前Docker Swarm網絡中的所有節點
 `docker node ls`  
+
+# Reference
+[Deploy a stack to a swarm](https://docs.docker.com/engine/swarm/stack-deploy/)  
