@@ -1,3 +1,12 @@
+# 取得多項紀錄及其對應的多項紀錄 / Json輸出
+舉例我們有一個用戶的表及一個用戶對應的所屬組別表，其中兩者的關係為One-To-Many。我們可以使用下面的方法將組別的資訊處理成Json在輸出中作為一項數據輸出，並在後續以`JsonConvert.DeserializeObject`來取回列表。
+``` SQL
+SELECT UserName, (SELECT GroupName FROM Group WHERE Group.UserId = Users.UserId FOR JSON AUTO) AS UserGroupJson FROM Users
+```
+``` C#
+JsonConvert.DeserializeObject<List<Group>>(UserGroupJson);
+```
+
 # Transaction
 當我們進行寫入(Insert)/更新(Update)/刪除(Delete)的動作時，可以使用Transaction包起這些Statement，當中有任何錯誤Exception的時候可以讓我們把當中所有的改動取消及Rollback。  
 而當我們使用`BEGIN TRANSACTION`的時候將會在`@@TRANCOUNT`中加上一個Transaction，使用`ROLLBACK`時會將當前在`@@TRANCOUNT`中所有的Transaction清除及歸零。  
