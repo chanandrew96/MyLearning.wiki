@@ -211,3 +211,13 @@ Execute `DBCC INDEXDEFRAG` to perform reindex on specific index
 # SQL Server Tools for Debug & Monitor
 - [ApexSQL (Not Free)](https://www.apexsql.com/)
 - [Best FREE SQL Server Tools for Database Developers and Administrators!](https://codingsight.com/free-tools-for-mssql-database-developers-and-administrators/)  
+
+# Create Dummy Data
+``` SQL
+SELECT *
+FROM 
+(VALUES ('ID0001', 'Value 1'),
+  ('ID0002', 'Value 2'),
+  ('ID0003', 'Value 3')
+) x([ID],[ValueColumn])
+```
